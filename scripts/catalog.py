@@ -13,8 +13,9 @@ RAW_ROOT = 'https://raw.githubusercontent.com/leejongyoung/korea-gov-badge'
 DEFAULT = 'blue'
 
 
-def entries():
-    records = load_agencies()
+def entries(records=None):
+    if records is None:
+        records = load_agencies()
     names = {r['id']: r['name'] for r in records}
     for r in sorted(records, key=lambda item: item['name']):
         region = names[r['parent']] if 'parent' in r else ''

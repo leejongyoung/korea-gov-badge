@@ -5,6 +5,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 from pathlib import Path
 
 from catalog import DEFAULT, RAW_ROOT, entries
@@ -16,10 +17,16 @@ SITE = ROOT / '_site'
 FEATURED = ['mois', 'msit', 'seoul', 'kasa', 'knpa', 'mcee', 'kist']
 
 
-def records():
-    sources = json.loads((ROOT / 'docs/logo-sources.json').read_text(encoding='utf-8'))
+def tagged_json(tag, path):
+    return json.loads(subprocess.check_output(
+        ['git', 'cat-file', 'blob', f'refs/tags/{tag}:{path}'], cwd=ROOT))
+
+
+def records(tag=None):
+    sources = (tagged_json(tag, 'docs/logo-sources.json') if tag else
+               json.loads((ROOT / 'docs/logo-sources.json').read_text(encoding='utf-8')))
     pending = {s['id'] for s in sources['items'] if s.get('permission_status') == 'not_verified'}
-    rows = list(entries())
+    rows = list(entries(tagged_json(tag, 'agencies.json') if tag else None))
     names = {r['id']: r['name'] for r, _, _ in rows}
     for r, kind, symbol in rows:
         if r.get('status') == 'legacy':
@@ -45,19 +52,42 @@ def release_versions(releases_path):
         tags = (item['tag_name'] for page in pages for item in page
                 if not item['draft'] and not item['prerelease'])
     else:
-        # Local and PR previews work offline, including source archives without .git.
+        # Local builds only offer changelog versions whose data is available offline.
         history = (ROOT / 'CHANGELOG.md').read_text(encoding='utf-8')
         tags = re.findall(r'^## (v\S+)$', history, re.MULTILINE)
     stable = {tag for tag in tags if re.fullmatch(r'v(?:0|[1-9][0-9]*)(?:[.](?:0|[1-9][0-9]*)){2}', tag)}
     return sorted(stable, key=lambda tag: tuple(map(int, tag[1:].split('.'))), reverse=True)
 
 
+def search_catalog(versions):
+    # Share unchanged rows, but keep each version's own membership and name order.
+    items = []
+    positions = {}
+    indexes = {}
+    for ref in ['main', *versions]:
+        indexes[ref] = []
+        for item in records(None if ref == 'main' else ref):
+            key = tuple(item.values())
+            if key not in positions:
+                positions[key] = len(items)
+                items.append(item)
+            indexes[ref].append(positions[key])
+    return items, indexes
+
+
 def build():
-    items = list(records())
+    releases = os.environ.get('PAGES_RELEASES')
+    versions = release_versions(releases)
+    if not releases:
+        tags = set()
+        if (ROOT / '.git').exists():
+            tags.update(subprocess.check_output(['git', 'tag', '--list'], cwd=ROOT, text=True).splitlines())
+        versions = [tag for tag in versions if tag in tags]
+    items, indexes = search_catalog(versions)
     colors = {key: theme['message_color'] for key, theme in COLOR_THEMES.items()}
     data = dict(items=items, featured=FEATURED, styles=STYLES, colors=colors,
                 defaultColor=DEFAULT, rawRoot=RAW_ROOT,
-                versions=release_versions(os.environ.get('PAGES_RELEASES')))
+                versions=versions, indexes=indexes)
     payload = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     template = (WEB / 'index.html').read_text(encoding='utf-8')
     if template.count('@@CATALOG@@') != 1:
@@ -68,13 +98,15 @@ def build():
     # Include only canonical IDs and selectable variants, not every alias.
     filenames = [f'{style}{"" if color == DEFAULT else "-" + color}.svg'
                  for style in STYLES for color in colors]
-    for item in items:
+    for index in indexes['main']:
+        item = items[index]
         destination = SITE / 'badges' / item['id']
         destination.mkdir(parents=True, exist_ok=True)
         for filename in filenames:
             shutil.copyfile(OUTPUT / item['id'] / filename, destination / filename)
     (SITE / 'index.html').write_text(template.replace('@@CATALOG@@', payload), encoding='utf-8')
-    print(f'_site: {len(items)} entries, {len(items) * len(filenames)} previews')
+    count = len(indexes['main'])
+    print(f'_site: {count} entries, {count * len(filenames)} previews, {len(versions)} releases')
 
 
 if __name__ == '__main__':
