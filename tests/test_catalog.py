@@ -2,6 +2,7 @@ import copy
 import hashlib
 import importlib.util
 import json
+import re
 import unittest
 from pathlib import Path
 
@@ -20,6 +21,34 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(catalog_check.validate(self.catalog, self.agencies), [])
         self.assertEqual(catalog_check.render(self.catalog, self.agencies), (ROOT / 'docs/local-gov.md').read_text())
 
+    def test_each_badge_has_one_named_preview_and_legacy_is_separate(self):
+        documents = [(ROOT / 'docs' / name).read_text() for name in
+                     ('central-gov.md', 'local-gov.md', 'public-enterprises.md')]
+        previews = re.findall(r'!\[([^]]+)\]\(\.\./badges/([^/]+)/flat\.svg\)', '\n'.join(documents))
+        self.assertCountEqual(previews, [(a['name'], a['id']) for a in self.agencies])
+        current, historical = documents[0].split('## 이전 명칭')
+        for agency in self.agencies:
+            if agency.get('status') == 'legacy' and agency['type'] != '광역자치단체(통합 전)':
+                path = f"../badges/{agency['id']}/flat.svg"
+                self.assertIn(path, historical)
+                self.assertNotIn(path, current)
+
+    def test_mismatched_local_name_or_logo_is_rejected(self):
+        agency = next(a for a in self.agencies if a['type'] == '자치구')
+        for key, value in (('name', '다른 지역 ' + agency['short_name']), ('logo', 'gov')):
+            with self.subTest(field=key):
+                original = agency[key]
+                agency[key] = value
+                problems = catalog_check.validate(self.catalog, self.agencies)
+                self.assertIn('agency/catalogue mismatch: ' + agency['id'], problems)
+                agency[key] = original
+
+    def test_pending_symbol_cannot_be_replaced_with_an_old_logo(self):
+        merged = next(a for a in self.agencies if a.get('logo_status') == 'pending_official_symbol')
+        merged['logo'] = 'gwangju'
+        self.assertIn('metropolitan logo/status mismatch: ' + merged['id'],
+                      catalog_check.validate(self.catalog, self.agencies))
+
     def test_invalid_coverage_is_not_reported_as_implemented(self):
         row = next(r for r in self.catalog['municipalities'] if r['badge_status'] == 'pending_logo')
         row['badge_status'] = 'available'
@@ -33,7 +62,6 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(any('invalid parent' in p for p in catalog_check.validate(original, self.agencies)))
 
     def test_public_logo_backlog_matches_catalogue_not_supported_agencies(self):
-        import re
         text = (ROOT / 'docs/public-enterprises.md').read_text()
         candidate_ids = set()
         for line in text.splitlines():
@@ -56,6 +84,19 @@ class CatalogTests(unittest.TestCase):
     def test_public_previews_use_their_own_ci_and_permission_marker(self):
         self.assertEqual(self.check_public((ROOT / 'docs/public-enterprises.md').read_text()), [])
 
+    def test_missing_supported_public_badge_is_rejected(self):
+        text = (ROOT / 'docs/public-enterprises.md').read_text()
+        without_kepco = '\n'.join(line for line in text.splitlines() if '`kepco`' not in line)
+        self.assertIn('missing public catalogue ids: kepco', self.check_public(without_kepco))
+
+    def test_public_rows_cannot_swap_names_or_hide_a_pending_status(self):
+        text = (ROOT / 'docs/public-enterprises.md').read_text()
+        for original, replacement in (('**한국전력공사**', '**한국가스공사**'),
+                                      ('**한국지역난방공사**', '**인천국제공항공사**'),
+                                      ('| 로고 대기 |', '| CI 포함 |')):
+            with self.subTest(original=original):
+                self.assertTrue(self.check_public(text.replace(original, replacement, 1)))
+
     def test_wrong_ci_in_pending_row_is_rejected(self):
         text = (ROOT / 'docs/public-enterprises.md').read_text()
         text = text.replace('| 로고 대기 |', '| ![BPA](../badges/bpa/flat.svg) |', 1)
@@ -72,7 +113,7 @@ class CatalogTests(unittest.TestCase):
     def test_missing_permission_star_is_rejected(self):
         text = (ROOT / 'docs/public-enterprises.md').read_text()
         self.assertTrue(any('identity/marker' in p for p in self.check_public(
-            text.replace(' [\\*](logo-attribution.md)', '', 1))))
+            text.replace(' [\\* 재배포 허락 미확인](logo-attribution.md)', '', 1))))
 
     def test_incheon_current_districts_and_jeju_exception(self):
         incheon = {r['name'] for r in self.catalog['municipalities'] if r['parent'] == 'incheon'}
@@ -81,8 +122,6 @@ class CatalogTests(unittest.TestCase):
         self.assertFalse(any(r['parent'] in {'jeju', 'sejong'} for r in self.catalog['municipalities']))
 
     def test_advertised_public_ci_is_wired_and_present_in_all_badges(self):
-        import re
-        import importlib.util
         spec = importlib.util.spec_from_file_location('audit_generator', ROOT / 'scripts/generate.py')
         generate = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(generate)

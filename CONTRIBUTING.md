@@ -1,0 +1,46 @@
+# 정부·공공기관 배지 기여 가이드
+
+[사용법](README.md) · [전체 색인](docs/index.md) · [변경 이력과 버전](CHANGELOG.md)
+
+## 누락·오류 신고
+
+[이슈](https://github.com/leejongyoung/korea-gov-badge/issues)에 기관명, ID 또는 기존 경로, 현재 표시와 기대 표시, 기관 공식 페이지 URL과 확인일을 적어 주세요. 조직 개편은 시행일과 이전 명칭도 필요합니다. 로고는 원본 배포 페이지, 이용 조건, 별도 허락 여부를 구분해 주세요. 허락을 받지 않은 원본이나 개인정보는 첨부하지 마세요.
+
+## 수정 순서
+
+1. [agencies.json](agencies.json)에서 비슷한 항목을 찾습니다. `id`는 소문자 영문·숫자·하이픈을 권장합니다. `name`은 URL이므로 동명 기관에는 지역을 붙입니다. `short_name`은 검색어, `en_short`는 오른쪽 표시, `type`은 분류, `en_name`은 영문 검색어입니다. 홈페이지를 모르면 상급 기관 주소를 추정해 넣지 마세요. 개편 전 URL과 이름은 `status: legacy`로 남기고 현재 항목을 별도로 추가합니다.
+2. 지방 항목은 [행정구역 원본](docs/local-gov-catalog.json)과 `parent`를 대조합니다. 심벌 확인 전에는 [지방 대기 목록](docs/logo-pending.json) 또는 [공공기관 대기 목록](docs/public-logo-pending.json)에 근거를 남기세요. 명칭만 제공할 때는 `logo: null`과 `logo_status: pending_official_symbol`을 함께 지정합니다. 공공기관은 [수동 카탈로그](docs/public-enterprises.md)도 수정합니다.
+3. [출처와 이용 조건](docs/logo-attribution.md) 및 [원본 기록](docs/logo-sources.json)에 권리자·출처·확인일·변환 내역·허락 범위를 기록합니다. `gov`는 정부상징 적용 기관에만 사용합니다. 개별 SVG는 `assets/logos/`에 두고 `viewBox`, 출처 설명, 여백과 최소 크기를 유지하세요. 스크립트·외부 리소스는 넣지 않습니다. [크기 예산](scripts/size-budget.json)을 넘기면 원본부터 검토합니다. 선택적으로 Node.js와 `npx`로 `python3 scripts/optimize_logos.py assets/logos/파일명.svg`를 실행할 수 있습니다. 첫 실행은 SVGO를 다운로드합니다.
+4. 아래 순서로 생성하고 검사합니다. 일괄 생성은 원본에 없는 SVG를 정리하므로 개인용 배지는 `badges/` 밖에 보관하세요. 생성된 중앙·지방 문서와 색인, SVG를 직접 편집하지 마세요.
+
+```sh
+# 저장소 루트, Python 3.12 표준 라이브러리
+python3 scripts/generate.py
+python3 scripts/check_catalog.py
+python3 scripts/catalog.py --write-index
+```
+
+## 웹 검색과 GitHub Pages
+
+`web/`의 HTML·CSS·JavaScript와 일러스트를 수정합니다. 배지 데이터는 CLI와 같은 원본에서 읽으며 검색용 목록을 별도로 관리하지 않습니다. SVG를 생성한 뒤 다음 명령으로 확인합니다.
+
+```sh
+node --check web/app.js
+python3 scripts/build_pages.py
+python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
+```
+
+[로컬 페이지](http://127.0.0.1:8000/)에서 검색·분류·지역, 결과가 없을 때 초기화, 색상·스타일 변경, 세 형식 복사와 모바일 설정 창을 확인합니다. 자동 복사 권한이 없으면 선택된 코드를 직접 복사하세요. 미리보기와 SVG 저장에는 빌드한 파일을 쓰지만, 복사한 코드는 GitHub `main`을 가리키므로 아직 게시하지 않은 변경은 반영되지 않습니다.
+
+저장소 관리자는 첫 게시 전에 **Settings → Pages → Build and deployment → Source → GitHub Actions**를 선택합니다. PR에서는 검증과 빌드만 합니다. `main`에 푸시하거나 **Actions → Verify badges → Run workflow**에서 `main`을 선택하면 검증 성공 후 `_site/`만 게시합니다. `_site/`는 커밋하지 않습니다.
+
+## 제출 전 검사
+
+```sh
+python3 scripts/catalog.py --check
+python3 -m unittest discover -s tests -v
+python3 scripts/generate.py --check
+python3 scripts/check_catalog.py --check
+```
+
+ID와 한글 경로를 모두 열어 기본형·테두리형·작은 화면에서 글자 잘림과 심벌 왜곡을 확인하세요. SVG의 `role="img"`, `aria-label`, `title`과 삽입 문서의 대체 텍스트를 유지하고 색만으로 상태를 나타내지 마세요. PR에 원본과 생성물, 이전 URL 호환 여부, 출처·허락 상태, 실행한 검사 결과를 포함하고 사용자에게 보이는 변화는 [미출시 항목](CHANGELOG.md#미출시)에 적어 주세요. 자동 검사 통과가 상징 사용 허락을 대신하지 않습니다.

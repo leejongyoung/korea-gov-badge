@@ -16,9 +16,10 @@ class KoreaGovBadgeTests(unittest.TestCase):
         agencies = generate.load_agencies()
         self.assertGreaterEqual(len(agencies), 72)
 
-        # Verify 19 ministries (부) exist
-        ministries = [a for a in agencies if a.get("type") == "부"]
-        self.assertEqual(len(ministries), 19)
+        # A retained URL must not be confused with a current ministry.
+        ministries = {a["name"] for a in agencies if a["type"] == "부" and a.get("status") != "legacy"}
+        self.assertTrue({"재정경제부", "기후에너지환경부", "산업통상부", "성평등가족부"} <= ministries)
+        self.assertFalse({"기획재정부", "환경부", "산업통상자원부", "여성가족부"} & ministries)
 
         # Verify current governments separately from preserved legacy URLs
         local_govs = [a for a in agencies if a.get("type") == "광역자치단체"]
@@ -78,7 +79,8 @@ class KoreaGovBadgeTests(unittest.TestCase):
         from unittest.mock import patch
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "agencies.json"
-            agency = {"id": "pending", "name": "확인 대기", "en_short": "PENDING", "logo": None}
+            agency = {"id": "pending", "name": "확인 대기", "short_name": "대기", "type": "시",
+                      "en_name": "Pending City", "en_short": "PENDING", "logo": None}
             path.write_text(json.dumps([agency]))
             with patch.object(generate, "AGENCIES", path):
                 with self.assertRaisesRegex(ValueError, "explicitly pending"):

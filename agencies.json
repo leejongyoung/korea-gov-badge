@@ -1,6 +1,87 @@
 [
   {
+    "id": "mofe",
+    "name": "재정경제부",
+    "short_name": "재경부",
+    "en_name": "Ministry of Finance and Economy",
+    "en_short": "MOFE",
+    "type": "부",
+    "homepage": "https://www.mofe.go.kr",
+    "logo": "gov"
+  },
+  {
+    "id": "mpb",
+    "name": "기획예산처",
+    "short_name": "기획처",
+    "en_name": "Ministry of Planning and Budget",
+    "en_short": "MPB",
+    "type": "처",
+    "homepage": "https://www.mpb.go.kr",
+    "logo": "gov"
+  },
+  {
+    "id": "motir",
+    "name": "산업통상부",
+    "short_name": "산업부",
+    "en_name": "Ministry of Trade, Industry and Resources",
+    "en_short": "MOTIR",
+    "type": "부",
+    "homepage": "https://www.motir.go.kr",
+    "logo": "gov"
+  },
+  {
+    "id": "mcee",
+    "name": "기후에너지환경부",
+    "short_name": "기후부",
+    "en_name": "Ministry of Climate, Energy and Environment",
+    "en_short": "MCEE",
+    "type": "부",
+    "homepage": "https://www.mcee.go.kr",
+    "logo": "gov"
+  },
+  {
+    "id": "mogef-current",
+    "name": "성평등가족부",
+    "short_name": "성평등부",
+    "en_name": "Ministry of Gender Equality and Family",
+    "en_short": "MOGEF",
+    "type": "부",
+    "homepage": "https://www.mogef.go.kr",
+    "logo": "gov"
+  },
+  {
+    "id": "mods",
+    "name": "국가데이터처",
+    "short_name": "데이터처",
+    "en_name": "Ministry of Data and Statistics",
+    "en_short": "MODS",
+    "type": "처",
+    "homepage": "https://www.mods.go.kr",
+    "logo": "gov"
+  },
+  {
+    "id": "moip",
+    "name": "지식재산처",
+    "short_name": "지재처",
+    "en_name": "Ministry of Intellectual Property",
+    "en_short": "MOIP",
+    "type": "처",
+    "homepage": "https://www.moip.go.kr",
+    "logo": "gov"
+  },
+  {
+    "id": "kmcc",
+    "name": "방송미디어통신위원회",
+    "short_name": "방미통위",
+    "en_name": "Korea Media and Communications Commission",
+    "en_short": "KMCC",
+    "type": "위원회",
+    "homepage": "https://www.kmcc.go.kr",
+    "logo": "gov"
+  },
+  {
     "id": "moef",
+    "status": "legacy",
     "name": "기획재정부",
     "short_name": "기재부",
     "en_name": "Ministry of Economy and Finance",
@@ -111,6 +192,7 @@
   },
   {
     "id": "motie",
+    "status": "legacy",
     "name": "산업통상자원부",
     "short_name": "산업부",
     "en_name": "Ministry of Trade, Industry and Energy",
@@ -131,6 +213,7 @@
   },
   {
     "id": "me",
+    "status": "legacy",
     "name": "환경부",
     "short_name": "환경부",
     "en_name": "Ministry of Environment",
@@ -151,6 +234,7 @@
   },
   {
     "id": "mogef",
+    "status": "legacy",
     "name": "여성가족부",
     "short_name": "여가부",
     "en_name": "Ministry of Gender Equality and Family",
@@ -226,7 +310,7 @@
     "en_name": "Office for Government Policy Coordination",
     "en_short": "OPC",
     "type": "실",
-    "homepage": "https://www.opc.go.kr",
+    "homepage": "https://www.opm.go.kr",
     "logo": "gov"
   },
   {
@@ -261,6 +345,7 @@
   },
   {
     "id": "kostat",
+    "status": "legacy",
     "name": "통계청",
     "short_name": "통계청",
     "en_name": "Statistics Korea",
@@ -271,6 +356,7 @@
   },
   {
     "id": "spo-legacy",
+    "status": "legacy",
     "name": "검찰청",
     "short_name": "검찰청",
     "en_name": "Supreme Prosecutors' Office",
@@ -351,6 +437,7 @@
   },
   {
     "id": "kipo",
+    "status": "legacy",
     "name": "특허청",
     "short_name": "특허청",
     "en_name": "Korean Intellectual Property Office",
@@ -416,7 +503,7 @@
     "en_name": "National Administrative City Construction Agency",
     "en_short": "NAACC",
     "type": "청",
-    "homepage": "https://www.macc.go.kr",
+    "homepage": "https://www.naacc.go.kr",
     "logo": "gov"
   },
   {
@@ -431,6 +518,7 @@
   },
   {
     "id": "kcc",
+    "status": "legacy",
     "name": "방송통신위원회",
     "short_name": "방통위",
     "en_name": "Korea Communications Commission",
@@ -526,7 +614,7 @@
     "en_name": "Public Prosecution Service",
     "en_short": "PPO",
     "type": "청",
-    "homepage": "https://www.moj.go.kr",
+    "homepage": "https://www.spo.go.kr",
     "logo": "gov"
   },
   {
@@ -536,7 +624,7 @@
     "en_name": "Serious Crimes Investigation Agency",
     "en_short": "SCIA",
     "type": "청",
-    "homepage": "https://www.mois.go.kr",
+    "homepage": "https://www.sci.go.kr",
     "logo": "gov"
   },
   {
@@ -1765,7 +1853,7 @@
   {
     "id": "chungbuk-boeun",
     "name": "충청북도 보은군",
-    "short_name": "충청북도 보은군",
+    "short_name": "보은군",
     "en_name": "Boeun County",
     "en_short": "BOEUN",
     "type": "군",
@@ -1780,7 +1868,7 @@
     "en_short": "GOCHANG",
     "parent": "jeonbuk",
     "type": "군",
-    "short_name": "전북특별자치도 고창군",
+    "short_name": "고창군",
     "logo": "jeonbuk-gochang",
     "homepage": "https://www.gochang.go.kr"
   },
@@ -1791,7 +1879,7 @@
     "en_short": "GOHEUNG",
     "parent": "jeonnam-gwangju",
     "type": "군",
-    "short_name": "전남광주통합특별시 고흥군",
+    "short_name": "고흥군",
     "logo": "jeonnam-gwangju-goheung",
     "homepage": "https://www.goheung.go.kr"
   },

@@ -22,8 +22,9 @@ SOFTWARE.
 
 ---
 
-This license covers the code in this repository (the badge generator script,
-tests, and CI workflow). It does not cover the Government of the Republic of Korea
-emblem mark (assets/korea-gov-mark.svg) or the logos embedded in the generated SVG
-badges under badges/ - rights to that mark belong to the Government of the Republic
-of Korea.
+Scope: this license applies to the scripts, tests and CI configuration.
+It does not grant rights to government insignia, agency names, trademarks
+or logos, including marks in assets/ and embedded in badges/. Those rights
+remain with their respective holders. See docs/logo-attribution.md for
+source credits, individual terms and unresolved permissions. Availability
+of a badge does not imply permission to redistribute a mark or endorsement.

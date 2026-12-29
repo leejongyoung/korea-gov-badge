@@ -9,6 +9,8 @@ import sys
 import xml.etree.ElementTree as ET
 from html import escape
 from pathlib import Path
+from unicodedata import normalize
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 AGENCIES = ROOT / "agencies.json"
@@ -53,24 +55,29 @@ def load_agencies():
     data = json.loads(AGENCIES.read_text(encoding="utf-8"))
     if not isinstance(data, list) or not data:
         raise ValueError("agencies.json must contain a nonempty list of agencies")
-    ids = set()
-    names = set()
+    aliases = {}
     for item in data:
         agency_id = item.get("id")
-        name = item.get("name")
-        en_short = item.get("en_short")
-        if not agency_id or not SLUG_PATTERN.fullmatch(agency_id):
+        if not isinstance(agency_id, str) or not SLUG_PATTERN.fullmatch(agency_id):
             raise ValueError(f"invalid agency id: {agency_id!r}")
-        if not name or not en_short:
-            raise ValueError(f"agency missing required fields: {item!r}")
-        if agency_id in ids:
-            raise ValueError(f"duplicate agency id: {agency_id}")
-        if name in names:
-            raise ValueError(f"duplicate agency name: {name}")
-        if "logo" in item and item["logo"] is None and item.get("logo_status") != "pending_official_symbol":
+        for key in ("name", "short_name", "en_name", "en_short", "type"):
+            value = item.get(key)
+            if not isinstance(value, str) or not value.strip() or value != value.strip() or not value.isprintable():
+                raise ValueError(f"{agency_id}: invalid {key}")
+        if "homepage" in item:
+            url = urlsplit(item["homepage"])
+            if url.scheme != "https" or not url.hostname or " " in item["homepage"]:
+                raise ValueError(f"{agency_id}: invalid homepage")
+        if "logo" not in item or (item["logo"] is None) != (item.get("logo_status") == "pending_official_symbol"):
             raise ValueError(f"text-only logo must be explicitly pending: {agency_id}")
-        ids.add(agency_id)
-        names.add(name)
+        paths = [agency_id, item["name"]]
+        if agency_id == "spo-legacy":
+            paths.append("spo")
+        for alias in paths:
+            key = normalize("NFC", alias).casefold()
+            if key in ("..", ".") or "/" in key or "\\" in key or key in aliases:
+                raise ValueError(f"{agency_id}: unsafe or duplicate badge path {alias!r} (owner: {aliases.get(key)})")
+            aliases[key] = agency_id
     return data
 
 
@@ -249,7 +256,7 @@ def build_expected_badges(agencies, logos):
         agency_id = agency["id"]
         name = agency["name"]
         en_short = agency["en_short"]
-        agency_logo = agency.get("logo", "gov")
+        agency_logo = agency["logo"]
 
         for style in STYLES:
             # 1. 기본 배지 (Blue 테마)
@@ -358,7 +365,7 @@ def main():
             agency["name"],
             agency["en_short"],
             args.style,
-            agency.get("logo", "gov"),
+            agency["logo"],
             logos,
             color_theme=color_theme,
             custom_colors=custom_cols,
@@ -401,6 +408,8 @@ def main():
             curr = curr.parent
 
     for path, content in expected.items():
+        if path.is_file() and path.read_text(encoding="utf-8") == content:
+            continue
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
 
