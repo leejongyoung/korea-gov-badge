@@ -2,7 +2,10 @@
 """Build a project-relative GitHub Pages site from the verified badge files."""
 
 import json
+import os
+import re
 import shutil
+from pathlib import Path
 
 from catalog import DEFAULT, RAW_ROOT, entries
 from check_catalog import CENTRAL_TYPES, PUBLIC_TYPES
@@ -35,11 +38,26 @@ def records():
                    note='재배포 허락 미확인' if r['id'] in pending else '')
 
 
+def release_versions(releases_path):
+    if releases_path:
+        # gh api --paginate --slurp returns one array per page.
+        pages = json.loads(Path(releases_path).read_text(encoding='utf-8'))
+        tags = (item['tag_name'] for page in pages for item in page
+                if not item['draft'] and not item['prerelease'])
+    else:
+        # Local and PR previews work offline, including source archives without .git.
+        history = (ROOT / 'CHANGELOG.md').read_text(encoding='utf-8')
+        tags = re.findall(r'^## (v\S+)$', history, re.MULTILINE)
+    stable = {tag for tag in tags if re.fullmatch(r'v(?:0|[1-9][0-9]*)(?:[.](?:0|[1-9][0-9]*)){2}', tag)}
+    return sorted(stable, key=lambda tag: tuple(map(int, tag[1:].split('.'))), reverse=True)
+
+
 def build():
     items = list(records())
     colors = {key: theme['message_color'] for key, theme in COLOR_THEMES.items()}
     data = dict(items=items, featured=FEATURED, styles=STYLES, colors=colors,
-                defaultColor=DEFAULT, rawRoot=RAW_ROOT)
+                defaultColor=DEFAULT, rawRoot=RAW_ROOT,
+                versions=release_versions(os.environ.get('PAGES_RELEASES')))
     payload = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     template = (WEB / 'index.html').read_text(encoding='utf-8')
     if template.count('@@CATALOG@@') != 1:
