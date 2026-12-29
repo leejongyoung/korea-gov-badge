@@ -4,7 +4,7 @@
 import json
 import shutil
 
-from catalog import DEFAULT, RAW, entries
+from catalog import DEFAULT, RAW_ROOT, entries
 from check_catalog import CENTRAL_TYPES, PUBLIC_TYPES
 from generate import COLOR_THEMES, OUTPUT, ROOT, STYLES
 
@@ -38,7 +38,8 @@ def records():
 def build():
     items = list(records())
     colors = {key: theme['message_color'] for key, theme in COLOR_THEMES.items()}
-    data = dict(items=items, featured=FEATURED, styles=STYLES, colors=colors, defaultColor=DEFAULT, raw=RAW)
+    data = dict(items=items, featured=FEATURED, styles=STYLES, colors=colors,
+                defaultColor=DEFAULT, rawRoot=RAW_ROOT)
     payload = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     template = (WEB / 'index.html').read_text(encoding='utf-8')
     if template.count('@@CATALOG@@') != 1:
