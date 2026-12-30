@@ -1769,6 +1769,42 @@
       "retrieved_on": "2026-12-31",
       "original_sha256": "f8bd6e1c795fac0c21efa11bbd99f0cffc4d0041694718471488374541269ddd",
       "logo_sha256": "b6fb0b604793ad083d4d10fb3297edf885320cb8ec07bcc2aaf1515fec95f451"
+    },
+    {
+      "id": "incheon-geomdan",
+      "name": "검단구",
+      "source_kind": "official",
+      "source_page": "https://www.geomdan.go.kr/",
+      "source_url": "https://www.geomdan.go.kr/main/img/ico_logo.svg",
+      "source_author": "인천광역시 검단구청",
+      "source_title": "검단구청 헤더 로고",
+      "policy_url": "https://www.geomdan.go.kr/",
+      "license_as_listed": "Not established",
+      "permission_status": "not_verified",
+      "reuse_permission_confirmed": false,
+      "restrictions": "기관 상징·사칭 제한. 공개된 공식 SVG이나 배지 변환·재배포 허락은 미확인.",
+      "background_removed": false,
+      "retrieved_on": "2026-12-31",
+      "original_sha256": "a0defadb877989cd0079144146def01b2f6c9f8c395cb487d96946f071a4c1df",
+      "logo_sha256": "324c9bada1cb4d1ba8c4ee4929712c25fb2fa618309b219f36a97af25848f98e"
+    },
+    {
+      "id": "incheon-seohae",
+      "name": "서해구",
+      "source_kind": "commons",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Flag_of_Seohae,_Incheon.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Flag_of_Seohae%2C_Incheon.svg",
+      "source_author": "Wikimedia Commons",
+      "source_title": "Flag of Seohae, Incheon",
+      "policy_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Seohae,_Incheon.svg",
+      "license_as_listed": "Public domain",
+      "permission_status": "public_domain",
+      "reuse_permission_confirmed": true,
+      "restrictions": "퍼블릭 도메인. SVG 최적화(스타일 인라인, 미사용 정의 제거) 후 등록.",
+      "background_removed": false,
+      "retrieved_on": "2026-12-31",
+      "original_sha256": "0b824f18700ad163f023bcc4396dda5ac1ab7829ecda654a39a8995e8058a74d",
+      "logo_sha256": "5bd3540e5bea507aff9a7d2c8e4d4805ee24dde4364fc8ada01cdee3afe329da"
     }
   ]
 }

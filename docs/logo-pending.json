@@ -213,22 +213,6 @@
       ]
     },
     {
-      "id": "incheon-seohae",
-      "name": "서해구",
-      "reason": "new_jurisdiction_current_symbol_unverified",
-      "candidates": [
-        "File:Flag of Seohae, Incheon.svg"
-      ]
-    },
-    {
-      "id": "incheon-geomdan",
-      "name": "검단구",
-      "reason": "new_jurisdiction_current_symbol_unverified",
-      "candidates": [
-        "File:Flag of Geomdan, Incheon.svg"
-      ]
-    },
-    {
       "id": "jeonnam-gwangju-dong",
       "name": "동구",
       "reason": "no_verified_permitted_vector",

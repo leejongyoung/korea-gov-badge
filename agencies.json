@@ -2521,6 +2521,26 @@
     "logo": "incheon-jemulpo"
   },
   {
+    "id": "incheon-geomdan",
+    "name": "인천광역시 검단구",
+    "short_name": "검단구",
+    "en_name": "Geomdan District",
+    "en_short": "GEOMDAN",
+    "type": "자치구",
+    "parent": "incheon",
+    "logo": "incheon-geomdan"
+  },
+  {
+    "id": "incheon-seohae",
+    "name": "인천광역시 서해구",
+    "short_name": "서해구",
+    "en_name": "Seohae District",
+    "en_short": "SEOHAE",
+    "type": "자치구",
+    "parent": "incheon",
+    "logo": "incheon-seohae"
+  },
+  {
     "id": "incheon-namdong",
     "name": "인천광역시 남동구",
     "short_name": "남동구",

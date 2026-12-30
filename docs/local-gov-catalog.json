@@ -1385,7 +1385,16 @@
       "en_short": "GEOMDAN",
       "parent": "incheon",
       "type": "자치구",
-      "badge_status": "pending_logo"
+      "badge_status": "available"
+    },
+    {
+      "id": "incheon-seohae",
+      "name": "서해구",
+      "en_name": "Seohae District",
+      "en_short": "SEOHAE",
+      "parent": "incheon",
+      "type": "자치구",
+      "badge_status": "available"
     },
     {
       "id": "incheon-gyeyang",
@@ -1431,15 +1440,6 @@
       "parent": "incheon",
       "type": "군",
       "badge_status": "available"
-    },
-    {
-      "id": "incheon-seohae",
-      "name": "서해구",
-      "en_name": "Seohae District",
-      "en_short": "SEOHAE",
-      "parent": "incheon",
-      "type": "자치구",
-      "badge_status": "pending_logo"
     },
     {
       "id": "incheon-yeongjong",

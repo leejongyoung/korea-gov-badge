@@ -2,7 +2,7 @@
 
 [사용법과 분야별 미리보기](../README.md) · [출처와 이용 조건](logo-attribution.md)
 
-총 296개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
+총 298개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
 
 <!-- python3 scripts/catalog.py --write-index -->
 
@@ -203,10 +203,12 @@
 | [인사혁신처](../badges/mpm/flat.svg) | `mpm` | 인사처 | Ministry of Personnel Management · MPM | 처 | 정부상징 |
 | [인천광역시](../badges/incheon/flat.svg) | `incheon` | 인천시 | Incheon Metropolitan City · INCHEON | 광역자치단체 | 개별 심벌 |
 | [인천광역시 강화군](../badges/incheon-ganghwa/flat.svg) | `incheon-ganghwa` | 강화군 | Ganghwa County · GANGHWA | 인천광역시 군 | 개별 심벌 |
+| [인천광역시 검단구](../badges/incheon-geomdan/flat.svg) | `incheon-geomdan` | 검단구 | Geomdan District · GEOMDAN | 인천광역시 자치구 | 개별 심벌 |
 | [인천광역시 계양구](../badges/incheon-gyeyang/flat.svg) | `incheon-gyeyang` | 계양구 | Gyeyang District · GYEYANG | 인천광역시 자치구 | 개별 심벌 |
 | [인천광역시 남동구](../badges/incheon-namdong/flat.svg) | `incheon-namdong` | 남동구 | Namdong District · NAMDONG | 인천광역시 자치구 | 개별 심벌 |
 | [인천광역시 미추홀구](../badges/incheon-michuhol/flat.svg) | `incheon-michuhol` | 미추홀구 | Michuhol District · MICHUHOL | 인천광역시 자치구 | 개별 심벌 |
 | [인천광역시 부평구](../badges/incheon-bupyeong/flat.svg) | `incheon-bupyeong` | 부평구 | Bupyeong District · BUPYEONG | 인천광역시 자치구 | 개별 심벌 |
+| [인천광역시 서해구](../badges/incheon-seohae/flat.svg) | `incheon-seohae` | 서해구 | Seohae District · SEOHAE | 인천광역시 자치구 | 개별 심벌 |
 | [인천광역시 연수구](../badges/incheon-yeonsu/flat.svg) | `incheon-yeonsu` | 연수구 | Yeonsu District · YEONSU | 인천광역시 자치구 | 개별 심벌 |
 | [인천광역시 영종구](../badges/incheon-yeongjong/flat.svg) | `incheon-yeongjong` | 영종구 | Yeongjong District · YEONGJONG | 인천광역시 자치구 | 개별 심벌 |
 | [인천광역시 옹진군](../badges/incheon-ongjin/flat.svg) | `incheon-ongjin` | 옹진군 | Ongjin County · ONGJIN | 인천광역시 군 | 개별 심벌 |
