@@ -4,7 +4,7 @@
 
 행정구역 기준일: **2026-07-01** · 출처 확인일: **2026-11-18**
 
-**배지 211개**: 광역 16곳, 기초 227곳 중 193곳, 통합 전 광역 2곳입니다. 기초 34곳은 로고 대기로 아직 배지가 없습니다.
+**배지 212개**: 광역 16곳, 기초 227곳 중 194곳, 통합 전 광역 2곳입니다. 기초 33곳은 로고 대기로 아직 배지가 없습니다.
 
 [광역자치단체](#광역자치단체) · [기초자치단체](#기초자치단체) · [통합 전 명칭](#통합-전-명칭) · [자료와 출처](#자료와-출처)
 
@@ -118,7 +118,7 @@
 | 강화군 | 군 | `incheon-ganghwa` | 로고 포함 | ![인천광역시 강화군](../badges/incheon-ganghwa/flat.svg) |
 | 검단구 | 자치구 | `incheon-geomdan` | 로고 대기 | — |
 | 계양구 | 자치구 | `incheon-gyeyang` | 로고 포함 | ![인천광역시 계양구](../badges/incheon-gyeyang/flat.svg) |
-| 제물포구 | 자치구 | `incheon-jemulpo` | 로고 대기 | — |
+| 제물포구 | 자치구 | `incheon-jemulpo` | 로고 포함 | ![인천광역시 제물포구](../badges/incheon-jemulpo/flat.svg) |
 | 미추홀구 | 자치구 | `incheon-michuhol` | 로고 포함 | ![인천광역시 미추홀구](../badges/incheon-michuhol/flat.svg) |
 | 남동구 | 자치구 | `incheon-namdong` | 로고 포함 | ![인천광역시 남동구](../badges/incheon-namdong/flat.svg) |
 | 옹진군 | 군 | `incheon-ongjin` | 로고 포함 | ![인천광역시 옹진군](../badges/incheon-ongjin/flat.svg) |

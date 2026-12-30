@@ -1751,6 +1751,24 @@
       "restrictions": "기관 상징·사칭 제한. 공개된 공식 SVG이나 배지 변환·재배포 허락은 미확인.",
       "background_removed": false,
       "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "incheon-jemulpo",
+      "name": "제물포구",
+      "source_kind": "official",
+      "source_page": "https://www.jemulpo.go.kr/",
+      "source_url": "https://www.jemulpo.go.kr/share/images/krds/ico_logo.svg",
+      "source_author": "인천광역시 제물포구청",
+      "source_title": "제물포구청 헤더 로고",
+      "policy_url": "https://www.jemulpo.go.kr/",
+      "license_as_listed": "Not established",
+      "permission_status": "not_verified",
+      "reuse_permission_confirmed": false,
+      "restrictions": "기관 상징·사칭 제한. 공개된 공식 SVG이나 배지 변환·재배포 허락은 미확인.",
+      "background_removed": false,
+      "retrieved_on": "2026-12-31",
+      "original_sha256": "f8bd6e1c795fac0c21efa11bbd99f0cffc4d0041694718471488374541269ddd",
+      "logo_sha256": "b6fb0b604793ad083d4d10fb3297edf885320cb8ec07bcc2aaf1515fec95f451"
     }
   ]
 }

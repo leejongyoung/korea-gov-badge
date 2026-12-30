@@ -2511,6 +2511,16 @@
     "logo": "incheon-yeongjong"
   },
   {
+    "id": "incheon-jemulpo",
+    "name": "인천광역시 제물포구",
+    "short_name": "제물포구",
+    "en_name": "Jemulpo District",
+    "en_short": "JEMULPO",
+    "type": "자치구",
+    "parent": "incheon",
+    "logo": "incheon-jemulpo"
+  },
+  {
     "id": "incheon-namdong",
     "name": "인천광역시 남동구",
     "short_name": "남동구",

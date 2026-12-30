@@ -2,7 +2,7 @@
 
 [사용법과 분야별 미리보기](../README.md) · [출처와 이용 조건](logo-attribution.md)
 
-총 295개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
+총 296개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
 
 <!-- python3 scripts/catalog.py --write-index -->
 
@@ -210,6 +210,7 @@
 | [인천광역시 연수구](../badges/incheon-yeonsu/flat.svg) | `incheon-yeonsu` | 연수구 | Yeonsu District · YEONSU | 인천광역시 자치구 | 개별 심벌 |
 | [인천광역시 영종구](../badges/incheon-yeongjong/flat.svg) | `incheon-yeongjong` | 영종구 | Yeongjong District · YEONGJONG | 인천광역시 자치구 | 개별 심벌 |
 | [인천광역시 옹진군](../badges/incheon-ongjin/flat.svg) | `incheon-ongjin` | 옹진군 | Ongjin County · ONGJIN | 인천광역시 군 | 개별 심벌 |
+| [인천광역시 제물포구](../badges/incheon-jemulpo/flat.svg) | `incheon-jemulpo` | 제물포구 | Jemulpo District · JEMULPO | 인천광역시 자치구 | 개별 심벌 |
 | [인천항만공사](../badges/ipa/flat.svg) | `ipa` | 인천항만공사 | Incheon Port Authority · IPA | 시장형공기업 | 개별 심벌 |
 | [재외동포청](../badges/oka/flat.svg) | `oka` | 동포청 | Overseas Koreans Agency · OKA | 청 | 정부상징 |
 | [재정경제부](../badges/mofe/flat.svg) | `mofe` | 재경부 | Ministry of Finance and Economy · MOFE | 부 | 정부상징 |
