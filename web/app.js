@@ -605,11 +605,22 @@ function saveSelection() {
   }
 }
 
+const swatchNotes = new Map();
+
+function noteHex(radio, name, value) {
+  const note = swatchNotes.get(radio);
+  if (!note) return;
+  const hex = value === catalog.defaultColor || !value
+    ? catalog.colors[catalog.defaultColor] : value;
+  const text = `${colorNames[name]} (${hex})`;
+  note.textContent = text;
+  radio.setAttribute('aria-describedby', note.id);
+  radio.title = text;
+}
+
 for (const name of Object.keys(catalog.colors)) {
   const label = document.createElement('label');
   label.className = 'swatch';
-  const hex = catalog.colors[name];
-  label.title = `${colorNames[name]} (${hex})`;
   const radio = document.createElement('input');
   radio.type = 'radio';
   radio.name = 'color';
@@ -621,7 +632,12 @@ for (const name of Object.keys(catalog.colors)) {
     updatePreview();
   });
   label.style.setProperty('--color', catalog.colors[name]);
-  label.append(radio, document.createElement('span'));
+  const note = document.createElement('span');
+  note.id = `color-hex-${name}`;
+  note.className = 'hex-note';
+  swatchNotes.set(radio, note);
+  noteHex(radio, name, catalog.colors[name]);
+  label.append(radio, document.createElement('span'), note);
   $('#colors').append(label);
 }
 
@@ -716,6 +732,8 @@ function updatePreview() {
   $('#selected').textContent = selected.name;
   $('#details').textContent = [selected.kind, selected.symbol, selected.note].filter(Boolean).join(' · ');
   $('#color-name').textContent = colorNames[color];
+  const brand = $('#colors [value="brand"]');
+  if (brand) noteHex(brand, 'brand', selected.brand);
   preview.alt = `${label} · ${version.value} · ${style.value} · ${colorNames[color]}`;
   loadPreview(path, file);
   updateCode(rawURL(path), label);
