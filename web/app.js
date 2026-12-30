@@ -734,6 +734,9 @@ function updatePreview() {
   $('#color-name').textContent = colorNames[color];
   const brand = $('#colors [value="brand"]');
   if (brand) noteHex(brand, 'brand', selected.brand);
+  const badge = $('#preview-version');
+  badge.textContent = version.value === 'main' ? '최신' : version.value;
+  badge.hidden = false;
   preview.alt = `${label} · ${version.value} · ${style.value} · ${colorNames[color]}`;
   loadPreview(path, file);
   updateCode(rawURL(path), label);
