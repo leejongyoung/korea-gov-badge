@@ -32,6 +32,13 @@ class SearchTests(unittest.TestCase):
         result = search('행안부', '--style', 'flat-square', '--color', 'navy', '--format', 'html')
         self.assertIn('/mois/flat-square-navy.svg" alt="행정안전부 MOIS"', result.stdout)
 
+    def test_metadata_flags_list_colors_and_styles(self):
+        colors = search('--list-colors').stdout.splitlines()
+        self.assertEqual(colors[0], 'blue\t#134f8c')
+        self.assertEqual(len(colors), 6)
+        styles = search('--list-styles').stdout.splitlines()
+        self.assertEqual(styles, ['flat', 'flat-square', 'plastic', 'for-the-badge', 'outline'])
+
     def test_no_match_is_not_successful_empty_output(self):
         result = search('no-such-id-999', '--format', 'url')
         self.assertEqual(result.returncode, 1)
