@@ -2501,6 +2501,16 @@
     "logo": "incheon-michuhol"
   },
   {
+    "id": "incheon-yeongjong",
+    "name": "인천광역시 영종구",
+    "short_name": "영종구",
+    "en_name": "Yeongjong District",
+    "en_short": "YEONGJONG",
+    "type": "자치구",
+    "parent": "incheon",
+    "logo": "incheon-yeongjong"
+  },
+  {
     "id": "incheon-namdong",
     "name": "인천광역시 남동구",
     "short_name": "남동구",

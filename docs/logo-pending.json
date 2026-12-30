@@ -221,14 +221,6 @@
       ]
     },
     {
-      "id": "incheon-yeongjong",
-      "name": "영종구",
-      "reason": "new_jurisdiction_current_symbol_unverified",
-      "candidates": [
-        "File:Flag of Yeongjong, Incheon.svg"
-      ]
-    },
-    {
       "id": "incheon-seohae",
       "name": "서해구",
       "reason": "new_jurisdiction_current_symbol_unverified",
