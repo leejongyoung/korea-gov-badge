@@ -2,7 +2,7 @@
 
 [사용법과 분야별 미리보기](../README.md) · [출처와 이용 조건](logo-attribution.md)
 
-총 293개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
+총 294개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
 
 <!-- python3 scripts/catalog.py --write-index -->
 
@@ -28,6 +28,7 @@
 | [거제시](../badges/gyeongnam-geoje/flat.svg) | `gyeongnam-geoje` | 거제시 | Geoje City · GEOJE | 경상남도 시 | 개별 심벌 |
 | [검찰청](../badges/spo-legacy/flat.svg) | `spo-legacy` | 검찰청 | Supreme Prosecutors' Office · SPO | 청 (폐지) · 옛 명칭 | 개별 심벌 |
 | [경기도](../badges/gyeonggi/flat.svg) | `gyeonggi` | 경기도 | Gyeonggi-do · GYEONGGI | 광역자치단체 | 개별 심벌 |
+| [경기도 가평군](../badges/gyeonggi-gapyeong/flat.svg) | `gyeonggi-gapyeong` | 가평군 | Gapyeong County · GAPYEONG | 경기도 군 | 개별 심벌 |
 | [경기도 양평군](../badges/gyeonggi-yangpyeong/flat.svg) | `gyeonggi-yangpyeong` | 양평군 | Yangpyeong County · YANGPYEONG | 경기도 군 | 개별 심벌 |
 | [경기도일자리재단](../badges/gjf/flat.svg) | `gjf` | 경기도일자리재단 | Gyeonggido Job Foundation · GJF | 공공기관 | 개별 심벌 |
 | [경산시](../badges/gyeongbuk-gyeongsan/flat.svg) | `gyeongbuk-gyeongsan` | 경산시 | Gyeongsan City · GYEONGSAN | 경상북도 시 | 개별 심벌 |

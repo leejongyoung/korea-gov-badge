@@ -4,7 +4,7 @@
 
 행정구역 기준일: **2026-07-01** · 출처 확인일: **2026-11-18**
 
-**배지 209개**: 광역 16곳, 기초 227곳 중 191곳, 통합 전 광역 2곳입니다. 기초 36곳은 로고 대기로 아직 배지가 없습니다.
+**배지 210개**: 광역 16곳, 기초 227곳 중 192곳, 통합 전 광역 2곳입니다. 기초 35곳은 로고 대기로 아직 배지가 없습니다.
 
 [광역자치단체](#광역자치단체) · [기초자치단체](#기초자치단체) · [통합 전 명칭](#통합-전-명칭) · [자료와 출처](#자료와-출처)
 
@@ -161,7 +161,7 @@
 | 안양시 | 시 | `gyeonggi-anyang` | 로고 포함 | ![안양시](../badges/gyeonggi-anyang/flat.svg) |
 | 부천시 | 시 | `gyeonggi-bucheon` | 로고 포함 | ![부천시](../badges/gyeonggi-bucheon/flat.svg) |
 | 동두천시 | 시 | `gyeonggi-dongducheon` | 로고 포함 | ![동두천시](../badges/gyeonggi-dongducheon/flat.svg) |
-| 가평군 | 군 | `gyeonggi-gapyeong` | 로고 대기 | — |
+| 가평군 | 군 | `gyeonggi-gapyeong` | 로고 포함 | ![경기도 가평군](../badges/gyeonggi-gapyeong/flat.svg) |
 | 김포시 | 시 | `gyeonggi-gimpo` | 로고 포함 | ![김포시](../badges/gyeonggi-gimpo/flat.svg) |
 | 고양시 | 시 | `gyeonggi-goyang` | 로고 포함 | ![고양시](../badges/gyeonggi-goyang/flat.svg) |
 | 군포시 | 시 | `gyeonggi-gunpo` | 로고 포함 | ![군포시](../badges/gyeonggi-gunpo/flat.svg) |

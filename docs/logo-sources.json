@@ -694,6 +694,16 @@
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Flag_of_Yeongyang.svg"
     },
     {
+      "id": "gyeonggi-gapyeong",
+      "name": "가평군",
+      "commons_file": "File:Flag of Gapyeong.svg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Flag_of_Gapyeong.svg",
+      "license_as_listed": "Public domain",
+      "original_sha256": "efc46900975a5d45e8b269efebcb254a44b0f7957bb01328bae1a6a638c95d16",
+      "logo_sha256": "035a98bf1e4fae136ca81270b5bedd57e5fb6553145b2b9f66233e0c06070615",
+      "note": "Commons 원본(Public domain)을 스타일 속성 변환과 미사용 정의 제거로 최적화해 60KB 예산 내로 맞춤. 원본과 렌더 차이는 안티앨리싱 수준(픽셀 1.5%, ±1~3)."
+    },
+    {
       "id": "gyeonggi-yangpyeong",
       "name": "양평군",
       "commons_file": "File:Flag of Yangpyeong.svg",

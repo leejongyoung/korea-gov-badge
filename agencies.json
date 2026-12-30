@@ -2361,6 +2361,16 @@
     "logo": "gyeonggi-yangpyeong"
   },
   {
+    "id": "gyeonggi-gapyeong",
+    "name": "경기도 가평군",
+    "short_name": "가평군",
+    "en_name": "Gapyeong County",
+    "en_short": "GAPYEONG",
+    "type": "군",
+    "parent": "gyeonggi",
+    "logo": "gyeonggi-gapyeong"
+  },
+  {
     "id": "gyeongnam-changnyeong",
     "name": "경상남도 창녕군",
     "short_name": "창녕군",

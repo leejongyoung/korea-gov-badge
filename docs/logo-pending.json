@@ -14,18 +14,6 @@
       "note": "Symbol-specific notice restricts use to nonprofit/public purposes and prohibits changes; general footer separately says Type 1. Do not infer unrestricted reuse from footer."
     },
     {
-      "id": "gyeonggi-gapyeong",
-      "name": "가평군",
-      "reason": "logo_exceeds_size_budget",
-      "candidates": [
-        "File:Flag of Gapyeong.svg"
-      ],
-      "official_checked_on": "2026-11-18",
-      "official_source": "https://www.gp.go.kr/portal/contents.do?key=713",
-      "official_check_note": "No verified reusable vector obtained from checked page; implementation remains pending.",
-      "note": "Commons original (Public domain) was downloaded and verified but the optimized SVG is about 76-80KB, above the 60KB per-logo budget. Needs a lighter vector or an approved budget exception."
-    },
-    {
       "id": "gangwon-hoengseong",
       "name": "횡성군",
       "reason": "reuse_permission_unverified",
