@@ -32,6 +32,19 @@ class SearchTests(unittest.TestCase):
         result = search('행안부', '--style', 'flat-square', '--color', 'navy', '--format', 'html')
         self.assertIn('/mois/flat-square-navy.svg" alt="행정안전부 MOIS"', result.stdout)
 
+    def test_json_format_prints_machine_readable_row(self):
+        result = search('mois', '--format', 'json', '--style', 'outline', '--color', 'navy')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        row = json.loads(result.stdout)
+        self.assertEqual(row['id'], 'mois')
+        self.assertEqual(row['name'], '행정안전부')
+        self.assertEqual(row['url'], 'https://raw.githubusercontent.com/leejongyoung/'
+                         'korea-gov-badge/main/badges/mois/outline-navy.svg')
+        first = json.loads(search('--format', 'json').stdout.splitlines()[0])
+        self.assertEqual(first['id'], 'bai')
+        self.assertEqual(first['name'], '감사원')
+        self.assertEqual(len(search('--format', 'json').stdout.splitlines()), 293)
+
     def test_metadata_flags_list_colors_and_styles(self):
         colors = search('--list-colors').stdout.splitlines()
         self.assertEqual(colors[0], 'blue\t#134f8c')
