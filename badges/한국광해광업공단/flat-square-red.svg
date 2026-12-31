@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184.0" height="20" viewBox="0 0 184.0 20" role="img" aria-label="한국광해광업공단 KOMIR">
+<title>한국광해광업공단 KOMIR (flat-square)</title>
+<defs><clipPath id="badge-shape"><rect width="184.0" height="20" rx="0"/></clipPath></defs>
+<g clip-path="url(#badge-shape)">
+<rect width="184.0" height="20" rx="0" fill="#ffffff"/>
+<path d="M124.0 0h60v20h-60z" fill="#cf222e"/>
+</g>
+<rect x="0.5" y="0.5" width="183.0" height="19" rx="0" fill="none" stroke="#cf222e"/>
+<g transform="translate(6.000 3.000) scale(0.070000)"><desc>한국광해광업공단 공식 심볼마크(CI). 공식 CI 안내: https://www.komir.or.kr/kor/contents/29 . 공식 벡터 SVG 원본. SVG 변환·배지 내장·재배포 허락 미확인.</desc>
+<path d="M99.5306 134.997L76.3537 170.002L53.1768 134.997L76.3537 100.012L99.5306 134.997Z" fill="#0082CB" />
+<path d="M99.5303 134.997L122.687 170.002L145.864 134.997L122.687 100.012L99.5303 134.997Z" fill="#0082CB" />
+<path d="M76.3545 99.9907L99.5314 134.996L122.688 99.9907L99.5314 65.0059L76.3545 99.9907Z" fill="#0082CB" />
+<path d="M53.1769 134.996L30 170.001H76.3538L53.1769 134.996Z" fill="#0082CB" />
+<path d="M145.863 134.996L122.687 170.001H169.04L145.863 134.996Z" fill="#0082CB" />
+<path d="M99.5306 134.997L76.3537 170.002L53.1768 134.997L76.3537 100.012L99.5306 134.997Z" fill="#00A0D8" />
+<path d="M99.5303 134.997L122.687 170.002L145.864 134.997L122.687 100.012L99.5303 134.997Z" fill="#00A0D8" />
+<path d="M76.3545 99.9907L99.5314 134.996L122.688 99.9907L99.5314 65.0059L76.3545 99.9907Z" fill="#62B9E3" />
+<path d="M53.1769 134.996L30 170.001H76.3538L53.1769 134.996Z" fill="#0082CB" />
+<path d="M145.863 134.996L122.687 170.001H169.04L145.863 134.996Z" fill="#0082CB" />
+<path d="M169.04 64.9848L145.863 30L122.687 64.9848H169.04Z" fill="#62B9E3" />
+<path d="M122.687 65.0059L145.863 100.011L169.04 65.0059H122.687Z" fill="#00A0D8" />
+</g>
+<text x="26.0" y="14" fill="#003764" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="11" font-weight="600">한국광해광업공단</text>
+<text x="154" y="14" fill="#ffffff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">KOMIR</text>
+</svg>

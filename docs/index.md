@@ -2,7 +2,7 @@
 
 [사용법과 분야별 미리보기](../README.md) · [출처와 이용 조건](logo-attribution.md)
 
-총 302개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
+총 308개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
 
 <!-- python3 scripts/catalog.py --write-index -->
 
@@ -254,6 +254,7 @@
 | [제천시](../badges/chungbuk-jecheon/flat.svg) | `chungbuk-jecheon` | 제천시 | Jecheon City · JECHEON | 충청북도 시 | 개별 심벌 |
 | [조달청](../badges/pps/flat.svg) | `pps` | 조달청 | Public Procurement Service · PPS | 청 | 정부상징 |
 | [종로구](../badges/seoul-jongno/flat.svg) | `seoul-jongno` | 종로구 | Jongno-gu · JONGNO | 서울특별시 자치구 | 개별 심벌 |
+| [주택도시보증공사](../badges/hug/flat.svg) | `hug` | 주택도시보증공사 | Korea Housing & Urban Guarantee Corp. · HUG | 준시장형공기업 | 개별 심벌 |
 | [중구](../badges/seoul-jung/flat.svg) | `seoul-jung` | 중구 | Jung-gu · JUNG | 서울특별시 자치구 | 개별 심벌 |
 | [중대범죄수사청](../badges/scia/flat.svg) | `scia` | 중수청 | Serious Crimes Investigation Agency · SCIA | 청 | 정부상징 |
 | [중랑구](../badges/seoul-jungnang/flat.svg) | `seoul-jungnang` | 중랑구 | Jungnang-gu · JUNGNANG | 서울특별시 자치구 | 개별 심벌 |
@@ -291,8 +292,12 @@
 | [한국공항공사](../badges/kac/flat.svg) | `kac` | 한국공항공사 | Korea Airports Corporation · KAC | 시장형공기업 | 개별 심벌 |
 | [한국과학기술연구원](../badges/kist/flat.svg) | `kist` | KIST | Korea Institute of Science and Technology · KIST | 연구기관 | 개별 심벌 |
 | [한국관광공사](../badges/kto/flat.svg) | `kto` | 한국관광공사 | Korea Tourism Organization · KTO | 준정부기관 | 개별 심벌 |
+| [한국광해광업공단](../badges/komir/flat.svg) | `komir` | 한국광해광업공단 | Korea Mine Rehabilitation and Mineral Resources Corp. · KOMIR | 준시장형공기업 | 개별 심벌 |
 | [한국도로공사](../badges/ex/flat.svg) | `ex` | 한국도로공사 | Korea Expressway Corporation · EX | 준시장형공기업 | 개별 심벌 |
+| [한국마사회](../badges/kra/flat.svg) | `kra` | 한국마사회 | Korea Racing Authority · KRA | 준시장형공기업 | 개별 심벌 |
+| [한국부동산원](../badges/reb/flat.svg) | `reb` | 한국부동산원 | Korea Real Estate Board · REB | 준시장형공기업 | 개별 심벌 |
 | [한국수력원자력](../badges/khnp/flat.svg) | `khnp` | 한국수력원자력 | Korea Hydro & Nuclear Power · KHNP | 시장형공기업 | 개별 심벌 |
+| [한국수자원공사](../badges/kwater/flat.svg) | `kwater` | 한국수자원공사 | Korea Water Resources Corporation · K-water | 준시장형공기업 | 개별 심벌 |
 | [한국예술인복지재단](../badges/kawf/flat.svg) | `kawf` | 한국예술인복지재단 | Korean Artists Welfare Foundation · KAWF | 공공기관 | 개별 심벌 |
 | [한국원자력연구원](../badges/kaeri/flat.svg) | `kaeri` | 한국원자력연구원 | Korea Atomic Energy Research Institute · KAERI | 출연연구기관 | 개별 심벌 |
 | [한국인터넷진흥원](../badges/kisa/flat.svg) | `kisa` | 한국인터넷진흥원 | Korea Internet & Security Agency · KISA | 준정부기관 | 개별 심벌 |
@@ -301,6 +306,7 @@
 | [한국조폐공사](../badges/komsco/flat.svg) | `komsco` | 한국조폐공사 | Korea Minting and Security Printing Corp. · KOMSCO | 준시장형공기업 | 개별 심벌 |
 | [한국지역난방공사](../badges/kdhc/flat.svg) | `kdhc` | 한국지역난방공사 | Korea District Heating Corp. · KDHc | 시장형공기업 | 개별 심벌 |
 | [한국철도공사](../badges/korail/flat.svg) | `korail` | 한국철도공사 | Korea Railroad Corporation · KORAIL | 준시장형공기업 | 개별 심벌 |
+| [한국토지주택공사](../badges/lh/flat.svg) | `lh` | 한국토지주택공사 | Korea Land and Housing Corporation · LH | 준시장형공기업 | 개별 심벌 |
 | [한국표준과학연구원](../badges/kriss/flat.svg) | `kriss` | KRISS | Korea Research Institute of Standards and Science · KRISS | 연구기관 | 개별 심벌 |
 | [한국항공우주연구원](../badges/kari/flat.svg) | `kari` | KARI | Korea Aerospace Research Institute · KARI | 연구기관 | 개별 심벌 |
 | [한국화학연구원](../badges/krict/flat.svg) | `krict` | KRICT | Korea Research Institute of Chemical Technology · KRICT | 연구기관 | 개별 심벌 |

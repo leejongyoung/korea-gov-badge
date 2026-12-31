@@ -2,42 +2,6 @@
   "note": "Only individually checked entries carry checked_on and evidence. Other candidates remain unverified. Do not treat missing artwork as implemented. No permission request was sent to institutions.",
   "items": [
     {
-      "id": "lh",
-      "name": "한국토지주택공사",
-      "status": "pending_logo",
-      "reason": "not_yet_verified"
-    },
-    {
-      "id": "kwater",
-      "name": "한국수자원공사",
-      "status": "pending_logo",
-      "reason": "not_yet_verified"
-    },
-    {
-      "id": "reb",
-      "name": "한국부동산원",
-      "status": "pending_logo",
-      "reason": "not_yet_verified"
-    },
-    {
-      "id": "hug",
-      "name": "주택도시보증공사",
-      "status": "pending_logo",
-      "reason": "not_yet_verified"
-    },
-    {
-      "id": "kra",
-      "name": "한국마사회",
-      "status": "pending_logo",
-      "reason": "not_yet_verified"
-    },
-    {
-      "id": "komir",
-      "name": "한국광해광업공단",
-      "status": "pending_logo",
-      "reason": "not_yet_verified"
-    },
-    {
       "id": "nia",
       "name": "한국지능정보사회진흥원",
       "status": "pending_logo",

@@ -19,6 +19,12 @@
 | 인천국제공항공사, 「공식 심벌」 (원본 작성연도 미표시) | [공식 CI 안내](https://www.airport.kr/co_ko/573/subview.do) · [공식 심벌 JPG](https://www.airport.kr/sites/co_ko/down/IIAC_jpg01.jpg) | **로고 제공·재배포 허락 미확인**. 공식 사이트의 심벌 JPG를 내려받아 흰 배경을 제거하고 배지에 내장. 이미지 기반 렌더. SVG 변환·재배포 허락 미확인. 공공누리 1유형으로 확인된 자료가 아님. |
 | 강원랜드, 「공식 로고」 (원본 작성연도 미표시) | [공식 사이트](https://www.kangwonland.com) · [공식 헤더 로고](https://www.kangwonland.com/site/kangwonland/images/gnb/logo.png) | **로고 제공·재배포 허락 미확인**. 공식 사이트 헤더의 투명 PNG를 배지에 내장. 이미지 기반 렌더. SVG 변환·재배포 허락 미확인. 공공누리 1유형으로 확인된 자료가 아님. |
 | 울산항만공사, 「공식 심벌마크」 (원본 작성연도 미표시) | [공식 CI 안내](https://www.upa.or.kr/portal/contents.do?mid=0505000000) · [공식 심벌마크](https://www.upa.or.kr/portal/contents.do?mid=0505000000) | **로고 제공·재배포 허락 미확인**. 공식 사이트의 심벌마크 이미지를 내려받아 흰 배경을 제거하고 배지에 내장. 이미지 기반 렌더. SVG 변환·재배포 허락 미확인. 공공누리 1유형으로 확인된 자료가 아님. |
+| 한국토지주택공사, 「공식 심벌」 (원본 작성연도 미표시) | [공식 사이트](https://www.lh.co.kr) · [공식 헤더 심벌](https://www.lh.co.kr/wp-content/uploads/2025/06/new_logo_150x150.png) | **로고 제공·재배포 허락 미확인**. 공식 홈페이지 헤더의 심벌 PNG를 배지에 내장. 이미지 기반 렌더. SVG 변환·재배포 허락 미확인. 공공누리 1유형으로 확인된 자료가 아님. |
+| 한국수자원공사, 「공식 CI」 (원본 작성연도 미표시) | [공식 사이트](https://www.kwater.or.kr/main.do?s_mid=1) · [공식 헤더 CI](https://www.kwater.or.kr/web/images/common/logo.png) | **로고 제공·재배포 허락 미확인**. 공식 홈페이지 헤더의 CI PNG를 배지에 내장. 이미지 기반 렌더. SVG 변환·재배포 허락 미확인. 공공누리 1유형으로 확인된 자료가 아님. |
+| 한국부동산원, 「공식 CI」 (원본 작성연도 미표시) | [공식 사이트](https://www.reb.or.kr/reb/main.do) · [공식 헤더 CI](https://www.reb.or.kr/images/web/reb/layout/logo.png) | **로고 제공·재배포 허락 미확인**. 공식 홈페이지 헤더의 CI PNG를 배지에 내장. 이미지 기반 렌더. SVG 변환·재배포 허락 미확인. 공공누리 1유형으로 확인된 자료가 아님. |
+| 주택도시보증공사, 「공식 CI」 (원본 작성연도 미표시) | [공식 사이트](https://www.khug.or.kr) · [공식 헤더 CI](https://www.khug.or.kr/common/image/common/logo.png) | **로고 제공·재배포 허락 미확인**. 공식 홈페이지 헤더의 CI PNG를 배지에 내장. 이미지 기반 렌더. SVG 변환·재배포 허락 미확인. 공공누리 1유형으로 확인된 자료가 아님. 공식 도메인은 khug.or.kr이다. |
+| 한국마사회, 「ISOK CI 심벌」 (원본 작성연도 미표시) | [공식 사이트](https://www.kra.co.kr/main.do) · [공식 심벌](https://www.kra.co.kr/common/images/common/ISOKCI_Mark.png) | **로고 제공·재배포 허락 미확인**. 공식 홈페이지 헤더의 ISOK CI 심벌 PNG를 배지에 내장. 이미지 기반 렌더. SVG 변환·재배포 허락 미확인. 공공누리 1유형으로 확인된 자료가 아님. |
+| 한국광해광업공단, 「심볼마크」 (원본 작성연도 미표시) | [공식 CI 안내](https://www.komir.or.kr/kor/contents/29) · [공식 벡터](https://www.komir.or.kr/images/site/kor/content/6-10_simbol_1.svg) | **로고 제공·재배포 허락 미확인**. 공식 CI 안내 페이지의 심볼마크 벡터 SVG를 배지에 내장. 공식 벡터 원본. SVG 변환·재배포 허락 미확인. 공공누리 1유형으로 확인된 자료가 아님. |
 
 위 공식 자료 기반 배지를 재사용할 때 각 기관명·저작물명·출처 URL·공공누리 유형을 함께 표시한다. SVG 내부의 출처 설명(`desc`)도 유지한다. 로고/배지 변경 여부는 이용자가 실제 변경에 맞춰 표시해야 한다.
 

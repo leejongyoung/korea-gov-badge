@@ -2,7 +2,7 @@
 
 [사용법](../README.md) · [전체 배지 색인](index.md) · [중앙정부](central-gov.md) · [지방자치단체](local-gov.md)
 
-**45곳 중 25곳 제공 · 20곳 로고 대기**
+**45곳 중 31곳 제공 · 14곳 로고 대기**
 
 - **CI 포함**: 기관 로고를 넣은 배지가 있습니다. 주소에는 영문 약칭이 아닌 표의 **식별자**를 사용하세요.
 - **로고 대기**: 아직 배지가 없습니다. [대기 사유와 조사 기록](public-logo-pending.json)의 후보 식별자는 배지 주소로 사용할 수 없습니다.
@@ -31,13 +31,13 @@
 
 | 기관명 | 영문 표기 | 식별자 | 제공 상태 | 배지와 이용 조건 |
 | :--- | :--- | :--- | :--- | :--- |
-| **한국토지주택공사** | Korea Land and Housing Corporation | `lh` | 로고 대기 | — |
+| **한국토지주택공사** | Korea Land and Housing Corporation | `lh` | CI 포함 | ![한국토지주택공사](../badges/lh/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **한국철도공사** | Korea Railroad Corporation | `korail` | CI 포함 | ![한국철도공사](../badges/korail/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **한국도로공사** | Korea Expressway Corporation | `ex` | CI 포함 | ![한국도로공사](../badges/ex/flat.svg) |
-| **한국수자원공사** | Korea Water Resources Corporation | `kwater` | 로고 대기 | — |
-| **한국부동산원** | Korea Real Estate Board | `reb` | 로고 대기 | — |
-| **주택도시보증공사** | Korea Housing & Urban Guarantee Corp. | `hug` | 로고 대기 | — |
-| **한국광해광업공단** | Korea Mine Rehabilitation and Mineral Resources Corp. | `komir` | 로고 대기 | — |
+| **한국수자원공사** | Korea Water Resources Corporation | `kwater` | CI 포함 | ![한국수자원공사](../badges/kwater/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **한국부동산원** | Korea Real Estate Board | `reb` | CI 포함 | ![한국부동산원](../badges/reb/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **주택도시보증공사** | Korea Housing & Urban Guarantee Corp. | `hug` | CI 포함 | ![주택도시보증공사](../badges/hug/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **한국광해광업공단** | Korea Mine Rehabilitation and Mineral Resources Corp. | `komir` | CI 포함 | ![한국광해광업공단](../badges/komir/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 
 ## 정보통신과 공공서비스
 
@@ -77,7 +77,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **강원랜드** | Kangwon Land | `high1` | CI 포함 | ![강원랜드](../badges/high1/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **한국조폐공사** | Korea Minting and Security Printing Corp. | `komsco` | CI 포함 | ![한국조폐공사](../badges/komsco/flat.svg) |
-| **한국마사회** | Korea Racing Authority | `kra` | 로고 대기 | — |
+| **한국마사회** | Korea Racing Authority | `kra` | CI 포함 | ![한국마사회](../badges/kra/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **한국예술인복지재단** | Korean Artists Welfare Foundation | `kawf` | CI 포함 | ![한국예술인복지재단](../badges/kawf/flat.svg) |
 | **서울에너지공사** | Seoul Energy | `seoul-energy` | CI 포함 | ![서울에너지공사](../badges/seoul-energy/flat.svg) |
 | **경기도일자리재단** | Gyeonggido Job Foundation | `gjf` | CI 포함 | ![경기도일자리재단](../badges/gjf/flat.svg) |
