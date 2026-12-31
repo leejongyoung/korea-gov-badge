@@ -125,13 +125,14 @@
       "commons_file": "File:Flag of Gijang, Busan.svg",
       "commons_page": "https://commons.wikimedia.org/wiki/File:Flag_of_Gijang,_Busan.svg",
       "license_as_listed": "Public domain",
-      "original_sha256": "06e3212b02f8941457343c0255d3235fbe1a6c39a027434686291f24d2b8f964",
-      "logo_sha256": "dadafe4a6e2ef1571fbb1fa834f4772be2e7a102981ab783faaabe6cd302bdbb",
+      "original_sha256": "7aeb104911608520c9b757483031cfb05d14f61b7e7bbd502da84daa6ce50644",
+      "logo_sha256": "3e1f997b8303ac0f7e175eddf37e3f030c96cfc564c0b06da1df85c26b496d45",
       "background_removed": true,
-      "retrieved_on": "2026-11-18",
+      "retrieved_on": "2026-12-31",
       "restrictions": "insignia",
       "current_brand_review": "pending municipal brand-guide comparison; flag source and licence verified",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Flag_of_Gijang%2C_Busan.svg"
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Flag_of_Gijang%2C_Busan.svg",
+      "note": "Commons 원본이 교체되어 로고를 갱신했습니다(2026-12-31)."
     },
     {
       "id": "busan-haeundae",
