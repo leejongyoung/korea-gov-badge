@@ -828,6 +828,46 @@
       "logo_sha256": "f9a37e88478a0879b21473a02f1eeb99432ac045bc25e3b30f0be1cb1d582819",
       "raw_slug": "gwangyang",
       "background_removed": true
+    },
+    {
+      "id": "chungbuk-okcheon",
+      "name": "옥천군",
+      "commons_file": "File:Flag of Okcheon.svg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Flag%20of%20Okcheon.svg",
+      "license_as_listed": "Public domain",
+      "original_sha256": "f24c812472d723da94c2618a85daee7c046cd1e316ee79e8fad73bc1419326d5",
+      "logo_sha256": "f24c812472d723da94c2618a85daee7c046cd1e316ee79e8fad73bc1419326d5",
+      "raw_slug": "chungbuk-okcheon"
+    },
+    {
+      "id": "chungbuk-yeongdong",
+      "name": "영동군",
+      "commons_file": "File:Flag of Yeongdong.svg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Flag%20of%20Yeongdong.svg",
+      "license_as_listed": "Public domain",
+      "original_sha256": "c531bbbadd1311a469af912a336bcbe2c61905c56aed51bea669f24daf6364f1",
+      "logo_sha256": "c531bbbadd1311a469af912a336bcbe2c61905c56aed51bea669f24daf6364f1",
+      "raw_slug": "chungbuk-yeongdong"
+    },
+    {
+      "id": "chungnam-cheongyang",
+      "name": "청양군",
+      "commons_file": "File:Flag of Cheongyang.svg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Flag%20of%20Cheongyang.svg",
+      "license_as_listed": "Public domain",
+      "original_sha256": "b11debea09999224c6e252d7ff7ff755502e57560d54ae0ce582103c96b72433",
+      "logo_sha256": "b11debea09999224c6e252d7ff7ff755502e57560d54ae0ce582103c96b72433",
+      "raw_slug": "chungnam-cheongyang"
+    },
+    {
+      "id": "gyeonggi-yeoncheon",
+      "name": "연천군",
+      "commons_file": "File:Flag of Yeoncheon.svg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Flag%20of%20Yeoncheon.svg",
+      "license_as_listed": "Public domain",
+      "original_sha256": "573d203e9f42de22e3d8c5bebbdc83280d828d312c61df59098cb7d948a35703",
+      "logo_sha256": "573d203e9f42de22e3d8c5bebbdc83280d828d312c61df59098cb7d948a35703",
+      "raw_slug": "gyeonggi-yeoncheon"
     }
   ]
 }

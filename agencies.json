@@ -3368,5 +3368,45 @@
       "생명공"
     ],
     "logo": "kribb"
+  },
+  {
+    "id": "chungbuk-okcheon",
+    "name": "옥천군",
+    "short_name": "옥천군",
+    "en_name": "Okcheon County",
+    "en_short": "OKCHEON",
+    "type": "군",
+    "parent": "chungbuk",
+    "logo": "chungbuk-okcheon"
+  },
+  {
+    "id": "chungbuk-yeongdong",
+    "name": "영동군",
+    "short_name": "영동군",
+    "en_name": "Yeongdong County",
+    "en_short": "YEONGDONG",
+    "type": "군",
+    "parent": "chungbuk",
+    "logo": "chungbuk-yeongdong"
+  },
+  {
+    "id": "chungnam-cheongyang",
+    "name": "청양군",
+    "short_name": "청양군",
+    "en_name": "Cheongyang County",
+    "en_short": "CHEONGYANG",
+    "type": "군",
+    "parent": "chungnam",
+    "logo": "chungnam-cheongyang"
+  },
+  {
+    "id": "gyeonggi-yeoncheon",
+    "name": "연천군",
+    "short_name": "연천군",
+    "en_name": "Yeoncheon County",
+    "en_short": "YEONCHEON",
+    "type": "군",
+    "parent": "gyeonggi",
+    "logo": "gyeonggi-yeoncheon"
   }
 ]

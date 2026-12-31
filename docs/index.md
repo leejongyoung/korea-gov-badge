@@ -2,7 +2,7 @@
 
 [사용법과 분야별 미리보기](../README.md) · [출처와 이용 조건](logo-attribution.md)
 
-총 322개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
+총 326개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
 
 <!-- python3 scripts/catalog.py --write-index -->
 
@@ -191,10 +191,13 @@
 | [여수광양항만공사](../badges/ygpa/flat.svg) | `ygpa` | 여수광양항만공사 | Yeosu Gwangyang Port Authority · YGPA | 시장형공기업 | 개별 심벌 |
 | [여수시](../badges/jeonnam-gwangju-yeosu/flat.svg) | `jeonnam-gwangju-yeosu` | 여수시 | Yeosu City · YEOSU | 전남광주통합특별시 시 | 개별 심벌 |
 | [여주시](../badges/gyeonggi-yeoju/flat.svg) | `gyeonggi-yeoju` | 여주시 | Yeoju City · YEOJU | 경기도 시 | 개별 심벌 |
+| [연천군](../badges/gyeonggi-yeoncheon/flat.svg) | `gyeonggi-yeoncheon` | 연천군 | Yeoncheon County · YEONCHEON | 경기도 군 | 개별 심벌 |
+| [영동군](../badges/chungbuk-yeongdong/flat.svg) | `chungbuk-yeongdong` | 영동군 | Yeongdong County · YEONGDONG | 충청북도 군 | 개별 심벌 |
 | [영등포구](../badges/seoul-yeongdeungpo/flat.svg) | `seoul-yeongdeungpo` | 영등포구 | Yeongdeungpo-gu · YEONGDEUNGPO | 서울특별시 자치구 | 개별 심벌 |
 | [영주시](../badges/gyeongbuk-yeongju/flat.svg) | `gyeongbuk-yeongju` | 영주시 | Yeongju City · YEONGJU | 경상북도 시 | 개별 심벌 |
 | [영천시](../badges/gyeongbuk-yeongcheon/flat.svg) | `gyeongbuk-yeongcheon` | 영천시 | Yeongcheon City · YEONGCHEON | 경상북도 시 | 개별 심벌 |
 | [오산시](../badges/gyeonggi-osan/flat.svg) | `gyeonggi-osan` | 오산시 | Osan City · OSAN | 경기도 시 | 개별 심벌 |
+| [옥천군](../badges/chungbuk-okcheon/flat.svg) | `chungbuk-okcheon` | 옥천군 | Okcheon County · OKCHEON | 충청북도 군 | 개별 심벌 |
 | [외교부](../badges/mofa/flat.svg) | `mofa` | 외교부 | Ministry of Foreign Affairs · MOFA | 부 | 정부상징 |
 | [용산구](../badges/seoul-yongsan/flat.svg) | `seoul-yongsan` | 용산구 | Yongsan-gu · YONGSAN | 서울특별시 자치구 | 개별 심벌 |
 | [용인시](../badges/gyeonggi-yongin/flat.svg) | `gyeonggi-yongin` | 용인시 | Yongin City · YONGIN | 경기도 시 | 개별 심벌 |
@@ -272,6 +275,7 @@
 | [질병관리청](../badges/kdca/flat.svg) | `kdca` | 질병청 | Korea Disease Control and Prevention Agency · KDCA | 청 | 정부상징 |
 | [창원시](../badges/gyeongnam-changwon/flat.svg) | `gyeongnam-changwon` | 창원시 | Changwon City · CHANGWON | 경상남도 시 | 개별 심벌 |
 | [천안시](../badges/chungnam-cheonan/flat.svg) | `chungnam-cheonan` | 천안시 | Cheonan City · CHEONAN | 충청남도 시 | 개별 심벌 |
+| [청양군](../badges/chungnam-cheongyang/flat.svg) | `chungnam-cheongyang` | 청양군 | Cheongyang County · CHEONGYANG | 충청남도 군 | 개별 심벌 |
 | [청주시](../badges/chungbuk-cheongju/flat.svg) | `chungbuk-cheongju` | 청주시 | Cheongju City · CHEONGJU | 충청북도 시 | 개별 심벌 |
 | [춘천시](../badges/gangwon-chuncheon/flat.svg) | `gangwon-chuncheon` | 춘천시 | Chuncheon City · CHUNCHEON | 강원특별자치도 시 | 개별 심벌 |
 | [충주시](../badges/chungbuk-chungju/flat.svg) | `chungbuk-chungju` | 충주시 | Chungju City · CHUNGJU | 충청북도 시 | 개별 심벌 |

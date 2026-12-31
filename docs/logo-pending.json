@@ -3,17 +3,6 @@
   "note": "Implementation backlog, not a list of licensed assets. Source download limits and item-specific reuse restrictions are separate. Commons original downloads that were deferred by HTTP 429 on 2026-11-18 were retried later the same day at a low request rate; the remaining deferred item is kept only for size-budget reasons. Verified official-source additions are removed from this list.",
   "items": [
     {
-      "id": "gyeonggi-yeoncheon",
-      "name": "연천군",
-      "reason": "restricted_or_conflicting_use_terms",
-      "candidates": [
-        "File:Flag of Yeoncheon.svg"
-      ],
-      "checked_on": "2026-11-18",
-      "official_source": "https://www.yeoncheon.go.kr/www/contents.do?key=3411",
-      "note": "Symbol-specific notice restricts use to nonprofit/public purposes and prohibits changes; general footer separately says Type 1. Do not infer unrestricted reuse from footer."
-    },
-    {
       "id": "gangwon-hoengseong",
       "name": "횡성군",
       "reason": "reuse_permission_unverified",
@@ -33,28 +22,6 @@
       ],
       "checked_on": "2026-11-18",
       "official_source": "https://www.pc.go.kr/portal/intro/intro-summary/intro-summary-symbol",
-      "note": "Official symbol page labels KOGL Type 4."
-    },
-    {
-      "id": "chungbuk-okcheon",
-      "name": "옥천군",
-      "reason": "restricted_use_terms",
-      "candidates": [
-        "File:Flag of Okcheon.svg"
-      ],
-      "checked_on": "2026-11-18",
-      "official_source": "https://www.oc.go.kr/www/contents.do?key=2616",
-      "note": "Official symbol page explicitly labels KOGL Type 4 (attribution, noncommercial, no derivatives). A third-party Type 1 claim was not accepted over the live official page. No logo added."
-    },
-    {
-      "id": "chungbuk-yeongdong",
-      "name": "영동군",
-      "reason": "restricted_use_terms",
-      "candidates": [
-        "File:Flag of Yeongdong.svg"
-      ],
-      "checked_on": "2026-11-18",
-      "official_source": "https://www.yd21.go.kr/kr/html/sub04/04030101.html",
       "note": "Official symbol page labels KOGL Type 4."
     },
     {
@@ -89,17 +56,6 @@
       "checked_on": "2026-11-18",
       "official_source": "https://www.eumseong.go.kr/www/contents.do?key=410",
       "note": "Official CI page labels KOGL Type 4; no unrestricted redistribution/conversion permission established."
-    },
-    {
-      "id": "chungnam-cheongyang",
-      "name": "청양군",
-      "reason": "reuse_permission_unverified",
-      "candidates": [
-        "File:Flag of Cheongyang.svg"
-      ],
-      "official_source": "https://www.cheongyang.go.kr/kor/sub05_03_01.do",
-      "checked_on": "2026-11-18",
-      "note": "Official symbol page links simbol.ai and presents symbol usage guidance. File content and item-specific badge redistribution permission remain unverified; no logo added."
     },
     {
       "id": "gyeongnam-hapcheon",

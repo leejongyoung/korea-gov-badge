@@ -4,7 +4,7 @@
 
 행정구역 기준일: **2026-07-01** · 출처 확인일: **2026-11-18**
 
-**배지 214개**: 광역 16곳, 기초 227곳 중 196곳, 통합 전 광역 2곳입니다. 기초 31곳은 로고 대기로 아직 배지가 없습니다.
+**배지 218개**: 광역 16곳, 기초 227곳 중 200곳, 통합 전 광역 2곳입니다. 기초 27곳은 로고 대기로 아직 배지가 없습니다.
 
 [광역자치단체](#광역자치단체) · [기초자치단체](#기초자치단체) · [통합 전 명칭](#통합-전-명칭) · [자료와 출처](#자료와-출처)
 
@@ -185,7 +185,7 @@
 | 양주시 | 시 | `gyeonggi-yangju` | 로고 포함 | ![양주시](../badges/gyeonggi-yangju/flat.svg) |
 | 양평군 | 군 | `gyeonggi-yangpyeong` | 로고 포함 | ![경기도 양평군](../badges/gyeonggi-yangpyeong/flat.svg) |
 | 여주시 | 시 | `gyeonggi-yeoju` | 로고 포함 | ![여주시](../badges/gyeonggi-yeoju/flat.svg) |
-| 연천군 | 군 | `gyeonggi-yeoncheon` | 로고 대기 | — |
+| 연천군 | 군 | `gyeonggi-yeoncheon` | 로고 포함 | ![연천군](../badges/gyeonggi-yeoncheon/flat.svg) |
 | 용인시 | 시 | `gyeonggi-yongin` | 로고 포함 | ![용인시](../badges/gyeonggi-yongin/flat.svg) |
 
 ### 강원특별자치도
@@ -228,8 +228,8 @@
 | 제천시 | 시 | `chungbuk-jecheon` | 로고 포함 | ![제천시](../badges/chungbuk-jecheon/flat.svg) |
 | 증평군 | 군 | `chungbuk-jeungpyeong` | 로고 대기 | — |
 | 진천군 | 군 | `chungbuk-jincheon` | 로고 포함 | ![충청북도 진천군](../badges/chungbuk-jincheon/flat.svg) |
-| 옥천군 | 군 | `chungbuk-okcheon` | 로고 대기 | — |
-| 영동군 | 군 | `chungbuk-yeongdong` | 로고 대기 | — |
+| 옥천군 | 군 | `chungbuk-okcheon` | 로고 포함 | ![옥천군](../badges/chungbuk-okcheon/flat.svg) |
+| 영동군 | 군 | `chungbuk-yeongdong` | 로고 포함 | ![영동군](../badges/chungbuk-yeongdong/flat.svg) |
 
 ### 충청남도
 
@@ -241,7 +241,7 @@
 | 보령시 | 시 | `chungnam-boryeong` | 로고 포함 | ![보령시](../badges/chungnam-boryeong/flat.svg) |
 | 부여군 | 군 | `chungnam-buyeo` | 로고 포함 | ![충청남도 부여군](../badges/chungnam-buyeo/flat.svg) |
 | 천안시 | 시 | `chungnam-cheonan` | 로고 포함 | ![천안시](../badges/chungnam-cheonan/flat.svg) |
-| 청양군 | 군 | `chungnam-cheongyang` | 로고 대기 | — |
+| 청양군 | 군 | `chungnam-cheongyang` | 로고 포함 | ![청양군](../badges/chungnam-cheongyang/flat.svg) |
 | 당진시 | 시 | `chungnam-dangjin` | 로고 포함 | ![당진시](../badges/chungnam-dangjin/flat.svg) |
 | 금산군 | 군 | `chungnam-geumsan` | 로고 포함 | ![충청남도 금산군](../badges/chungnam-geumsan/flat.svg) |
 | 공주시 | 시 | `chungnam-gongju` | 로고 포함 | ![공주시](../badges/chungnam-gongju/flat.svg) |
