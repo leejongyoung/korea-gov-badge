@@ -1096,24 +1096,27 @@
     {
       "id": "kribb",
       "name": "한국생명공학연구원",
-      "registered": false,
-      "catalogue_paths": [],
+      "registered": true,
+      "catalogue_paths": [
+        "badges/kribb/flat.svg",
+        "badges/한국생명공학연구원/flat.svg"
+      ],
       "catalogue_path_check": true,
-      "logo_file": null,
-      "logo_sha256": null,
-      "recorded_logo_sha256": null,
-      "recorded_original_sha256": "e2212e06f2ee6136a9a6fce44cbf44177a5ef2ccd45d402ef9e392d99eb2b54d",
-      "source_url": "https://www.kribb.re.kr/kor/sub01/sub01_07_01.jsp",
-      "download_url": "https://www.kribb.re.kr/file/ci.zip",
+      "logo_file": "assets/logos/kribb.svg",
+      "logo_sha256": "da30e94e61257a0fe25f683857815137d4f6a64a0a1f2a6e2b98ec290e03829c",
+      "recorded_logo_sha256": "da30e94e61257a0fe25f683857815137d4f6a64a0a1f2a6e2b98ec290e03829c",
+      "recorded_original_sha256": "912bbdfb358c01086cf3497113eefc97b4bf3c7ca398eabb58370df44c1fbc77",
+      "source_url": "https://www.kribb.re.kr/kor/img/include/logo.png",
+      "download_url": "https://www.kribb.re.kr/kor/img/include/logo.png",
       "source_kind": "official",
       "prior_evidence_date": "2026-11-18",
       "prior_review": "로고 타입·시그니처·색상 지침과 일부 색상 변경 시 관리부서 협의 안내를 확인했다. 공공저작물 문의 안내가 있으나, 해당 AI 파일의 배지 재배포 조건은 확인하지 못했다.",
       "restrictions": "로고 타입·시그니처·색상 지침과 일부 색상 변경 시 관리부서 협의 안내를 확인했다. 공공저작물 문의 안내가 있으나, 해당 AI 파일의 배지 재배포 조건은 확인하지 못했다.",
       "official_shape_colour_ci_bi_complete_symbol_review": "pending",
       "render_comparison": "pending",
-      "status": "not_implemented",
+      "status": "implemented",
       "complete": false,
-      "next_action": "공식 CI 원본 확보·변환·시각 대조·기관 등록·한영 배지 검증",
+      "next_action": "이미지 임베드 유지",
       "download_recheck": {
         "utc": "2026-11-18T22:02:31.350698+00:00",
         "bytes": 856393,
@@ -1122,7 +1125,8 @@
         "final_url": "https://www.kribb.re.kr/file/ci.zip",
         "recorded_hash_matches": true,
         "note": "수신 바이트만 검증. HTML 오류문·빈 원본·현행성·시각일치는 별도 검사 필요."
-      }
+      },
+      "drawing_elements": 1
     },
     {
       "id": "kriss",

@@ -2,7 +2,7 @@
 
 [사용법](../README.md) · [전체 배지 색인](index.md) · [중앙정부](central-gov.md) · [지방자치단체](local-gov.md)
 
-**45곳 중 44곳 제공 · 1곳 로고 대기**
+**45곳 중 45곳 제공 · 0곳 로고 대기**
 
 - **CI 포함**: 기관 로고를 넣은 배지가 있습니다. 주소에는 영문 약칭이 아닌 표의 **식별자**를 사용하세요.
 - **로고 대기**: 아직 배지가 없습니다. [대기 사유와 조사 기록](public-logo-pending.json)의 후보 식별자는 배지 주소로 사용할 수 없습니다.
@@ -67,7 +67,7 @@
 | **한국전자통신연구원** | Electronics and Telecommunications Research Institute | `etri` | CI 포함 | ![한국전자통신연구원](../badges/etri/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **한국항공우주연구원** | Korea Aerospace Research Institute | `kari` | CI 포함 | ![한국항공우주연구원](../badges/kari/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **한국원자력연구원** | Korea Atomic Energy Research Institute | `kaeri` | CI 포함 | ![한국원자력연구원](../badges/kaeri/flat.svg) |
-| **한국생명공학연구원** | Korea Research Institute of Bioscience and Biotechnology | `kribb` | 로고 대기 | — |
+| **한국생명공학연구원** | Korea Research Institute of Bioscience and Biotechnology | `kribb` | CI 포함 | ![한국생명공학연구원](../badges/kribb/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **한국표준과학연구원** | Korea Research Institute of Standards and Science | `kriss` | CI 포함 | ![한국표준과학연구원](../badges/kriss/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **한국화학연구원** | Korea Research Institute of Chemical Technology | `krict` | CI 포함 | ![한국화학연구원](../badges/krict/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 

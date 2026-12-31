@@ -3351,5 +3351,22 @@
       "폐기물"
     ],
     "logo": "keco"
+  },
+  {
+    "id": "kribb",
+    "name": "한국생명공학연구원",
+    "short_name": "한국생명공학연구원",
+    "en_name": "Korea Research Institute of Bioscience and Biotechnology",
+    "en_short": "KRIBB",
+    "type": "출연연구기관",
+    "homepage": "https://www.kribb.re.kr",
+    "keywords": [
+      "생명공학",
+      "한국생명공학연구원",
+      "KRIBB",
+      "바이오",
+      "생명공"
+    ],
+    "logo": "kribb"
   }
 ]

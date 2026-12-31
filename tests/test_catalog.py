@@ -93,14 +93,15 @@ class CatalogTests(unittest.TestCase):
         text = (ROOT / 'docs/public-enterprises.md').read_text()
         for original, replacement in (('**한국전력공사**', '**한국가스공사**'),
                                       ('**한국지역난방공사**', '**인천국제공항공사**'),
-                                      ('| 로고 대기 |', '| CI 포함 |')):
+                                      ('| CI 포함 | ![한국전자통신연구원](../badges/etri/flat.svg)', '| CI 포함 |')):
             with self.subTest(original=original):
                 self.assertTrue(self.check_public(text.replace(original, replacement, 1)))
 
-    def test_wrong_ci_in_pending_row_is_rejected(self):
+    def test_wrong_ci_in_implemented_row_is_rejected(self):
         text = (ROOT / 'docs/public-enterprises.md').read_text()
-        text = text.replace('| 로고 대기 |', '| ![BPA](../badges/bpa/flat.svg) |', 1)
-        self.assertTrue(any('unimplemented' in p for p in self.check_public(text)))
+        text = text.replace('![한국전자통신연구원](../badges/etri/flat.svg)',
+                            '![한국생명공학연구원](../badges/kribb/flat.svg)', 1)
+        self.assertTrue(any('identity/marker' in p for p in self.check_public(text)))
 
     def test_wrong_ci_or_duplicate_cell_in_available_row_is_rejected(self):
         text = (ROOT / 'docs/public-enterprises.md').read_text()

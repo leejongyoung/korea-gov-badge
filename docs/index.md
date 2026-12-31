@@ -2,7 +2,7 @@
 
 [사용법과 분야별 미리보기](../README.md) · [출처와 이용 조건](logo-attribution.md)
 
-총 321개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
+총 322개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
 
 <!-- python3 scripts/catalog.py --write-index -->
 
@@ -305,6 +305,7 @@
 | [한국도로공사](../badges/ex/flat.svg) | `ex` | 한국도로공사 | Korea Expressway Corporation · EX | 준시장형공기업 | 개별 심벌 |
 | [한국마사회](../badges/kra/flat.svg) | `kra` | 한국마사회 | Korea Racing Authority · KRA | 준시장형공기업 | 개별 심벌 |
 | [한국부동산원](../badges/reb/flat.svg) | `reb` | 한국부동산원 | Korea Real Estate Board · REB | 준시장형공기업 | 개별 심벌 |
+| [한국생명공학연구원](../badges/kribb/flat.svg) | `kribb` | 한국생명공학연구원 | Korea Research Institute of Bioscience and Biotechnology · KRIBB | 출연연구기관 | 개별 심벌 |
 | [한국소비자원](../badges/kca/flat.svg) | `kca` | 소비자원 | Korea Consumer Agency · KCA | 준정부기관 | 개별 심벌 |
 | [한국수력원자력](../badges/khnp/flat.svg) | `khnp` | 한국수력원자력 | Korea Hydro & Nuclear Power · KHNP | 시장형공기업 | 개별 심벌 |
 | [한국수자원공사](../badges/kwater/flat.svg) | `kwater` | 한국수자원공사 | Korea Water Resources Corporation · K-water | 준시장형공기업 | 개별 심벌 |

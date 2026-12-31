@@ -1,11 +1,4 @@
 {
   "note": "Only individually checked entries carry checked_on and evidence. Other candidates remain unverified. Do not treat missing artwork as implemented. No permission request was sent to institutions.",
-  "items": [
-    {
-      "id": "kribb",
-      "name": "한국생명공학연구원",
-      "status": "pending_logo",
-      "reason": "not_yet_verified"
-    }
-  ]
+  "items": []
 }

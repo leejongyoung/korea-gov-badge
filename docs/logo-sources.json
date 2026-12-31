@@ -2267,6 +2267,26 @@
       "restrictions": "공식 CI. 상표 사용 조건은 기관 안내 참조.",
       "implementation_basis": "사용자 기여 지시… Issue #3. 선례(kdhc·ipa 등)와 동일한 처리. 헤더 CI는 이미지 기반 렌더.",
       "current_brand_review": "pending"
+    },
+    {
+      "id": "kribb",
+      "name": "한국생명공학연구원",
+      "source_kind": "official",
+      "source_url": "https://www.kribb.re.kr/kor/img/include/logo.png",
+      "source_title": "공식 홈페이지 헤더 CI",
+      "source_page": "https://www.kribb.re.kr",
+      "policy_url": "https://www.kribb.re.kr",
+      "license_as_listed": "Not established",
+      "permission_status": "not_verified",
+      "reuse_permission_confirmed": false,
+      "original_sha256": "912bbdfb358c01086cf3497113eefc97b4bf3c7ca398eabb58370df44c1fbc77",
+      "logo_sha256": "da30e94e61257a0fe25f683857815137d4f6a64a0a1f2a6e2b98ec290e03829c",
+      "note": "헤더 CI는 이미지 기반 렌더. 리사이즈 후 내장. 출처·재배포 허락 미확인.",
+      "checked_on": "2026-12-31",
+      "retrieved_on": "2026-12-31",
+      "restrictions": "공식 CI. 상표 사용 조건은 기관 안내 참조.",
+      "implementation_basis": "사용자 기여 지시… Issue #4. 선례(kdhc 등)와 동일한 처리. 헤더 CI는 이미지 기반 렌더.",
+      "current_brand_review": "pending"
     }
   ]
 }
