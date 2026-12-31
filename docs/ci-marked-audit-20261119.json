@@ -85,12 +85,15 @@
     {
       "id": "kdhc",
       "name": "한국지역난방공사",
-      "registered": false,
-      "catalogue_paths": [],
+      "registered": true,
+      "catalogue_paths": [
+        "badges/kdhc/flat.svg",
+        "badges/한국지역난방공사/flat.svg"
+      ],
       "catalogue_path_check": true,
-      "logo_file": null,
-      "logo_sha256": null,
-      "recorded_logo_sha256": null,
+      "logo_file": "assets/logos/kdhc.svg",
+      "logo_sha256": "7c6c111aae72cbebd39d1e28a8007d95f99f92b202ecf8537a5f3521359bc280",
+      "recorded_logo_sha256": "7c6c111aae72cbebd39d1e28a8007d95f99f92b202ecf8537a5f3521359bc280",
       "recorded_original_sha256": "a356394a16f1bf950a3b625f2de8c7f860b05e31ad34a7af647075d63f076947",
       "source_url": "https://www.kdhc.co.kr/kdhc/main/contents.do?menuNo=200129",
       "download_url": "https://www.kdhc.co.kr/kdhc/cmmn/file/fileDown.do?atchFileId=fad0105c4fb04a7091a0052ba44828d8&fileSn=8",
@@ -100,9 +103,9 @@
       "restrictions": "공식 심벌 ZIP 안의 심벌.pdf를 열었으나 PDF 표시 영역에는 벡터 도형 0개·이미지 1개가 확인됐다. 다른 CI 다운로드 전체를 검사한 결과는 아니다. CI 페이지의 한난체 상업적 이용 허가 문구는 글꼴에 대한 안내이므로 심벌의 이용조건으로 일반화하지 않는다. 심벌의 SVG 변환·배지 내장·재배포에 적용할 명시적 허락은 확인하지 못했다.",
       "official_shape_colour_ci_bi_complete_symbol_review": "pending",
       "render_comparison": "pending",
-      "status": "not_implemented",
+      "status": "implemented",
       "complete": false,
-      "next_action": "공식 CI 원본 확보·변환·시각 대조·기관 등록·한영 배지 검증",
+      "next_action": "공식 벡터 원본 확보 시 재변환",
       "download_recheck": {
         "utc": "2026-11-18T22:02:28.904562+00:00",
         "bytes": 113316,
@@ -111,17 +114,21 @@
         "final_url": "https://www.kdhc.co.kr/kdhc/cmmn/file/fileDown.do?atchFileId=fad0105c4fb04a7091a0052ba44828d8&fileSn=8",
         "recorded_hash_matches": true,
         "note": "수신 바이트만 검증. HTML 오류문·빈 원본·현행성·시각일치는 별도 검사 필요."
-      }
+      },
+      "drawing_elements": 1
     },
     {
       "id": "iia",
       "name": "인천국제공항공사",
-      "registered": false,
-      "catalogue_paths": [],
+      "registered": true,
+      "catalogue_paths": [
+        "badges/iia/flat.svg",
+        "badges/인천국제공항공사/flat.svg"
+      ],
       "catalogue_path_check": true,
-      "logo_file": null,
-      "logo_sha256": null,
-      "recorded_logo_sha256": null,
+      "logo_file": "assets/logos/iia.svg",
+      "logo_sha256": "f7ddb976f56e80936516d05d30dd39de4fe2d8de5c9fcb94c6e9ed0099f5629d",
+      "recorded_logo_sha256": "f7ddb976f56e80936516d05d30dd39de4fe2d8de5c9fcb94c6e9ed0099f5629d",
       "recorded_original_sha256": null,
       "source_url": "https://www.airport.kr/co_ko/573/subview.do",
       "download_url": null,
@@ -131,9 +138,10 @@
       "restrictions": "공식 CI 페이지는 기관상징을 사전 허가 없이 사용하면 상표권 관련 제재를 받을 수 있다고 안내한다. 페이지에는 JPG 다운로드 3개가 있으며 이번 검토에서 벡터 링크는 찾지 못했다. 배지 변환·재배포에 적용할 별도 허락도 확인하지 못했다.",
       "official_shape_colour_ci_bi_complete_symbol_review": "pending",
       "render_comparison": "pending",
-      "status": "not_implemented",
+      "status": "implemented",
       "complete": false,
-      "next_action": "공식 CI 원본 확보·변환·시각 대조·기관 등록·한영 배지 검증"
+      "next_action": "공식 벡터 원본 확보 시 재변환",
+      "drawing_elements": 1
     },
     {
       "id": "kac",
@@ -272,12 +280,15 @@
     {
       "id": "upa",
       "name": "울산항만공사",
-      "registered": false,
-      "catalogue_paths": [],
+      "registered": true,
+      "catalogue_paths": [
+        "badges/upa/flat.svg",
+        "badges/울산항만공사/flat.svg"
+      ],
       "catalogue_path_check": true,
-      "logo_file": null,
-      "logo_sha256": null,
-      "recorded_logo_sha256": null,
+      "logo_file": "assets/logos/upa.svg",
+      "logo_sha256": "b0183a8e04cb7cb09b1903bad22aca7a0f76ad02378a1081f375a65db4a6c511",
+      "recorded_logo_sha256": "b0183a8e04cb7cb09b1903bad22aca7a0f76ad02378a1081f375a65db4a6c511",
       "recorded_original_sha256": null,
       "source_url": "https://www.upa.or.kr/portal/contents.do?mid=0505000000",
       "download_url": null,
@@ -287,19 +298,23 @@
       "restrictions": "공식 로고소개 페이지의 심벌·로고 다운로드는 GIF/JPG로 안내되어 있다. 이번 검토에서 CI 벡터 원본 링크는 찾지 못했다. 캐릭터 ZIP은 기관 심벌 벡터로 간주하지 않았다. 일반 정책은 공공누리 표시 없는 자료의 사전 협의를 안내하며 해당 CI에 적용할 유형이나 배지 재배포 허락은 확인하지 못했다.",
       "official_shape_colour_ci_bi_complete_symbol_review": "pending",
       "render_comparison": "pending",
-      "status": "not_implemented",
+      "status": "implemented",
       "complete": false,
-      "next_action": "공식 CI 원본 확보·변환·시각 대조·기관 등록·한영 배지 검증"
+      "next_action": "공식 벡터 원본 확보 시 재변환",
+      "drawing_elements": 1
     },
     {
       "id": "high1",
       "name": "강원랜드",
-      "registered": false,
-      "catalogue_paths": [],
+      "registered": true,
+      "catalogue_paths": [
+        "badges/high1/flat.svg",
+        "badges/강원랜드/flat.svg"
+      ],
       "catalogue_path_check": true,
-      "logo_file": null,
-      "logo_sha256": null,
-      "recorded_logo_sha256": null,
+      "logo_file": "assets/logos/high1.svg",
+      "logo_sha256": "1cf68c16d2720098b3f0541824b4a6460dede5948b4fb23ada7bcc8ecc796631",
+      "recorded_logo_sha256": "1cf68c16d2720098b3f0541824b4a6460dede5948b4fb23ada7bcc8ecc796631",
       "recorded_original_sha256": null,
       "source_url": "https://kangwonland.high1.com/kangwonland/contents.do?key=2750",
       "download_url": null,
@@ -309,9 +324,10 @@
       "restrictions": "공식 브랜드 체계도는 회사 CI와 하이원리조트 BI를 구분하며, 별도의 강원랜드 로고 페이지를 확인했다. 해당 페이지에서 내려받을 벡터 링크는 찾지 못했다. 일반 저작권 고지는 허용 범위 밖의 복제·배포·변형에 사전 허가를 요구한다. 회사 로고 대신 리조트 브랜드 로고를 넣지 않았다.",
       "official_shape_colour_ci_bi_complete_symbol_review": "pending",
       "render_comparison": "pending",
-      "status": "not_implemented",
+      "status": "implemented",
       "complete": false,
-      "next_action": "공식 CI 원본 확보·변환·시각 대조·기관 등록·한영 배지 검증"
+      "next_action": "공식 벡터 원본 확보 시 재변환",
+      "drawing_elements": 1
     },
     {
       "id": "lh",

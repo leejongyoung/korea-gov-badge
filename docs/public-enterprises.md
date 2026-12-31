@@ -2,7 +2,7 @@
 
 [사용법](../README.md) · [전체 배지 색인](index.md) · [중앙정부](central-gov.md) · [지방자치단체](local-gov.md)
 
-**45곳 중 21곳 제공 · 24곳 로고 대기**
+**45곳 중 25곳 제공 · 20곳 로고 대기**
 
 - **CI 포함**: 기관 로고를 넣은 배지가 있습니다. 주소에는 영문 약칭이 아닌 표의 **식별자**를 사용하세요.
 - **로고 대기**: 아직 배지가 없습니다. [대기 사유와 조사 기록](public-logo-pending.json)의 후보 식별자는 배지 주소로 사용할 수 없습니다.
@@ -19,13 +19,13 @@
 | **한국전력공사** | Korea Electric Power Corporation | `kepco` | CI 포함 | ![한국전력공사](../badges/kepco/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **한국가스공사** | Korea Gas Corporation | `kogas` | CI 포함 | ![한국가스공사](../badges/kogas/flat.svg) |
 | **한국수력원자력** | Korea Hydro & Nuclear Power | `khnp` | CI 포함 | ![한국수력원자력](../badges/khnp/flat.svg) |
-| **한국지역난방공사** | Korea District Heating Corp. | `kdhc` | 로고 대기 | — |
-| **인천국제공항공사** | Incheon International Airport Corp. | `iia` | 로고 대기 | — |
+| **한국지역난방공사** | Korea District Heating Corp. | `kdhc` | CI 포함 | ![한국지역난방공사](../badges/kdhc/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **인천국제공항공사** | Incheon International Airport Corp. | `iia` | CI 포함 | ![인천국제공항공사](../badges/iia/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **한국공항공사** | Korea Airports Corporation | `kac` | CI 포함 | ![한국공항공사](../badges/kac/flat.svg) |
 | **부산항만공사** | Busan Port Authority | `bpa` | CI 포함 | ![부산항만공사](../badges/bpa/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **인천항만공사** | Incheon Port Authority | `ipa` | CI 포함 | ![인천항만공사](../badges/ipa/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **여수광양항만공사** | Yeosu Gwangyang Port Authority | `ygpa` | CI 포함 | ![여수광양항만공사](../badges/ygpa/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
-| **울산항만공사** | Ulsan Port Authority | `upa` | 로고 대기 | — |
+| **울산항만공사** | Ulsan Port Authority | `upa` | CI 포함 | ![울산항만공사](../badges/upa/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 
 ## 주택과 기반시설
 
@@ -75,7 +75,7 @@
 
 | 기관명 | 영문 표기 | 식별자 | 제공 상태 | 배지와 이용 조건 |
 | :--- | :--- | :--- | :--- | :--- |
-| **강원랜드** | Kangwon Land | `high1` | 로고 대기 | — |
+| **강원랜드** | Kangwon Land | `high1` | CI 포함 | ![강원랜드](../badges/high1/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **한국조폐공사** | Korea Minting and Security Printing Corp. | `komsco` | CI 포함 | ![한국조폐공사](../badges/komsco/flat.svg) |
 | **한국마사회** | Korea Racing Authority | `kra` | 로고 대기 | — |
 | **한국예술인복지재단** | Korean Artists Welfare Foundation | `kawf` | CI 포함 | ![한국예술인복지재단](../badges/kawf/flat.svg) |

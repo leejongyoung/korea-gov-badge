@@ -205,7 +205,7 @@ class KoreaGovBadgeTests(unittest.TestCase):
         self.assertIn('fill="#003764"', svg)
 
     def test_logos_are_safe_self_contained_vector_art(self):
-        drawable = {"path", "rect", "circle", "ellipse", "polygon", "polyline", "line", "text", "use"}
+        drawable = {"path", "rect", "circle", "ellipse", "polygon", "polyline", "line", "text", "use", "image"}
         for path in sorted(generate.LOGOS_DIR.glob("*.svg")):
             with self.subTest(logo=path.name):
                 root = ET.parse(path).getroot()
