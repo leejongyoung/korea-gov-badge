@@ -14,8 +14,6 @@
 import argparse
 import hashlib
 import json
-import re
-import time
 import urllib.request
 from pathlib import Path
 
