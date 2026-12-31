@@ -98,7 +98,39 @@ class AuditBehaviorTests(unittest.TestCase):
             self.assertEqual(items["a"]["note"], "원본 404")
             self.assertEqual(items["b"]["note"], "요청 실패 HTTP 429")
             self.assertEqual(items["c"]["note"], "원본 해시 불일치")
-            self.assertIn("동일 0건, 404 1건, 요청 실패 1건, 불일치 1건", out)
+
+    def test_failure_appends_to_existing_note(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            sources = {"items": [
+                {"id": "a", "original_sha256": hashlib.sha256(b"ok").hexdigest(),
+                 "source_url": "https://upload.wikimedia.org/w/a.svg",
+                 "note": "공식 사이트 헤더 로고."},
+                {"id": "b", "original_sha256": "bb" * 32,
+                 "source_url": "https://upload.wikimedia.org/w/b.svg"},
+            ]}
+            path = Path(tmp) / "logo-sources.json"
+            path.write_text(json.dumps(sources))
+            responses = {
+                "a.svg": urllib.error.HTTPError("u", 404, "x", {}, None),
+                "b.svg": urllib.error.URLError("연결 실패"),
+            }
+
+            def fetch(url, timeout=20):
+                response = responses[url.rsplit("/", 1)[-1]]
+                if isinstance(response, Exception):
+                    raise response
+                return response
+
+            with mock.patch.object(audit, "SOURCES", path), \
+                 mock.patch.object(audit, "fetch", side_effect=fetch), \
+                 mock.patch.object(sys, "argv", ["audit_logo_sources.py", "--delay", "0"]), \
+                 contextlib.redirect_stdout(io.StringIO()) as out:
+                code = audit.main()
+            items = {item["id"]: item for item in json.loads(path.read_text())["items"]}
+            self.assertEqual(code, 0)
+            self.assertEqual(items["a"]["note"], "공식 사이트 헤더 로고. 원본 404")
+            self.assertEqual(items["b"]["note"], "요청 실패")
+            self.assertIn("동일 0건, 404 1건, 요청 실패 1건, 불일치 0건", out.getvalue())
 
     def test_offsite_sources_are_skipped(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -130,7 +162,7 @@ class AuditBehaviorTests(unittest.TestCase):
             })
             items = {item["id"]: item for item in data["items"]}
             self.assertEqual(code, 0)
-            self.assertEqual(items["a"]["note"], "요청 실패")
+            self.assertEqual(items["a"]["note"], "원본 404 요청 실패")
             self.assertEqual(items["b"]["note"], "요청 실패")
             self.assertIn("요청 실패 2건", out)
 

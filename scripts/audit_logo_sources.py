@@ -54,20 +54,24 @@ def main() -> int:
         try:
             content = fetch(url)
         except urllib.error.HTTPError as error:
-            if error.code == 404:
-                missing += 1
-                item["note"] = "원본 404"
-            else:
-                failed += 1
-                item["note"] = f"요청 실패 HTTP {error.code}"
+            failure = "원본 404" if error.code == 404 else f"요청 실패 HTTP {error.code}"
+            missing += failure == "원본 404"
+            failed += failure != "원본 404"
+            note = item.get("note", "")
+            if failure not in note:
+                item["note"] = f"{note} {failure}".strip() if note else failure
             continue
         except (urllib.error.URLError, TimeoutError, OSError):
             failed += 1
-            item["note"] = "요청 실패"
+            note = item.get("note", "")
+            if "요청 실패" not in note:
+                item["note"] = f"{note} 요청 실패".strip() if note else "요청 실패"
             continue
         if sha256(content) != item["original_sha256"]:
             mismatched += 1
-            item["note"] = "원본 해시 불일치"
+            note = item.get("note", "")
+            if "원본 해시 불일치" not in note:
+                item["note"] = f"{note} 원본 해시 불일치".strip() if note else "원본 해시 불일치"
             continue
         if item.get("note") in ("원본 404", "원본 해시 불일치"):
             del item["note"]
