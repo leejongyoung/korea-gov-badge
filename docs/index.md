@@ -2,7 +2,7 @@
 
 [사용법과 분야별 미리보기](../README.md) · [출처와 이용 조건](logo-attribution.md)
 
-총 298개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
+총 302개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
 
 <!-- python3 scripts/catalog.py --write-index -->
 
@@ -14,6 +14,7 @@
 | [강릉시](../badges/gangwon-gangneung/flat.svg) | `gangwon-gangneung` | 강릉시 | Gangneung City · GANGNEUNG | 강원특별자치도 시 | 개별 심벌 |
 | [강북구](../badges/seoul-gangbuk/flat.svg) | `seoul-gangbuk` | 강북구 | Gangbuk-gu · GANGBUK | 서울특별시 자치구 | 개별 심벌 |
 | [강서구](../badges/seoul-gangseo/flat.svg) | `seoul-gangseo` | 강서구 | Gangseo-gu · GANGSEO | 서울특별시 자치구 | 개별 심벌 |
+| [강원랜드](../badges/high1/flat.svg) | `high1` | 강원랜드 | Kangwon Land · 강원랜드 | 시장형공기업 | 개별 심벌 |
 | [강원특별자치도](../badges/gangwon/flat.svg) | `gangwon` | 강원도 | Gangwon State · GANGWON | 광역자치단체 | 개별 심벌 |
 | [강원특별자치도 고성군](../badges/gangwon-goseong/flat.svg) | `gangwon-goseong` | 고성군 | Goseong County · GOSEONG | 강원특별자치도 군 | 개별 심벌 |
 | [강원특별자치도 양구군](../badges/gangwon-yanggu/flat.svg) | `gangwon-yanggu` | 양구군 | Yanggu County · YANGGU | 강원특별자치도 군 | 개별 심벌 |
@@ -193,6 +194,7 @@
 | [우주항공청](../badges/kasa/flat.svg) | `kasa` | 우주청 | Korea AeroSpace Administration · KASA | 청 | 개별 심벌 |
 | [울산광역시](../badges/ulsan/flat.svg) | `ulsan` | 울산시 | Ulsan Metropolitan City · ULSAN | 광역자치단체 | 개별 심벌 |
 | [울산광역시 울주군](../badges/ulsan-ulju/flat.svg) | `ulsan-ulju` | 울주군 | Ulju County · ULJU | 울산광역시 군 | 개별 심벌 |
+| [울산항만공사](../badges/upa/flat.svg) | `upa` | 울산항만공사 | Ulsan Port Authority · UPA | 시장형공기업 | 개별 심벌 |
 | [원자력안전위원회](../badges/nssc/flat.svg) | `nssc` | 원안위 | Nuclear Safety and Security Commission · NSSC | 위원회 | 정부상징 |
 | [원주시](../badges/gangwon-wonju/flat.svg) | `gangwon-wonju` | 원주시 | Wonju City · WONJU | 강원특별자치도 시 | 개별 심벌 |
 | [은평구](../badges/seoul-eunpyeong/flat.svg) | `seoul-eunpyeong` | 은평구 | Eunpyeong-gu · EUNPYEONG | 서울특별시 자치구 | 개별 심벌 |
@@ -213,6 +215,7 @@
 | [인천광역시 영종구](../badges/incheon-yeongjong/flat.svg) | `incheon-yeongjong` | 영종구 | Yeongjong District · YEONGJONG | 인천광역시 자치구 | 개별 심벌 |
 | [인천광역시 옹진군](../badges/incheon-ongjin/flat.svg) | `incheon-ongjin` | 옹진군 | Ongjin County · ONGJIN | 인천광역시 군 | 개별 심벌 |
 | [인천광역시 제물포구](../badges/incheon-jemulpo/flat.svg) | `incheon-jemulpo` | 제물포구 | Jemulpo District · JEMULPO | 인천광역시 자치구 | 개별 심벌 |
+| [인천국제공항공사](../badges/iia/flat.svg) | `iia` | 인천국제공항공사 | Incheon International Airport Corp. · IIAC | 시장형공기업 | 개별 심벌 |
 | [인천항만공사](../badges/ipa/flat.svg) | `ipa` | 인천항만공사 | Incheon Port Authority · IPA | 시장형공기업 | 개별 심벌 |
 | [재외동포청](../badges/oka/flat.svg) | `oka` | 동포청 | Overseas Koreans Agency · OKA | 청 | 정부상징 |
 | [재정경제부](../badges/mofe/flat.svg) | `mofe` | 재경부 | Ministry of Finance and Economy · MOFE | 부 | 정부상징 |
@@ -296,6 +299,7 @@
 | [한국전력공사](../badges/kepco/flat.svg) | `kepco` | 한국전력공사 | Korea Electric Power Corporation · KEPCO | 시장형공기업 | 개별 심벌 |
 | [한국전자통신연구원](../badges/etri/flat.svg) | `etri` | ETRI | Electronics and Telecommunications Research Institute · ETRI | 연구기관 | 개별 심벌 |
 | [한국조폐공사](../badges/komsco/flat.svg) | `komsco` | 한국조폐공사 | Korea Minting and Security Printing Corp. · KOMSCO | 준시장형공기업 | 개별 심벌 |
+| [한국지역난방공사](../badges/kdhc/flat.svg) | `kdhc` | 한국지역난방공사 | Korea District Heating Corp. · KDHc | 시장형공기업 | 개별 심벌 |
 | [한국철도공사](../badges/korail/flat.svg) | `korail` | 한국철도공사 | Korea Railroad Corporation · KORAIL | 준시장형공기업 | 개별 심벌 |
 | [한국표준과학연구원](../badges/kriss/flat.svg) | `kriss` | KRISS | Korea Research Institute of Standards and Science · KRISS | 연구기관 | 개별 심벌 |
 | [한국항공우주연구원](../badges/kari/flat.svg) | `kari` | KARI | Korea Aerospace Research Institute · KARI | 연구기관 | 개별 심벌 |
