@@ -2,7 +2,7 @@
 
 [사용법과 분야별 미리보기](../README.md) · [출처와 이용 조건](logo-attribution.md)
 
-총 308개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
+총 321개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
 
 <!-- python3 scripts/catalog.py --write-index -->
 
@@ -27,6 +27,7 @@
 | [강원특별자치도 화천군](../badges/gangwon-hwacheon/flat.svg) | `gangwon-hwacheon` | 화천군 | Hwacheon County · HWACHEON | 강원특별자치도 군 | 개별 심벌 |
 | [개인정보보호위원회](../badges/pipc/flat.svg) | `pipc` | 개보위 | Personal Information Protection Commission · PIPC | 위원회 | 정부상징 |
 | [거제시](../badges/gyeongnam-geoje/flat.svg) | `gyeongnam-geoje` | 거제시 | Geoje City · GEOJE | 경상남도 시 | 개별 심벌 |
+| [건강보험심사평가원](../badges/hira/flat.svg) | `hira` | 심사평가원 | Health Insurance Review & Assessment Service · HIRA | 준정부기관 | 개별 심벌 |
 | [검찰청](../badges/spo-legacy/flat.svg) | `spo-legacy` | 검찰청 | Supreme Prosecutors' Office · SPO | 청 (폐지) · 옛 명칭 | 개별 심벌 |
 | [경기도](../badges/gyeonggi/flat.svg) | `gyeonggi` | 경기도 | Gyeonggi-do · GYEONGGI | 광역자치단체 | 개별 심벌 |
 | [경기도 가평군](../badges/gyeonggi-gapyeong/flat.svg) | `gyeonggi-gapyeong` | 가평군 | Gapyeong County · GAPYEONG | 경기도 군 | 개별 심벌 |
@@ -83,15 +84,19 @@
 | [국가유산청](../badges/khs/flat.svg) | `khs` | 유산청 | Korea Heritage Service · KHS | 청 | 정부상징 |
 | [국가정보원](../badges/nis/flat.svg) | `nis` | 국정원 | National Intelligence Service · NIS | 원 | 개별 심벌 |
 | [국무조정실](../badges/opm/flat.svg) | `opm` | 국무조정실 | Office for Government Policy Coordination · OPC | 실 | 정부상징 |
+| [국민건강보험공단](../badges/nhis/flat.svg) | `nhis` | 건강보험공단 | National Health Insurance Service · NHIS | 준정부기관 | 개별 심벌 |
 | [국민권익위원회](../badges/acrc/flat.svg) | `acrc` | 권익위 | Anti-Corruption and Civil Rights Commission · ACRC | 위원회 | 정부상징 |
+| [국민연금공단](../badges/nps/flat.svg) | `nps` | 연금공단 | National Pension Service · NPS | 준정부기관 | 개별 심벌 |
 | [국방부](../badges/mnd/flat.svg) | `mnd` | 국방부 | Ministry of National Defense · MND | 부 | 개별 심벌 |
 | [국세청](../badges/nts/flat.svg) | `nts` | 국세청 | National Tax Service · NTS | 청 | 정부상징 |
 | [국토교통부](../badges/molit/flat.svg) | `molit` | 국토부 | Ministry of Land, Infrastructure and Transport · MOLIT | 부 | 정부상징 |
 | [군산시](../badges/jeonbuk-gunsan/flat.svg) | `jeonbuk-gunsan` | 군산시 | Gunsan City · GUNSAN | 전북특별자치도 시 | 개별 심벌 |
 | [군포시](../badges/gyeonggi-gunpo/flat.svg) | `gyeonggi-gunpo` | 군포시 | Gunpo City · GUNPO | 경기도 시 | 개별 심벌 |
+| [근로복지공단](../badges/kcomwel/flat.svg) | `kcomwel` | 근로복지공단 | Korea Workers' Compensation & Welfare Service · KCOMWEL | 준정부기관 | 개별 심벌 |
 | [금융위원회](../badges/fsc/flat.svg) | `fsc` | 금융위 | Financial Services Commission · FSC | 위원회 | 정부상징 |
 | [금천구](../badges/seoul-geumcheon/flat.svg) | `seoul-geumcheon` | 금천구 | Geumcheon-gu · GEUMCHEON | 서울특별시 자치구 | 개별 심벌 |
 | [기상청](../badges/kma/flat.svg) | `kma` | 기상청 | Korea Meteorological Administration · KMA | 청 | 정부상징 |
+| [기술보증기금](../badges/kibo/flat.svg) | `kibo` | 기술보증기금 | Korea Technology Credit Guarantee Fund · KIBO | 준정부기관 | 개별 심벌 |
 | [기획예산처](../badges/mpb/flat.svg) | `mpb` | 기획처 | Ministry of Planning and Budget · MPB | 처 | 정부상징 |
 | [기획재정부](../badges/moef/flat.svg) | `moef` | 기재부 | Ministry of Economy and Finance · MOEF | 부 · 옛 명칭 | 정부상징 |
 | [기후에너지환경부](../badges/mcee/flat.svg) | `mcee` | 기후부 | Ministry of Climate, Energy and Environment · MCEE | 부 | 정부상징 |
@@ -116,6 +121,7 @@
 | [대전광역시 대덕구](../badges/daejeon-daedeok/flat.svg) | `daejeon-daedeok` | 대덕구 | Daedeok District · DAEDEOK | 대전광역시 자치구 | 개별 심벌 |
 | [대전광역시 유성구](../badges/daejeon-yuseong/flat.svg) | `daejeon-yuseong` | 유성구 | Yuseong District · YUSEONG | 대전광역시 자치구 | 개별 심벌 |
 | [대통령비서실](../badges/president/flat.svg) | `president` | 대통령실 | Office of the President · PRESIDENT | 실 | 개별 심벌 |
+| [대한무역투자진흥공사](../badges/kotra/flat.svg) | `kotra` | 무역투자진흥공사 | Korea Trade-Investment Promotion Agency · KOTRA | 준정부기관 | 개별 심벌 |
 | [도봉구](../badges/seoul-dobong/flat.svg) | `seoul-dobong` | 도봉구 | Dobong-gu · DOBONG | 서울특별시 자치구 | 개별 심벌 |
 | [동대문구](../badges/seoul-dongdaemun/flat.svg) | `seoul-dongdaemun` | 동대문구 | Dongdaemun-gu · DONGDAEMUN | 서울특별시 자치구 | 개별 심벌 |
 | [동두천시](../badges/gyeonggi-dongducheon/flat.svg) | `gyeonggi-dongducheon` | 동두천시 | Dongducheon City · DONGDUCHEON | 경기도 시 | 개별 심벌 |
@@ -172,6 +178,7 @@
 | [순천시](../badges/jeonnam-gwangju-suncheon/flat.svg) | `jeonnam-gwangju-suncheon` | 순천시 | Suncheon City · SUNCHEON | 전남광주통합특별시 시 | 개별 심벌 |
 | [시흥시](../badges/gyeonggi-siheung/flat.svg) | `gyeonggi-siheung` | 시흥시 | Siheung City · SIHEUNG | 경기도 시 | 개별 심벌 |
 | [식품의약품안전처](../badges/mfds/flat.svg) | `mfds` | 식약처 | Ministry of Food and Drug Safety · MFDS | 처 | 정부상징 |
+| [신용보증기금](../badges/kodit/flat.svg) | `kodit` | 신용보증기금 | Korea Credit Guarantee Fund · KODIT | 준정부기관 | 개별 심벌 |
 | [아산시](../badges/chungnam-asan/flat.svg) | `chungnam-asan` | 아산시 | Asan City · ASAN | 충청남도 시 | 개별 심벌 |
 | [안동시](../badges/gyeongbuk-andong/flat.svg) | `gyeongbuk-andong` | 안동시 | Andong City · ANDONG | 경상북도 시 | 개별 심벌 |
 | [안산시](../badges/gyeonggi-ansan/flat.svg) | `gyeonggi-ansan` | 안산시 | Ansan City · ANSAN | 경기도 시 | 개별 심벌 |
@@ -249,6 +256,7 @@
 | [전북특별자치도 장수군](../badges/jeonbuk-jangsu/flat.svg) | `jeonbuk-jangsu` | 장수군 | Jangsu County · JANGSU | 전북특별자치도 군 | 개별 심벌 |
 | [전북특별자치도 진안군](../badges/jeonbuk-jinan/flat.svg) | `jeonbuk-jinan` | 진안군 | Jinan County · JINAN | 전북특별자치도 군 | 개별 심벌 |
 | [전주시](../badges/jeonbuk-jeonju/flat.svg) | `jeonbuk-jeonju` | 전주시 | Jeonju City · JEONJU | 전북특별자치도 시 | 개별 심벌 |
+| [정보통신산업진흥원](../badges/nipa/flat.svg) | `nipa` | 정보통신산업진흥원 | National IT Industry Promotion Agency · NIPA | 준정부기관 | 개별 심벌 |
 | [정읍시](../badges/jeonbuk-jeongeup/flat.svg) | `jeonbuk-jeongeup` | 정읍시 | Jeongeup City · JEONGEUP | 전북특별자치도 시 | 개별 심벌 |
 | [제주특별자치도](../badges/jeju/flat.svg) | `jeju` | 제주도 | Jeju Special Self-Governing Province · JEJU | 광역자치단체 | 개별 심벌 |
 | [제천시](../badges/chungbuk-jecheon/flat.svg) | `chungbuk-jecheon` | 제천시 | Jecheon City · JECHEON | 충청북도 시 | 개별 심벌 |
@@ -293,9 +301,11 @@
 | [한국과학기술연구원](../badges/kist/flat.svg) | `kist` | KIST | Korea Institute of Science and Technology · KIST | 연구기관 | 개별 심벌 |
 | [한국관광공사](../badges/kto/flat.svg) | `kto` | 한국관광공사 | Korea Tourism Organization · KTO | 준정부기관 | 개별 심벌 |
 | [한국광해광업공단](../badges/komir/flat.svg) | `komir` | 한국광해광업공단 | Korea Mine Rehabilitation and Mineral Resources Corp. · KOMIR | 준시장형공기업 | 개별 심벌 |
+| [한국데이터산업진흥원](../badges/kdata/flat.svg) | `kdata` | 데이터산업진흥원 | Korea Data Industry Promotion Agency · K-data | 준정부기관 | 개별 심벌 |
 | [한국도로공사](../badges/ex/flat.svg) | `ex` | 한국도로공사 | Korea Expressway Corporation · EX | 준시장형공기업 | 개별 심벌 |
 | [한국마사회](../badges/kra/flat.svg) | `kra` | 한국마사회 | Korea Racing Authority · KRA | 준시장형공기업 | 개별 심벌 |
 | [한국부동산원](../badges/reb/flat.svg) | `reb` | 한국부동산원 | Korea Real Estate Board · REB | 준시장형공기업 | 개별 심벌 |
+| [한국소비자원](../badges/kca/flat.svg) | `kca` | 소비자원 | Korea Consumer Agency · KCA | 준정부기관 | 개별 심벌 |
 | [한국수력원자력](../badges/khnp/flat.svg) | `khnp` | 한국수력원자력 | Korea Hydro & Nuclear Power · KHNP | 시장형공기업 | 개별 심벌 |
 | [한국수자원공사](../badges/kwater/flat.svg) | `kwater` | 한국수자원공사 | Korea Water Resources Corporation · K-water | 준시장형공기업 | 개별 심벌 |
 | [한국예술인복지재단](../badges/kawf/flat.svg) | `kawf` | 한국예술인복지재단 | Korean Artists Welfare Foundation · KAWF | 공공기관 | 개별 심벌 |
@@ -304,12 +314,15 @@
 | [한국전력공사](../badges/kepco/flat.svg) | `kepco` | 한국전력공사 | Korea Electric Power Corporation · KEPCO | 시장형공기업 | 개별 심벌 |
 | [한국전자통신연구원](../badges/etri/flat.svg) | `etri` | ETRI | Electronics and Telecommunications Research Institute · ETRI | 연구기관 | 개별 심벌 |
 | [한국조폐공사](../badges/komsco/flat.svg) | `komsco` | 한국조폐공사 | Korea Minting and Security Printing Corp. · KOMSCO | 준시장형공기업 | 개별 심벌 |
+| [한국지능정보사회진흥원](../badges/nia/flat.svg) | `nia` | 지능정보사회진흥원 | National IT Industry Promotion Agency · NIA | 준정부기관 | 개별 심벌 |
 | [한국지역난방공사](../badges/kdhc/flat.svg) | `kdhc` | 한국지역난방공사 | Korea District Heating Corp. · KDHc | 시장형공기업 | 개별 심벌 |
 | [한국철도공사](../badges/korail/flat.svg) | `korail` | 한국철도공사 | Korea Railroad Corporation · KORAIL | 준시장형공기업 | 개별 심벌 |
+| [한국콘텐츠진흥원](../badges/kocca/flat.svg) | `kocca` | 콘텐츠진흥원 | Korea Creative Content Agency · KOCCA | 준정부기관 | 개별 심벌 |
 | [한국토지주택공사](../badges/lh/flat.svg) | `lh` | 한국토지주택공사 | Korea Land and Housing Corporation · LH | 준시장형공기업 | 개별 심벌 |
 | [한국표준과학연구원](../badges/kriss/flat.svg) | `kriss` | KRISS | Korea Research Institute of Standards and Science · KRISS | 연구기관 | 개별 심벌 |
 | [한국항공우주연구원](../badges/kari/flat.svg) | `kari` | KARI | Korea Aerospace Research Institute · KARI | 연구기관 | 개별 심벌 |
 | [한국화학연구원](../badges/krict/flat.svg) | `krict` | KRICT | Korea Research Institute of Chemical Technology · KRICT | 연구기관 | 개별 심벌 |
+| [한국환경공단](../badges/keco/flat.svg) | `keco` | 환경공단 | Korea Environment Corporation · KECO | 준정부기관 | 개별 심벌 |
 | [해양경찰청](../badges/kcg/flat.svg) | `kcg` | 해경 | Korea Coast Guard · KCG | 청 | 개별 심벌 |
 | [해양수산부](../badges/mof/flat.svg) | `mof` | 해수부 | Ministry of Oceans and Fisheries · MOF | 부 | 정부상징 |
 | [행정안전부](../badges/mois/flat.svg) | `mois` | 행안부 | Ministry of the Interior and Safety · MOIS | 부 | 정부상징 |

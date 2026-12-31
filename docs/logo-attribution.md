@@ -81,4 +81,24 @@
 - 코레일은 공식 WEB Blue/LightBlue와 심벌 최소 폭20mm를 반영했다. 현재 intrinsic 크기에서 실제 도형 폭을 측정했으며 외부 CSS 축소·인쇄 시20mm를 보장하지 않는다. 공식 페이지의 제4유형 안내와 Commons PD 표기는 서로 다른 출처 정보이며, 후자가 전자의 이용조건을 해제한다는 뜻이 아니다.
 - KISA는 공식 표의 Main Blue/Blue/Dark Blue/Green/Dark Green RGB를, KTO는 심벌의4개 해당 RGB를 반영했다. 기존 Commons 원고의 도형·그라데이션/음영 구조는 유지했다. KTO 회색 로고타입은 원고 색을 보존했으며 심벌 색상표로 인증하지 않았다.
 
+
+## 준정부기관·IT/공공데이터 구현 묶음 (2026-12-31)
+
+이슈 #3의 13개 기관을 구현했다. 대부분 공식 홈페이지 헤더 CI를 사용했으며, 이미지 기반 렌더는 추출해 내장했고 공식 벡터 원본이 있는 곳은 그대로 사용했다.
+
+- **한국지능정보사회진흥원**: [공식 홈페이지 헤더 CI](https://www.nia.or.kr/site/nia_kor/main.do). 헤더 CI는 이미지 기반 렌더를 추출해 내장했다.
+- **한국데이터산업진흥원**: [공식 CI 안내](https://www.kdata.or.kr/kr/contents/ci/view.do)의 심볼마크를 사용했다. 이미지 기반 렌더를 추출해 내장했다.
+- **정보통신산업진흥원**: [공식 블로그 CI](https://blog.naver.com/with_nipa/222168870432) 이미지를 사용했다. 간접 소스이며 리사이즈 후 내장했다.
+- **한국콘텐츠진흥원**: [공식 홈페이지 헤더 CI](https://www.kocca.kr/kocca/main.do)의 벡터 원본을 사용했다.
+- **국민건강보험공단**: [공식 홈페이지 헤더 CI](https://www.nhis.or.kr). 헤더 CI는 이미지 기반 렌더를 추출해 내장했다.
+- **건강보험심사평가원**: [공식 홈페이지 헤더 CI](https://www.hira.or.kr)의 벡터 원본을 사용했다.
+- **국민연금공단**: [공식 홈페이지 헤더 CI](https://www.nps.or.kr/main.do)의 벡터 원본을 사용했다.
+- **근로복지공단**: [공식 홈페이지 헤더 CI](https://www.comwel.or.kr/comwel/main.jsp). 헤더 CI는 이미지 기반 렌더를 추출해 내장했다.
+- **신용보증기금**: [공식 홈페이지 인트로 CI](https://www.kodit.or.kr). 이미지 기반 렌더를 추출해 내장했다.
+- **기술보증기금**: [공식 홈페이지 헤더 CI](https://www.kibo.or.kr/index.do)의 벡터 원본을 사용했다.
+- **대한무역투자진흥공사**: [공식 홈페이지 헤더 CI](https://www.kotra.or.kr/index.do). 헤더 CI는 이미지 기반 렌더를 추출해 내장했다.
+- **한국소비자원**: [공식 홈페이지 헤더 CI](https://www.kca.go.kr/home/main.do). 헤더 CI는 이미지 기반 렌더를 추출해 내장했다.
+- **한국환경공단**: [공식 홈페이지 헤더 CI](https://www.keco.or.kr/web/index.do). 헤더 CI는 이미지 기반 렌더를 추출해 내장했다.
+
+모두 출처와재배포 허락 미확인 표기를 보존했다. 구현은 법적 이용 허락이나 기관 보증을 뜻하지 않는다.
 [21곳 재감사·정정 근거와 미확인 사항](existing-ci-reaudit/README.md). 모든 항목을 정상·자유이용으로 판정한 보고서가 아니다.

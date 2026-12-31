@@ -2,7 +2,7 @@
 
 [사용법](../README.md) · [전체 배지 색인](index.md) · [중앙정부](central-gov.md) · [지방자치단체](local-gov.md)
 
-**45곳 중 31곳 제공 · 14곳 로고 대기**
+**45곳 중 44곳 제공 · 1곳 로고 대기**
 
 - **CI 포함**: 기관 로고를 넣은 배지가 있습니다. 주소에는 영문 약칭이 아닌 표의 **식별자**를 사용하세요.
 - **로고 대기**: 아직 배지가 없습니다. [대기 사유와 조사 기록](public-logo-pending.json)의 후보 식별자는 배지 주소로 사용할 수 없습니다.
@@ -43,21 +43,21 @@
 
 | 기관명 | 영문 표기 | 식별자 | 제공 상태 | 배지와 이용 조건 |
 | :--- | :--- | :--- | :--- | :--- |
-| **한국지능정보사회진흥원** | National Information Society Agency | `nia` | 로고 대기 | — |
+| **한국지능정보사회진흥원** | National IT Industry Promotion Agency | `nia` | CI 포함 | ![한국지능정보사회진흥원](../badges/nia/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **한국인터넷진흥원** | Korea Internet & Security Agency | `kisa` | CI 포함 | ![한국인터넷진흥원](../badges/kisa/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
-| **한국데이터산업진흥원** | Korea Data Agency | `kdata` | 로고 대기 | — |
-| **정보통신산업진흥원** | National IT Industry Promotion Agency | `nipa` | 로고 대기 | — |
-| **한국콘텐츠진흥원** | Korea Creative Content Agency | `kocca` | 로고 대기 | — |
-| **국민건강보험공단** | National Health Insurance Service | `nhis` | 로고 대기 | — |
-| **건강보험심사평가원** | Health Insurance Review and Assessment Service | `hira` | 로고 대기 | — |
-| **국민연금공단** | National Pension Service | `nps` | 로고 대기 | — |
-| **근로복지공단** | Korea Workers' Compensation & Welfare Service | `kcomwel` | 로고 대기 | — |
-| **신용보증기금** | Korea Credit Guarantee Fund | `kodit` | 로고 대기 | — |
-| **기술보증기금** | Korea Technology Finance Corporation | `kibo` | 로고 대기 | — |
-| **대한무역투자진흥공사** | Korea Trade-Investment Promotion Agency | `kotra` | 로고 대기 | — |
-| **한국소비자원** | Korea Consumer Agency | `kca` | 로고 대기 | — |
+| **한국데이터산업진흥원** | Korea Data Industry Promotion Agency | `kdata` | CI 포함 | ![한국데이터산업진흥원](../badges/kdata/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **정보통신산업진흥원** | National IT Industry Promotion Agency | `nipa` | CI 포함 | ![정보통신산업진흥원](../badges/nipa/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **한국콘텐츠진흥원** | Korea Creative Content Agency | `kocca` | CI 포함 | ![한국콘텐츠진흥원](../badges/kocca/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **국민건강보험공단** | National Health Insurance Service | `nhis` | CI 포함 | ![국민건강보험공단](../badges/nhis/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **건강보험심사평가원** | Health Insurance Review & Assessment Service | `hira` | CI 포함 | ![건강보험심사평가원](../badges/hira/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **국민연금공단** | National Pension Service | `nps` | CI 포함 | ![국민연금공단](../badges/nps/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **근로복지공단** | Korea Workers' Compensation & Welfare Service | `kcomwel` | CI 포함 | ![근로복지공단](../badges/kcomwel/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **신용보증기금** | Korea Credit Guarantee Fund | `kodit` | CI 포함 | ![신용보증기금](../badges/kodit/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **기술보증기금** | Korea Technology Credit Guarantee Fund | `kibo` | CI 포함 | ![기술보증기금](../badges/kibo/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **대한무역투자진흥공사** | Korea Trade-Investment Promotion Agency | `kotra` | CI 포함 | ![대한무역투자진흥공사](../badges/kotra/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
+| **한국소비자원** | Korea Consumer Agency | `kca` | CI 포함 | ![한국소비자원](../badges/kca/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 | **한국관광공사** | Korea Tourism Organization | `kto` | CI 포함 | ![한국관광공사](../badges/kto/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
-| **한국환경공단** | Korea Environment Corporation | `keco` | 로고 대기 | — |
+| **한국환경공단** | Korea Environment Corporation | `keco` | CI 포함 | ![한국환경공단](../badges/keco/flat.svg) [\* 재배포 허락 미확인](logo-attribution.md) |
 
 ## 연구기관
 
