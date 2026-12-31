@@ -14,6 +14,8 @@
 import argparse
 import hashlib
 import json
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -42,28 +44,37 @@ def main() -> int:
     args = parser.parse_args()
 
     sources = json.loads(SOURCES.read_text())
-    checked = missing = mismatched = 0
-    for item in sources["items"]:
+    checked = missing = failed = mismatched = 0
+    for index, item in enumerate(sources["items"]):
         url = item.get("source_url")
         if not url or "upload.wikimedia.org" not in url:
             continue
+        if index:
+            time.sleep(args.delay)
         try:
             content = fetch(url)
-        except Exception:
-            missing += 1
-            item["note"] = "원본 404"
+        except urllib.error.HTTPError as error:
+            if error.code == 404:
+                missing += 1
+                item["note"] = "원본 404"
+            else:
+                failed += 1
+                item["note"] = f"요청 실패 HTTP {error.code}"
+            continue
+        except (urllib.error.URLError, TimeoutError, OSError):
+            failed += 1
+            item["note"] = "요청 실패"
             continue
         if sha256(content) != item["original_sha256"]:
             mismatched += 1
             item["note"] = "원본 해시 불일치"
             continue
+        if item.get("note") in ("원본 404", "원본 해시 불일치"):
+            del item["note"]
         checked += 1
 
-    for item in sources["items"]:
-        item["retrieved_on"] = item.get("retrieved_on", "2026-12-31")
-
     SOURCES.write_text(json.dumps(sources, ensure_ascii=False, indent=2) + "\n")
-    print(f"Wikimedia 원본 대조: 동일 {checked}건, 404 {missing}건, 불일치 {mismatched}건")
+    print(f"Wikimedia 원본 대조: 동일 {checked}건, 404 {missing}건, 요청 실패 {failed}건, 불일치 {mismatched}건")
     return 0
 
 
