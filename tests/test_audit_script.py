@@ -121,6 +121,19 @@ class AuditBehaviorTests(unittest.TestCase):
             self.assertEqual(code, 0)
             self.assertNotIn("note", data["items"][0])
 
+    def test_network_error_records_failure_note(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            code, data, out = self.run_audit(tmp, {
+                "a.svg": urllib.error.URLError("연결 실패"),
+                "b.svg": TimeoutError(),
+                "c.svg": b"differ",
+            })
+            items = {item["id"]: item for item in data["items"]}
+            self.assertEqual(code, 0)
+            self.assertEqual(items["a"]["note"], "요청 실패")
+            self.assertEqual(items["b"]["note"], "요청 실패")
+            self.assertIn("요청 실패 2건", out)
+
 
 if __name__ == "__main__":
     unittest.main()
