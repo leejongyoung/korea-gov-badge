@@ -10,7 +10,7 @@
 
 1. [agencies.json](agencies.json)에서 비슷한 항목을 찾습니다. `id`는 소문자 영문·숫자·하이픈을 권장합니다. `name`은 URL이므로 동명 기관에는 지역을 붙입니다. `short_name`은 검색어, `en_short`는 오른쪽 표시, `type`은 분류, `en_name`은 영문 검색어입니다. 홈페이지를 모르면 상급 기관 주소를 추정해 넣지 마세요. 개편 전 URL과 이름은 `status: legacy`로 남기고 현재 항목을 별도로 추가합니다.
 2. 지방 항목은 [행정구역 원본](docs/local-gov-catalog.json)과 `parent`를 대조합니다. 심벌 확인 전에는 [지방 대기 목록](docs/logo-pending.json) 또는 [공공기관 대기 목록](docs/public-logo-pending.json)에 근거를 남기세요. 명칭만 제공할 때는 `logo: null`과 `logo_status: pending_official_symbol`을 함께 지정합니다. 공공기관은 [수동 카탈로그](docs/public-enterprises.md)도 수정합니다.
-3. [출처와 이용 조건](docs/logo-attribution.md) 및 [원본 기록](docs/logo-sources.json)에 권리자·출처·확인일·변환 내역·허락 범위를 기록합니다. `gov`는 정부상징 적용 기관에만 사용합니다. 개별 SVG는 `assets/logos/`에 두고 `viewBox`, 출처 설명, 여백과 최소 크기를 유지하세요. 스크립트·외부 리소스는 넣지 않습니다. [크기 예산](scripts/size-budget.json)을 넘기면 원본부터 검토합니다. 선택적으로 Node.js와 `npx`로 `python3 scripts/optimize_logos.py assets/logos/파일명.svg`를 실행할 수 있습니다. 첫 실행은 SVGO를 다운로드합니다.
+3. [출처와 이용 조건](docs/logo-attribution.md) 및 [원본 기록](docs/logo-sources.json)에 권리자·출처·확인일·변환 내역·허락 범위를 기록합니다. 출처 기록은 `python3 scripts/audit_logo_sources.py`로 Wikimedia 원본과 해시를 대조할 수 있습니다. 원본 URL을 따라가 `original_sha256`과 대조하고 가용성을 갱신합니다. 요청 간 기본 대기 3초이며 네트워크에 접속하므로 일반 빌드에서는 실행하지 않습니다. `gov`는 정부상징 적용 기관에만 사용합니다. 개별 SVG는 `assets/logos/`에 두고 `viewBox`, 출처 설명, 여백과 최소 크기를 유지하세요. 스크립트·외부 리소스는 넣지 않습니다. [크기 예산](scripts/size-budget.json)을 넘기면 원본부터 검토합니다. 선택적으로 Node.js와 `npx`로 `python3 scripts/optimize_logos.py assets/logos/파일명.svg`를 실행할 수 있습니다. 첫 실행은 SVGO를 다운로드합니다.
 4. 아래 순서로 생성하고 검사합니다. 일괄 생성은 원본에 없는 SVG를 정리하므로 개인용 배지는 `badges/` 밖에 보관하세요. 생성된 중앙·지방 문서와 색인, SVG를 직접 편집하지 마세요.
 
 ```sh
