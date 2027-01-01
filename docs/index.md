@@ -2,7 +2,7 @@
 
 [사용법과 분야별 미리보기](../README.md) · [출처와 이용 조건](logo-attribution.md)
 
-총 326개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
+총 353개 경로(ID 기준, 옛 명칭 포함). 이름을 누르면 기본 SVG가 열립니다. 약칭은 검색용입니다. 심벌 표시는 사용 허락을 뜻하지 않습니다.
 
 <!-- python3 scripts/catalog.py --write-index -->
 
@@ -23,8 +23,10 @@
 | [강원특별자치도 인제군](../badges/gangwon-inje/flat.svg) | `gangwon-inje` | 인제군 | Inje County · INJE | 강원특별자치도 군 | 개별 심벌 |
 | [강원특별자치도 정선군](../badges/gangwon-jeongseon/flat.svg) | `gangwon-jeongseon` | 정선군 | Jeongseon County · JEONGSEON | 강원특별자치도 군 | 개별 심벌 |
 | [강원특별자치도 철원군](../badges/gangwon-cheorwon/flat.svg) | `gangwon-cheorwon` | 철원군 | Cheorwon County · CHEORWON | 강원특별자치도 군 | 개별 심벌 |
+| [강원특별자치도 평창군](../badges/gangwon-pyeongchang/flat.svg) | `gangwon-pyeongchang` | 평창군 | Pyeongchang County · PYEONGCHANG | 강원특별자치도 군 | 개별 심벌 |
 | [강원특별자치도 홍천군](../badges/gangwon-hongcheon/flat.svg) | `gangwon-hongcheon` | 홍천군 | Hongcheon County · HONGCHEON | 강원특별자치도 군 | 개별 심벌 |
 | [강원특별자치도 화천군](../badges/gangwon-hwacheon/flat.svg) | `gangwon-hwacheon` | 화천군 | Hwacheon County · HWACHEON | 강원특별자치도 군 | 개별 심벌 |
+| [강원특별자치도 횡성군](../badges/gangwon-hoengseong/flat.svg) | `gangwon-hoengseong` | 횡성군 | Hoengseong County · HOENGSEONG | 강원특별자치도 군 | 개별 심벌 |
 | [개인정보보호위원회](../badges/pipc/flat.svg) | `pipc` | 개보위 | Personal Information Protection Commission · PIPC | 위원회 | 정부상징 |
 | [거제시](../badges/gyeongnam-geoje/flat.svg) | `gyeongnam-geoje` | 거제시 | Geoje City · GEOJE | 경상남도 시 | 개별 심벌 |
 | [건강보험심사평가원](../badges/hira/flat.svg) | `hira` | 심사평가원 | Health Insurance Review & Assessment Service · HIRA | 준정부기관 | 개별 심벌 |
@@ -44,6 +46,7 @@
 | [경상남도 하동군](../badges/gyeongnam-hadong/flat.svg) | `gyeongnam-hadong` | 하동군 | Hadong County · HADONG | 경상남도 군 | 개별 심벌 |
 | [경상남도 함안군](../badges/gyeongnam-haman/flat.svg) | `gyeongnam-haman` | 함안군 | Haman County · HAMAN | 경상남도 군 | 개별 심벌 |
 | [경상남도 함양군](../badges/gyeongnam-hamyang/flat.svg) | `gyeongnam-hamyang` | 함양군 | Hamyang County · HAMYANG | 경상남도 군 | 개별 심벌 |
+| [경상남도 합천군](../badges/gyeongnam-hapcheon/flat.svg) | `gyeongnam-hapcheon` | 합천군 | Hapcheon County · HAPCHEON | 경상남도 군 | 개별 심벌 |
 | [경상북도](../badges/gyeongbuk/flat.svg) | `gyeongbuk` | 경북도 | Gyeongsangbuk-do · GYEONGBUK | 광역자치단체 | 개별 심벌 |
 | [경상북도 고령군](../badges/gyeongbuk-goryeong/flat.svg) | `gyeongbuk-goryeong` | 고령군 | Goryeong County · GORYEONG | 경상북도 군 | 개별 심벌 |
 | [경상북도 봉화군](../badges/gyeongbuk-bonghwa/flat.svg) | `gyeongbuk-bonghwa` | 봉화군 | Bonghwa County · BONGHWA | 경상북도 군 | 개별 심벌 |
@@ -114,12 +117,20 @@
 | [당진시](../badges/chungnam-dangjin/flat.svg) | `chungnam-dangjin` | 당진시 | Dangjin City · DANGJIN | 충청남도 시 | 개별 심벌 |
 | [대구광역시](../badges/daegu/flat.svg) | `daegu` | 대구시 | Daegu Metropolitan City · DAEGU | 광역자치단체 | 개별 심벌 |
 | [대구광역시 군위군](../badges/daegu-gunwi/flat.svg) | `daegu-gunwi` | 군위군 | Gunwi County · GUNWI | 대구광역시 군 | 개별 심벌 |
+| [대구광역시 남구](../badges/daegu-nam/flat.svg) | `daegu-nam` | 남구 | Nam District · NAM | 대구광역시 자치구 | 개별 심벌 |
 | [대구광역시 달서구](../badges/daegu-dalseo/flat.svg) | `daegu-dalseo` | 달서구 | Dalseo District · DALSEO | 대구광역시 자치구 | 개별 심벌 |
 | [대구광역시 달성군](../badges/daegu-dalseong/flat.svg) | `daegu-dalseong` | 달성군 | Dalseong County · DALSEONG | 대구광역시 군 | 개별 심벌 |
+| [대구광역시 동구](../badges/daegu-dong/flat.svg) | `daegu-dong` | 동구 | Dong District · DONG | 대구광역시 자치구 | 개별 심벌 |
+| [대구광역시 북구](../badges/daegu-buk/flat.svg) | `daegu-buk` | 북구 | Buk District · BUK | 대구광역시 자치구 | 개별 심벌 |
+| [대구광역시 서구](../badges/daegu-seo/flat.svg) | `daegu-seo` | 서구 | Seo District · SEO | 대구광역시 자치구 | 개별 심벌 |
 | [대구광역시 수성구](../badges/daegu-suseong/flat.svg) | `daegu-suseong` | 수성구 | Suseong District · SUSEONG | 대구광역시 자치구 | 개별 심벌 |
+| [대구광역시 중구](../badges/daegu-jung/flat.svg) | `daegu-jung` | 중구 | Jung District · JUNG | 대구광역시 자치구 | 개별 심벌 |
 | [대전광역시](../badges/daejeon/flat.svg) | `daejeon` | 대전시 | Daejeon Metropolitan City · DAEJEON | 광역자치단체 | 개별 심벌 |
 | [대전광역시 대덕구](../badges/daejeon-daedeok/flat.svg) | `daejeon-daedeok` | 대덕구 | Daedeok District · DAEDEOK | 대전광역시 자치구 | 개별 심벌 |
+| [대전광역시 동구](../badges/daejeon-dong/flat.svg) | `daejeon-dong` | 동구 | Dong District · DONG | 대전광역시 자치구 | 개별 심벌 |
+| [대전광역시 서구](../badges/daejeon-seo/flat.svg) | `daejeon-seo` | 서구 | Seo District · SEO | 대전광역시 자치구 | 개별 심벌 |
 | [대전광역시 유성구](../badges/daejeon-yuseong/flat.svg) | `daejeon-yuseong` | 유성구 | Yuseong District · YUSEONG | 대전광역시 자치구 | 개별 심벌 |
+| [대전광역시 중구](../badges/daejeon-jung/flat.svg) | `daejeon-jung` | 중구 | Jung District · JUNG | 대전광역시 자치구 | 개별 심벌 |
 | [대통령비서실](../badges/president/flat.svg) | `president` | 대통령실 | Office of the President · PRESIDENT | 실 | 개별 심벌 |
 | [대한무역투자진흥공사](../badges/kotra/flat.svg) | `kotra` | 무역투자진흥공사 | Korea Trade-Investment Promotion Agency · KOTRA | 준정부기관 | 개별 심벌 |
 | [도봉구](../badges/seoul-dobong/flat.svg) | `seoul-dobong` | 도봉구 | Dobong-gu · DOBONG | 서울특별시 자치구 | 개별 심벌 |
@@ -144,13 +155,18 @@
 | [부산광역시 강서구](../badges/busan-gangseo/flat.svg) | `busan-gangseo` | 강서구 | Gangseo District · GANGSEO | 부산광역시 자치구 | 개별 심벌 |
 | [부산광역시 금정구](../badges/busan-geumjeong/flat.svg) | `busan-geumjeong` | 금정구 | Geumjeong District · GEUMJEONG | 부산광역시 자치구 | 개별 심벌 |
 | [부산광역시 기장군](../badges/busan-gijang/flat.svg) | `busan-gijang` | 기장군 | Gijang County · GIJANG | 부산광역시 군 | 개별 심벌 |
+| [부산광역시 남구](../badges/busan-nam/flat.svg) | `busan-nam` | 남구 | Nam District · NAM | 부산광역시 자치구 | 개별 심벌 |
+| [부산광역시 동구](../badges/busan-dong/flat.svg) | `busan-dong` | 동구 | Dong District · DONG | 부산광역시 자치구 | 개별 심벌 |
 | [부산광역시 동래구](../badges/busan-dongnae/flat.svg) | `busan-dongnae` | 동래구 | Dongnae District · DONGNAE | 부산광역시 자치구 | 개별 심벌 |
 | [부산광역시 부산진구](../badges/busan-busanjin/flat.svg) | `busan-busanjin` | 부산진구 | Busanjin District · BUSANJIN | 부산광역시 자치구 | 개별 심벌 |
+| [부산광역시 북구](../badges/busan-buk/flat.svg) | `busan-buk` | 북구 | Buk District · BUK | 부산광역시 자치구 | 개별 심벌 |
 | [부산광역시 사상구](../badges/busan-sasang/flat.svg) | `busan-sasang` | 사상구 | Sasang District · SASANG | 부산광역시 자치구 | 개별 심벌 |
 | [부산광역시 사하구](../badges/busan-saha/flat.svg) | `busan-saha` | 사하구 | Saha District · SAHA | 부산광역시 자치구 | 개별 심벌 |
+| [부산광역시 서구](../badges/busan-seo/flat.svg) | `busan-seo` | 서구 | Seo District · SEO | 부산광역시 자치구 | 개별 심벌 |
 | [부산광역시 수영구](../badges/busan-suyeong/flat.svg) | `busan-suyeong` | 수영구 | Suyeong District · SUYEONG | 부산광역시 자치구 | 개별 심벌 |
 | [부산광역시 연제구](../badges/busan-yeonje/flat.svg) | `busan-yeonje` | 연제구 | Yeonje District · YEONJE | 부산광역시 자치구 | 개별 심벌 |
 | [부산광역시 영도구](../badges/busan-yeongdo/flat.svg) | `busan-yeongdo` | 영도구 | Yeongdo District · YEONGDO | 부산광역시 자치구 | 개별 심벌 |
+| [부산광역시 중구](../badges/busan-jung/flat.svg) | `busan-jung` | 중구 | Jung District · JUNG | 부산광역시 자치구 | 개별 심벌 |
 | [부산광역시 해운대구](../badges/busan-haeundae/flat.svg) | `busan-haeundae` | 해운대구 | Haeundae District · HAEUNDAE | 부산광역시 자치구 | 개별 심벌 |
 | [부산항만공사](../badges/bpa/flat.svg) | `bpa` | 부산항만공사 | Busan Port Authority · BPA | 시장형공기업 | 개별 심벌 |
 | [부천시](../badges/gyeonggi-bucheon/flat.svg) | `gyeonggi-bucheon` | 부천시 | Bucheon City · BUCHEON | 경기도 시 | 개별 심벌 |
@@ -203,7 +219,11 @@
 | [용인시](../badges/gyeonggi-yongin/flat.svg) | `gyeonggi-yongin` | 용인시 | Yongin City · YONGIN | 경기도 시 | 개별 심벌 |
 | [우주항공청](../badges/kasa/flat.svg) | `kasa` | 우주청 | Korea AeroSpace Administration · KASA | 청 | 개별 심벌 |
 | [울산광역시](../badges/ulsan/flat.svg) | `ulsan` | 울산시 | Ulsan Metropolitan City · ULSAN | 광역자치단체 | 개별 심벌 |
+| [울산광역시 남구](../badges/ulsan-nam/flat.svg) | `ulsan-nam` | 남구 | Nam District · NAM | 울산광역시 자치구 | 개별 심벌 |
+| [울산광역시 동구](../badges/ulsan-dong/flat.svg) | `ulsan-dong` | 동구 | Dong District · DONG | 울산광역시 자치구 | 개별 심벌 |
+| [울산광역시 북구](../badges/ulsan-buk/flat.svg) | `ulsan-buk` | 북구 | Buk District · BUK | 울산광역시 자치구 | 개별 심벌 |
 | [울산광역시 울주군](../badges/ulsan-ulju/flat.svg) | `ulsan-ulju` | 울주군 | Ulju County · ULJU | 울산광역시 군 | 개별 심벌 |
+| [울산광역시 중구](../badges/ulsan-jung/flat.svg) | `ulsan-jung` | 중구 | Jung District · JUNG | 울산광역시 자치구 | 개별 심벌 |
 | [울산항만공사](../badges/upa/flat.svg) | `upa` | 울산항만공사 | Ulsan Port Authority · UPA | 시장형공기업 | 개별 심벌 |
 | [원자력안전위원회](../badges/nssc/flat.svg) | `nssc` | 원안위 | Nuclear Safety and Security Commission · NSSC | 위원회 | 정부상징 |
 | [원주시](../badges/gangwon-wonju/flat.svg) | `gangwon-wonju` | 원주시 | Wonju City · WONJU | 강원특별자치도 시 | 개별 심벌 |
@@ -235,9 +255,13 @@
 | [전남광주통합특별시 곡성군](../badges/jeonnam-gwangju-gokseong/flat.svg) | `jeonnam-gwangju-gokseong` | 곡성군 | Gokseong County · GOKSEONG | 전남광주통합특별시 군 | 개별 심벌 |
 | [전남광주통합특별시 광산구](../badges/jeonnam-gwangju-gwangsan/flat.svg) | `jeonnam-gwangju-gwangsan` | 광산구 | Gwangsan District · GWANGSAN | 전남광주통합특별시 자치구 | 개별 심벌 |
 | [전남광주통합특별시 구례군](../badges/jeonnam-gwangju-gurye/flat.svg) | `jeonnam-gwangju-gurye` | 구례군 | Gurye County · GURYE | 전남광주통합특별시 군 | 개별 심벌 |
+| [전남광주통합특별시 남구](../badges/jeonnam-gwangju-nam/flat.svg) | `jeonnam-gwangju-nam` | 남구 | Nam District · NAM | 전남광주통합특별시 자치구 | 개별 심벌 |
 | [전남광주통합특별시 담양군](../badges/jeonnam-gwangju-damyang/flat.svg) | `jeonnam-gwangju-damyang` | 담양군 | Damyang County · DAMYANG | 전남광주통합특별시 군 | 개별 심벌 |
+| [전남광주통합특별시 동구](../badges/jeonnam-gwangju-dong/flat.svg) | `jeonnam-gwangju-dong` | 동구 | Dong District · DONG | 전남광주통합특별시 자치구 | 개별 심벌 |
 | [전남광주통합특별시 무안군](../badges/jeonnam-gwangju-muan/flat.svg) | `jeonnam-gwangju-muan` | 무안군 | Muan County · MUAN | 전남광주통합특별시 군 | 개별 심벌 |
 | [전남광주통합특별시 보성군](../badges/jeonnam-gwangju-boseong/flat.svg) | `jeonnam-gwangju-boseong` | 보성군 | Boseong County · BOSEONG | 전남광주통합특별시 군 | 개별 심벌 |
+| [전남광주통합특별시 북구](../badges/jeonnam-gwangju-buk/flat.svg) | `jeonnam-gwangju-buk` | 북구 | Buk District · BUK | 전남광주통합특별시 자치구 | 개별 심벌 |
+| [전남광주통합특별시 서구](../badges/jeonnam-gwangju-seo/flat.svg) | `jeonnam-gwangju-seo` | 서구 | Seo District · SEO | 전남광주통합특별시 자치구 | 개별 심벌 |
 | [전남광주통합특별시 신안군](../badges/jeonnam-gwangju-sinan/flat.svg) | `jeonnam-gwangju-sinan` | 신안군 | Sinan County · SINAN | 전남광주통합특별시 군 | 개별 심벌 |
 | [전남광주통합특별시 영광군](../badges/jeonnam-gwangju-yeonggwang/flat.svg) | `jeonnam-gwangju-yeonggwang` | 영광군 | Yeonggwang County · YEONGGWANG | 전남광주통합특별시 군 | 개별 심벌 |
 | [전남광주통합특별시 영암군](../badges/jeonnam-gwangju-yeongam/flat.svg) | `jeonnam-gwangju-yeongam` | 영암군 | Yeongam County · YEONGAM | 전남광주통합특별시 군 | 개별 심벌 |
@@ -287,8 +311,11 @@
 | [충청남도 태안군](../badges/chungnam-taean/flat.svg) | `chungnam-taean` | 태안군 | Taean County · TAEAN | 충청남도 군 | 개별 심벌 |
 | [충청남도 홍성군](../badges/chungnam-hongseong/flat.svg) | `chungnam-hongseong` | 홍성군 | Hongseong County · HONGSEONG | 충청남도 군 | 개별 심벌 |
 | [충청북도](../badges/chungbuk/flat.svg) | `chungbuk` | 충북도 | Chungcheongbuk-do · CHUNGBUK | 광역자치단체 | 개별 심벌 |
+| [충청북도 괴산군](../badges/chungbuk-goesan/flat.svg) | `chungbuk-goesan` | 괴산군 | Goesan County · GOESAN | 충청북도 군 | 개별 심벌 |
 | [충청북도 단양군](../badges/chungbuk-danyang/flat.svg) | `chungbuk-danyang` | 단양군 | Danyang County · DANYANG | 충청북도 군 | 개별 심벌 |
 | [충청북도 보은군](../badges/chungbuk-boeun/flat.svg) | `chungbuk-boeun` | 보은군 | Boeun County · BOEUN | 충청북도 군 | 개별 심벌 |
+| [충청북도 음성군](../badges/chungbuk-eumseong/flat.svg) | `chungbuk-eumseong` | 음성군 | Eumseong County · EUMSEONG | 충청북도 군 | 개별 심벌 |
+| [충청북도 증평군](../badges/chungbuk-jeungpyeong/flat.svg) | `chungbuk-jeungpyeong` | 증평군 | Jeungpyeong County · JEUNGPYEONG | 충청북도 군 | 개별 심벌 |
 | [충청북도 진천군](../badges/chungbuk-jincheon/flat.svg) | `chungbuk-jincheon` | 진천군 | Jincheon County · JINCHEON | 충청북도 군 | 개별 심벌 |
 | [태백시](../badges/gangwon-taebaek/flat.svg) | `gangwon-taebaek` | 태백시 | Taebaek City · TAEBAEK | 강원특별자치도 시 | 개별 심벌 |
 | [통계청](../badges/kostat/flat.svg) | `kostat` | 통계청 | Statistics Korea · KOSTAT | 청 · 옛 명칭 | 정부상징 |

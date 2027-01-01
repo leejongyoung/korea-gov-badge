@@ -4,7 +4,7 @@
 
 행정구역 기준일: **2026-07-01** · 출처 확인일: **2026-11-18**
 
-**배지 218개**: 광역 16곳, 기초 227곳 중 200곳, 통합 전 광역 2곳입니다. 기초 27곳은 로고 대기로 아직 배지가 없습니다.
+**배지 245개**: 광역 16곳, 기초 228곳 중 227곳, 통합 전 광역 2곳입니다. 기초 1곳은 로고 대기로 아직 배지가 없습니다.
 
 [광역자치단체](#광역자치단체) · [기초자치단체](#기초자치단체) · [통합 전 명칭](#통합-전-명칭) · [자료와 출처](#자료와-출처)
 
@@ -75,19 +75,19 @@
 
 | 명칭 | 구분 | 식별자 | 제공 상태 | 배지 |
 | :--- | :--- | :--- | :--- | :--- |
-| 북구 | 자치구 | `busan-buk` | 로고 대기 | — |
+| 북구 | 자치구 | `busan-buk` | 로고 포함 | ![부산광역시 북구](../badges/busan-buk/flat.svg) |
 | 부산진구 | 자치구 | `busan-busanjin` | 로고 포함 | ![부산광역시 부산진구](../badges/busan-busanjin/flat.svg) |
-| 동구 | 자치구 | `busan-dong` | 로고 대기 | — |
+| 동구 | 자치구 | `busan-dong` | 로고 포함 | ![부산광역시 동구](../badges/busan-dong/flat.svg) |
 | 동래구 | 자치구 | `busan-dongnae` | 로고 포함 | ![부산광역시 동래구](../badges/busan-dongnae/flat.svg) |
 | 강서구 | 자치구 | `busan-gangseo` | 로고 포함 | ![부산광역시 강서구](../badges/busan-gangseo/flat.svg) |
 | 금정구 | 자치구 | `busan-geumjeong` | 로고 포함 | ![부산광역시 금정구](../badges/busan-geumjeong/flat.svg) |
 | 기장군 | 군 | `busan-gijang` | 로고 포함 | ![부산광역시 기장군](../badges/busan-gijang/flat.svg) |
 | 해운대구 | 자치구 | `busan-haeundae` | 로고 포함 | ![부산광역시 해운대구](../badges/busan-haeundae/flat.svg) |
-| 중구 | 자치구 | `busan-jung` | 로고 대기 | — |
-| 남구 | 자치구 | `busan-nam` | 로고 대기 | — |
+| 중구 | 자치구 | `busan-jung` | 로고 포함 | ![부산광역시 중구](../badges/busan-jung/flat.svg) |
+| 남구 | 자치구 | `busan-nam` | 로고 포함 | ![부산광역시 남구](../badges/busan-nam/flat.svg) |
 | 사하구 | 자치구 | `busan-saha` | 로고 포함 | ![부산광역시 사하구](../badges/busan-saha/flat.svg) |
 | 사상구 | 자치구 | `busan-sasang` | 로고 포함 | ![부산광역시 사상구](../badges/busan-sasang/flat.svg) |
-| 서구 | 자치구 | `busan-seo` | 로고 대기 | — |
+| 서구 | 자치구 | `busan-seo` | 로고 포함 | ![부산광역시 서구](../badges/busan-seo/flat.svg) |
 | 수영구 | 자치구 | `busan-suyeong` | 로고 포함 | ![부산광역시 수영구](../badges/busan-suyeong/flat.svg) |
 | 영도구 | 자치구 | `busan-yeongdo` | 로고 포함 | ![부산광역시 영도구](../badges/busan-yeongdo/flat.svg) |
 | 연제구 | 자치구 | `busan-yeonje` | 로고 포함 | ![부산광역시 연제구](../badges/busan-yeonje/flat.svg) |
@@ -98,14 +98,14 @@
 
 | 명칭 | 구분 | 식별자 | 제공 상태 | 배지 |
 | :--- | :--- | :--- | :--- | :--- |
-| 북구 | 자치구 | `daegu-buk` | 로고 대기 | — |
+| 북구 | 자치구 | `daegu-buk` | 로고 포함 | ![대구광역시 북구](../badges/daegu-buk/flat.svg) |
 | 달서구 | 자치구 | `daegu-dalseo` | 로고 포함 | ![대구광역시 달서구](../badges/daegu-dalseo/flat.svg) |
 | 달성군 | 군 | `daegu-dalseong` | 로고 포함 | ![대구광역시 달성군](../badges/daegu-dalseong/flat.svg) |
-| 동구 | 자치구 | `daegu-dong` | 로고 대기 | — |
+| 동구 | 자치구 | `daegu-dong` | 로고 포함 | ![대구광역시 동구](../badges/daegu-dong/flat.svg) |
 | 군위군 | 군 | `daegu-gunwi` | 로고 포함 | ![대구광역시 군위군](../badges/daegu-gunwi/flat.svg) |
-| 중구 | 자치구 | `daegu-jung` | 로고 대기 | — |
-| 남구 | 자치구 | `daegu-nam` | 로고 대기 | — |
-| 서구 | 자치구 | `daegu-seo` | 로고 대기 | — |
+| 중구 | 자치구 | `daegu-jung` | 로고 포함 | ![대구광역시 중구](../badges/daegu-jung/flat.svg) |
+| 남구 | 자치구 | `daegu-nam` | 로고 포함 | ![대구광역시 남구](../badges/daegu-nam/flat.svg) |
+| 서구 | 자치구 | `daegu-seo` | 로고 포함 | ![대구광역시 서구](../badges/daegu-seo/flat.svg) |
 | 수성구 | 자치구 | `daegu-suseong` | 로고 포함 | ![대구광역시 수성구](../badges/daegu-suseong/flat.svg) |
 
 ### 인천광역시
@@ -133,22 +133,23 @@
 | 명칭 | 구분 | 식별자 | 제공 상태 | 배지 |
 | :--- | :--- | :--- | :--- | :--- |
 | 대덕구 | 자치구 | `daejeon-daedeok` | 로고 포함 | ![대전광역시 대덕구](../badges/daejeon-daedeok/flat.svg) |
-| 동구 | 자치구 | `daejeon-dong` | 로고 대기 | — |
-| 중구 | 자치구 | `daejeon-jung` | 로고 대기 | — |
-| 서구 | 자치구 | `daejeon-seo` | 로고 대기 | — |
+| 동구 | 자치구 | `daejeon-dong` | 로고 포함 | ![대전광역시 동구](../badges/daejeon-dong/flat.svg) |
+| 중구 | 자치구 | `daejeon-jung` | 로고 포함 | ![대전광역시 중구](../badges/daejeon-jung/flat.svg) |
+| 서구 | 자치구 | `daejeon-seo` | 로고 포함 | ![대전광역시 서구](../badges/daejeon-seo/flat.svg) |
 | 유성구 | 자치구 | `daejeon-yuseong` | 로고 포함 | ![대전광역시 유성구](../badges/daejeon-yuseong/flat.svg) |
 
 ### 울산광역시
 
-5곳: 군 1 · 자치구 4 · [다른 지역 찾기](#광역자치단체)
+6곳: 군 1 · 자치구 5 · [다른 지역 찾기](#광역자치단체)
 
 | 명칭 | 구분 | 식별자 | 제공 상태 | 배지 |
 | :--- | :--- | :--- | :--- | :--- |
-| 북구 | 자치구 | `ulsan-buk` | 로고 대기 | — |
-| 동구 | 자치구 | `ulsan-dong` | 로고 대기 | — |
-| 중구 | 자치구 | `ulsan-jung` | 로고 대기 | — |
-| 남구 | 자치구 | `ulsan-nam` | 로고 대기 | — |
+| 북구 | 자치구 | `ulsan-buk` | 로고 포함 | ![울산광역시 북구](../badges/ulsan-buk/flat.svg) |
+| 동구 | 자치구 | `ulsan-dong` | 로고 포함 | ![울산광역시 동구](../badges/ulsan-dong/flat.svg) |
+| 중구 | 자치구 | `ulsan-jung` | 로고 포함 | ![울산광역시 중구](../badges/ulsan-jung/flat.svg) |
+| 남구 | 자치구 | `ulsan-nam` | 로고 포함 | ![울산광역시 남구](../badges/ulsan-nam/flat.svg) |
 | 울주군 | 군 | `ulsan-ulju` | 로고 포함 | ![울산광역시 울주군](../badges/ulsan-ulju/flat.svg) |
+| 강서구 | 자치구 | `ulsan-gangseo` | 로고 대기 | — |
 
 ### 경기도
 
@@ -199,12 +200,12 @@
 | 동해시 | 시 | `gangwon-donghae` | 로고 포함 | ![동해시](../badges/gangwon-donghae/flat.svg) |
 | 강릉시 | 시 | `gangwon-gangneung` | 로고 포함 | ![강릉시](../badges/gangwon-gangneung/flat.svg) |
 | 고성군 | 군 | `gangwon-goseong` | 로고 포함 | ![강원특별자치도 고성군](../badges/gangwon-goseong/flat.svg) |
-| 횡성군 | 군 | `gangwon-hoengseong` | 로고 대기 | — |
+| 횡성군 | 군 | `gangwon-hoengseong` | 로고 포함 | ![강원특별자치도 횡성군](../badges/gangwon-hoengseong/flat.svg) |
 | 홍천군 | 군 | `gangwon-hongcheon` | 로고 포함 | ![강원특별자치도 홍천군](../badges/gangwon-hongcheon/flat.svg) |
 | 화천군 | 군 | `gangwon-hwacheon` | 로고 포함 | ![강원특별자치도 화천군](../badges/gangwon-hwacheon/flat.svg) |
 | 인제군 | 군 | `gangwon-inje` | 로고 포함 | ![강원특별자치도 인제군](../badges/gangwon-inje/flat.svg) |
 | 정선군 | 군 | `gangwon-jeongseon` | 로고 포함 | ![강원특별자치도 정선군](../badges/gangwon-jeongseon/flat.svg) |
-| 평창군 | 군 | `gangwon-pyeongchang` | 로고 대기 | — |
+| 평창군 | 군 | `gangwon-pyeongchang` | 로고 포함 | ![강원특별자치도 평창군](../badges/gangwon-pyeongchang/flat.svg) |
 | 삼척시 | 시 | `gangwon-samcheok` | 로고 포함 | ![삼척시](../badges/gangwon-samcheok/flat.svg) |
 | 속초시 | 시 | `gangwon-sokcho` | 로고 포함 | ![속초시](../badges/gangwon-sokcho/flat.svg) |
 | 태백시 | 시 | `gangwon-taebaek` | 로고 포함 | ![태백시](../badges/gangwon-taebaek/flat.svg) |
@@ -223,10 +224,10 @@
 | 청주시 | 시 | `chungbuk-cheongju` | 로고 포함 | ![청주시](../badges/chungbuk-cheongju/flat.svg) |
 | 충주시 | 시 | `chungbuk-chungju` | 로고 포함 | ![충주시](../badges/chungbuk-chungju/flat.svg) |
 | 단양군 | 군 | `chungbuk-danyang` | 로고 포함 | ![충청북도 단양군](../badges/chungbuk-danyang/flat.svg) |
-| 음성군 | 군 | `chungbuk-eumseong` | 로고 대기 | — |
-| 괴산군 | 군 | `chungbuk-goesan` | 로고 대기 | — |
+| 음성군 | 군 | `chungbuk-eumseong` | 로고 포함 | ![충청북도 음성군](../badges/chungbuk-eumseong/flat.svg) |
+| 괴산군 | 군 | `chungbuk-goesan` | 로고 포함 | ![충청북도 괴산군](../badges/chungbuk-goesan/flat.svg) |
 | 제천시 | 시 | `chungbuk-jecheon` | 로고 포함 | ![제천시](../badges/chungbuk-jecheon/flat.svg) |
-| 증평군 | 군 | `chungbuk-jeungpyeong` | 로고 대기 | — |
+| 증평군 | 군 | `chungbuk-jeungpyeong` | 로고 포함 | ![충청북도 증평군](../badges/chungbuk-jeungpyeong/flat.svg) |
 | 진천군 | 군 | `chungbuk-jincheon` | 로고 포함 | ![충청북도 진천군](../badges/chungbuk-jincheon/flat.svg) |
 | 옥천군 | 군 | `chungbuk-okcheon` | 로고 포함 | ![옥천군](../badges/chungbuk-okcheon/flat.svg) |
 | 영동군 | 군 | `chungbuk-yeongdong` | 로고 포함 | ![영동군](../badges/chungbuk-yeongdong/flat.svg) |
@@ -318,7 +319,7 @@
 | 하동군 | 군 | `gyeongnam-hadong` | 로고 포함 | ![경상남도 하동군](../badges/gyeongnam-hadong/flat.svg) |
 | 함안군 | 군 | `gyeongnam-haman` | 로고 포함 | ![경상남도 함안군](../badges/gyeongnam-haman/flat.svg) |
 | 함양군 | 군 | `gyeongnam-hamyang` | 로고 포함 | ![경상남도 함양군](../badges/gyeongnam-hamyang/flat.svg) |
-| 합천군 | 군 | `gyeongnam-hapcheon` | 로고 대기 | — |
+| 합천군 | 군 | `gyeongnam-hapcheon` | 로고 포함 | ![경상남도 합천군](../badges/gyeongnam-hapcheon/flat.svg) |
 | 진주시 | 시 | `gyeongnam-jinju` | 로고 포함 | ![진주시](../badges/gyeongnam-jinju/flat.svg) |
 | 밀양시 | 시 | `gyeongnam-miryang` | 로고 포함 | ![밀양시](../badges/gyeongnam-miryang/flat.svg) |
 | 남해군 | 군 | `gyeongnam-namhae` | 로고 포함 | ![경상남도 남해군](../badges/gyeongnam-namhae/flat.svg) |
@@ -335,9 +336,9 @@
 | 명칭 | 구분 | 식별자 | 제공 상태 | 배지 |
 | :--- | :--- | :--- | :--- | :--- |
 | 보성군 | 군 | `jeonnam-gwangju-boseong` | 로고 포함 | ![전남광주통합특별시 보성군](../badges/jeonnam-gwangju-boseong/flat.svg) |
-| 북구 | 자치구 | `jeonnam-gwangju-buk` | 로고 대기 | — |
+| 북구 | 자치구 | `jeonnam-gwangju-buk` | 로고 포함 | ![전남광주통합특별시 북구](../badges/jeonnam-gwangju-buk/flat.svg) |
 | 담양군 | 군 | `jeonnam-gwangju-damyang` | 로고 포함 | ![전남광주통합특별시 담양군](../badges/jeonnam-gwangju-damyang/flat.svg) |
-| 동구 | 자치구 | `jeonnam-gwangju-dong` | 로고 대기 | — |
+| 동구 | 자치구 | `jeonnam-gwangju-dong` | 로고 포함 | ![전남광주통합특별시 동구](../badges/jeonnam-gwangju-dong/flat.svg) |
 | 강진군 | 군 | `jeonnam-gwangju-gangjin` | 로고 포함 | ![전남광주통합특별시 강진군](../badges/jeonnam-gwangju-gangjin/flat.svg) |
 | 고흥군 | 군 | `jeonnam-gwangju-goheung` | 로고 포함 | ![전남광주통합특별시 고흥군](../badges/jeonnam-gwangju-goheung/flat.svg) |
 | 곡성군 | 군 | `jeonnam-gwangju-gokseong` | 로고 포함 | ![전남광주통합특별시 곡성군](../badges/jeonnam-gwangju-gokseong/flat.svg) |
@@ -353,8 +354,8 @@
 | 목포시 | 시 | `jeonnam-gwangju-mokpo` | 로고 포함 | ![목포시](../badges/jeonnam-gwangju-mokpo/flat.svg) |
 | 무안군 | 군 | `jeonnam-gwangju-muan` | 로고 포함 | ![전남광주통합특별시 무안군](../badges/jeonnam-gwangju-muan/flat.svg) |
 | 나주시 | 시 | `jeonnam-gwangju-naju` | 로고 포함 | ![나주시](../badges/jeonnam-gwangju-naju/flat.svg) |
-| 남구 | 자치구 | `jeonnam-gwangju-nam` | 로고 대기 | — |
-| 서구 | 자치구 | `jeonnam-gwangju-seo` | 로고 대기 | — |
+| 남구 | 자치구 | `jeonnam-gwangju-nam` | 로고 포함 | ![전남광주통합특별시 남구](../badges/jeonnam-gwangju-nam/flat.svg) |
+| 서구 | 자치구 | `jeonnam-gwangju-seo` | 로고 포함 | ![전남광주통합특별시 서구](../badges/jeonnam-gwangju-seo/flat.svg) |
 | 신안군 | 군 | `jeonnam-gwangju-sinan` | 로고 포함 | ![전남광주통합특별시 신안군](../badges/jeonnam-gwangju-sinan/flat.svg) |
 | 순천시 | 시 | `jeonnam-gwangju-suncheon` | 로고 포함 | ![순천시](../badges/jeonnam-gwangju-suncheon/flat.svg) |
 | 완도군 | 군 | `jeonnam-gwangju-wando` | 로고 포함 | ![전남광주통합특별시 완도군](../badges/jeonnam-gwangju-wando/flat.svg) |

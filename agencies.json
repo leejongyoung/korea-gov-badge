@@ -3408,5 +3408,275 @@
     "type": "군",
     "parent": "gyeonggi",
     "logo": "gyeonggi-yeoncheon"
+  },
+  {
+    "id": "busan-jung",
+    "name": "부산광역시 중구",
+    "short_name": "중구",
+    "en_name": "Jung District",
+    "en_short": "JUNG",
+    "type": "자치구",
+    "parent": "busan",
+    "logo": "busan-jung"
+  },
+  {
+    "id": "busan-buk",
+    "name": "부산광역시 북구",
+    "short_name": "북구",
+    "en_name": "Buk District",
+    "en_short": "BUK",
+    "type": "자치구",
+    "parent": "busan",
+    "logo": "busan-buk"
+  },
+  {
+    "id": "busan-dong",
+    "name": "부산광역시 동구",
+    "short_name": "동구",
+    "en_name": "Dong District",
+    "en_short": "DONG",
+    "type": "자치구",
+    "parent": "busan",
+    "logo": "busan-dong"
+  },
+  {
+    "id": "busan-seo",
+    "name": "부산광역시 서구",
+    "short_name": "서구",
+    "en_name": "Seo District",
+    "en_short": "SEO",
+    "type": "자치구",
+    "parent": "busan",
+    "logo": "busan-seo"
+  },
+  {
+    "id": "busan-nam",
+    "name": "부산광역시 남구",
+    "short_name": "남구",
+    "en_name": "Nam District",
+    "en_short": "NAM",
+    "type": "자치구",
+    "parent": "busan",
+    "logo": "busan-nam"
+  },
+  {
+    "id": "daegu-jung",
+    "name": "대구광역시 중구",
+    "short_name": "중구",
+    "en_name": "Jung District",
+    "en_short": "JUNG",
+    "type": "자치구",
+    "parent": "daegu",
+    "logo": "daegu-jung"
+  },
+  {
+    "id": "daegu-buk",
+    "name": "대구광역시 북구",
+    "short_name": "북구",
+    "en_name": "Buk District",
+    "en_short": "BUK",
+    "type": "자치구",
+    "parent": "daegu",
+    "logo": "daegu-buk"
+  },
+  {
+    "id": "daegu-dong",
+    "name": "대구광역시 동구",
+    "short_name": "동구",
+    "en_name": "Dong District",
+    "en_short": "DONG",
+    "type": "자치구",
+    "parent": "daegu",
+    "logo": "daegu-dong"
+  },
+  {
+    "id": "daegu-nam",
+    "name": "대구광역시 남구",
+    "short_name": "남구",
+    "en_name": "Nam District",
+    "en_short": "NAM",
+    "type": "자치구",
+    "parent": "daegu",
+    "logo": "daegu-nam"
+  },
+  {
+    "id": "daegu-seo",
+    "name": "대구광역시 서구",
+    "short_name": "서구",
+    "en_name": "Seo District",
+    "en_short": "SEO",
+    "type": "자치구",
+    "parent": "daegu",
+    "logo": "daegu-seo"
+  },
+  {
+    "id": "daejeon-jung",
+    "name": "대전광역시 중구",
+    "short_name": "중구",
+    "en_name": "Jung District",
+    "en_short": "JUNG",
+    "type": "자치구",
+    "parent": "daejeon",
+    "logo": "daejeon-jung"
+  },
+  {
+    "id": "daejeon-dong",
+    "name": "대전광역시 동구",
+    "short_name": "동구",
+    "en_name": "Dong District",
+    "en_short": "DONG",
+    "type": "자치구",
+    "parent": "daejeon",
+    "logo": "daejeon-dong"
+  },
+  {
+    "id": "daejeon-seo",
+    "name": "대전광역시 서구",
+    "short_name": "서구",
+    "en_name": "Seo District",
+    "en_short": "SEO",
+    "type": "자치구",
+    "parent": "daejeon",
+    "logo": "daejeon-seo"
+  },
+  {
+    "id": "ulsan-jung",
+    "name": "울산광역시 중구",
+    "short_name": "중구",
+    "en_name": "Jung District",
+    "en_short": "JUNG",
+    "type": "자치구",
+    "parent": "ulsan",
+    "logo": "ulsan-jung"
+  },
+  {
+    "id": "ulsan-dong",
+    "name": "울산광역시 동구",
+    "short_name": "동구",
+    "en_name": "Dong District",
+    "en_short": "DONG",
+    "type": "자치구",
+    "parent": "ulsan",
+    "logo": "ulsan-dong"
+  },
+  {
+    "id": "ulsan-buk",
+    "name": "울산광역시 북구",
+    "short_name": "북구",
+    "en_name": "Buk District",
+    "en_short": "BUK",
+    "type": "자치구",
+    "parent": "ulsan",
+    "logo": "ulsan-buk"
+  },
+  {
+    "id": "ulsan-nam",
+    "name": "울산광역시 남구",
+    "short_name": "남구",
+    "en_name": "Nam District",
+    "en_short": "NAM",
+    "type": "자치구",
+    "parent": "ulsan",
+    "logo": "ulsan-nam"
+  },
+  {
+    "id": "jeonnam-gwangju-buk",
+    "name": "전남광주통합특별시 북구",
+    "short_name": "북구",
+    "en_name": "Buk District",
+    "en_short": "BUK",
+    "type": "자치구",
+    "parent": "jeonnam-gwangju",
+    "logo": "jeonnam-gwangju-buk"
+  },
+  {
+    "id": "jeonnam-gwangju-dong",
+    "name": "전남광주통합특별시 동구",
+    "short_name": "동구",
+    "en_name": "Dong District",
+    "en_short": "DONG",
+    "type": "자치구",
+    "parent": "jeonnam-gwangju",
+    "logo": "jeonnam-gwangju-dong"
+  },
+  {
+    "id": "jeonnam-gwangju-nam",
+    "name": "전남광주통합특별시 남구",
+    "short_name": "남구",
+    "en_name": "Nam District",
+    "en_short": "NAM",
+    "type": "자치구",
+    "parent": "jeonnam-gwangju",
+    "logo": "jeonnam-gwangju-nam"
+  },
+  {
+    "id": "jeonnam-gwangju-seo",
+    "name": "전남광주통합특별시 서구",
+    "short_name": "서구",
+    "en_name": "Seo District",
+    "en_short": "SEO",
+    "type": "자치구",
+    "parent": "jeonnam-gwangju",
+    "logo": "jeonnam-gwangju-seo"
+  },
+  {
+    "id": "chungbuk-eumseong",
+    "name": "충청북도 음성군",
+    "short_name": "음성군",
+    "en_name": "Eumseong County",
+    "en_short": "EUMSEONG",
+    "type": "군",
+    "parent": "chungbuk",
+    "logo": "chungbuk-eumseong"
+  },
+  {
+    "id": "chungbuk-goesan",
+    "name": "충청북도 괴산군",
+    "short_name": "괴산군",
+    "en_name": "Goesan County",
+    "en_short": "GOESAN",
+    "type": "군",
+    "parent": "chungbuk",
+    "logo": "chungbuk-goesan"
+  },
+  {
+    "id": "chungbuk-jeungpyeong",
+    "name": "충청북도 증평군",
+    "short_name": "증평군",
+    "en_name": "Jeungpyeong County",
+    "en_short": "JEUNGPYEONG",
+    "type": "군",
+    "parent": "chungbuk",
+    "logo": "chungbuk-jeungpyeong"
+  },
+  {
+    "id": "gangwon-hoengseong",
+    "name": "강원특별자치도 횡성군",
+    "short_name": "횡성군",
+    "en_name": "Hoengseong County",
+    "en_short": "HOENGSEONG",
+    "type": "군",
+    "parent": "gangwon",
+    "logo": "gangwon-hoengseong"
+  },
+  {
+    "id": "gangwon-pyeongchang",
+    "name": "강원특별자치도 평창군",
+    "short_name": "평창군",
+    "en_name": "Pyeongchang County",
+    "en_short": "PYEONGCHANG",
+    "type": "군",
+    "parent": "gangwon",
+    "logo": "gangwon-pyeongchang"
+  },
+  {
+    "id": "gyeongnam-hapcheon",
+    "name": "경상남도 합천군",
+    "short_name": "합천군",
+    "en_name": "Hapcheon County",
+    "en_short": "HAPCHEON",
+    "type": "군",
+    "parent": "gyeongnam",
+    "logo": "gyeongnam-hapcheon"
   }
 ]

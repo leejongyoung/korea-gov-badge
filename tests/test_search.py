@@ -43,7 +43,7 @@ class SearchTests(unittest.TestCase):
         first = json.loads(search('--format', 'json').stdout.splitlines()[0])
         self.assertEqual(first['id'], 'bai')
         self.assertEqual(first['name'], '감사원')
-        self.assertEqual(len(search('--format', 'json').stdout.splitlines()), 326)
+        self.assertEqual(len(search('--format', 'json').stdout.splitlines()), 353)
 
     def test_metadata_flags_list_colors_and_styles(self):
         colors = search('--list-colors').stdout.splitlines()

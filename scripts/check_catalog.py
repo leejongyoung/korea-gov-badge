@@ -46,7 +46,7 @@ def validate(catalog, agencies):
     types = Counter(r['type'] for r in rows)
     counts = dict(metropolitan=len(PARENTS), municipal=len(rows),
                   city=types['시'], county=types['군'], district=types['자치구'])
-    if catalog['counts'] != counts or types != {'시': 75, '군': 82, '자치구': 70}:
+    if catalog['counts'] != counts or types != {'시': 75, '군': 82, '자치구': 71}:
         problems.append(f'local counts differ from dated reference: {counts}')
     if len({(r['parent'], r['name']) for r in rows}) != len(rows):
         problems.append('duplicate name within parent')

@@ -1,5 +1,5 @@
 {
-  "retrieved_on": "2026-10-05",
+  "retrieved_on": "2026-12-31",
   "description": "Wikimedia Commons file metadata as observed on retrieval; each mark needs review against its current municipal brand guide before upstream publication. Bucheon uses the government-authored 2023 flag based on its municipal symbol ordinance.",
   "process": "Where identified, the full-canvas white flag field was removed (69 files); three colored flag fields and three nonstandard fields were retained. Naju also had a separate gold footer band removed. SVGs were optimized using SVGO 4.1.0 --multipass. Source SVGs remain at their Commons file pages.",
   "cities": [
@@ -868,6 +868,222 @@
       "original_sha256": "573d203e9f42de22e3d8c5bebbdc83280d828d312c61df59098cb7d948a35703",
       "logo_sha256": "573d203e9f42de22e3d8c5bebbdc83280d828d312c61df59098cb7d948a35703",
       "raw_slug": "gyeonggi-yeoncheon"
+    },
+    {
+      "id": "busan-jung",
+      "name": "중구",
+      "source_url": "https://www.bsjunggu.go.kr/img/junggu/common_new/logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "4dca75be290b59e7fe80a70fbe7d332394b4c612aca856af6f87c2ed7e95c64d",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "busan-buk",
+      "name": "북구",
+      "source_url": "https://www.bsbukgu.go.kr/images/portal/logo.jpg",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "9bfad08139b8a083632bf2335ab1ad110c64a8ff94de5f21d526ecdf95321dd7",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "busan-dong",
+      "name": "동구",
+      "source_url": "https://www.bsdonggu.go.kr/images/common/logo2025.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "875e7350656e7d2502399fc2d2ec264d373f2e1bc2fa21780c97387949cac6a4",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "busan-seo",
+      "name": "서구",
+      "source_url": "https://www.bsseogu.go.kr/img/portal/common/logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "a355afebda83cefc4c7f82e5361216e37a4e9c2abfe228a7d8a7423ccdbe3a48",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "busan-nam",
+      "name": "남구",
+      "source_url": "https://www.bsnamgu.go.kr/logo_intro_2026.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "3248f03e6be8af7afbc70087e3eaf71b9375daa026eef7e996e95c1fa1d5bc6b",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "daegu-jung",
+      "name": "중구",
+      "source_url": "https://www.jung.daegu.kr/new/images/common/logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "24c2bd8fa173c3cea1f8fd3e250eb7aee9770c497e329a666de78e34d1b8bc62",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "daegu-buk",
+      "name": "북구",
+      "source_url": "https://www.buk.daegu.kr/cmsh/buk.daegu.kr/images/logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "69e70619242de340cbe4f35c4d6c47a059f0423a0d42c6c11b35f12267e67fa3",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "daegu-dong",
+      "name": "동구",
+      "source_url": "https://dong.daegu.kr/portal/img/common/logo_new.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "5e14fd4f2c09fe490df3c5c7ba843d83b3d49f0eff181d31cf0ae2fe63e81b9a",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "daegu-nam",
+      "name": "남구",
+      "source_url": "https://www.nam.daegu.kr/cmsh/nam.daegu.kr/images/header/logo2.jpg",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "2a5ce01f755ca7754c9d67db5b1caa9ec5c593b1c43a808ca99c26ace60561ef",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "daegu-seo",
+      "name": "서구",
+      "source_url": "https://www.dgs.go.kr/common/img/common/logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "822155a3a6abc605c5c2b912c6a1c3a98577fee9ca7fb88dce4b23b529ab275e",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "daejeon-jung",
+      "name": "중구",
+      "source_url": "https://www.djjunggu.go.kr/images/kr/main/logo_ci.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "7c71729db0415ad237840ddc7f03ff09ace7bb652bc79d3e282a0b262a1ba206",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "daejeon-dong",
+      "name": "동구",
+      "source_url": "https://www.donggu.go.kr/dg/images/site/kor/new_main/logo_2022.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "4f3b867e48fc4c14cf8c4dd5ca9d813296d7af4bb262d6982d3609c4392b848c",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "daejeon-seo",
+      "name": "서구",
+      "source_url": "https://www.seogu.go.kr/template/assets/images/logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "13223efe23c7b7d1805858e7b03b3c9fe4d578cbdacc809d743f4cf1fe1a20e1",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "ulsan-jung",
+      "name": "중구",
+      "source_url": "https://www.junggu.ulsan.kr/images/domain/junggu/common/logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "072c25bf65573a0c25935a5bcde76fcf748ecf684b9e1239fa740aa93e970d05",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "ulsan-dong",
+      "name": "동구",
+      "source_url": "https://www.donggu.ulsan.kr/images/common/logo2.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "ce8457e906a97c07aaff60834032ab2b125eb6c0d83257b10b7f2af453f0e4a3",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "ulsan-buk",
+      "name": "북구",
+      "source_url": "https://www.bukgu.ulsan.kr/images/header/logo.svg",
+      "source_note": "공식 홈페이지 헤더 CI (공식 SVG)",
+      "logo_sha256": "b300bbb8b97ba9950f0a1828c8cb30b40b0ba86efffef9f813f5e2eeb901fc00",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "ulsan-nam",
+      "name": "남구",
+      "source_url": "https://www.ulsannamgu.go.kr/images/namgu_img/namgu_logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "f341dddfc7d8df959dbfd1139d3bef9886b0cfd10536bd7829f3ded55f7882da",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "jeonnam-gwangju-buk",
+      "name": "북구",
+      "source_url": "https://bukgu.gwangju.kr/kor/img/common/head-logo.svg",
+      "source_note": "공식 홈페이지 헤더 CI (공식 SVG)",
+      "logo_sha256": "476cb9238e9fad9240d8b3d2d7f4f46e77b7f7178ce826dfd6435ee50c251103",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "jeonnam-gwangju-dong",
+      "name": "동구",
+      "source_url": "https://www.donggu.kr/main/img/common/head_logo.gif",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "2b6a670771f6bed1332716be1fcefdfe7deaa1f6add36f3b416614bfa0dd8577",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "jeonnam-gwangju-nam",
+      "name": "남구",
+      "source_url": "https://namgu.gwangju.kr/intro/img/logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "7c3d2254a1a6d10855e2a588484ae812257626caaa104c8481842a7b55001de7",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "jeonnam-gwangju-seo",
+      "name": "서구",
+      "source_url": "https://www.seogu.gwangju.kr/kor/img/layout/top_logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "4c786325fb15305904f602b05c33a963c967a9b1d003da5af1a45ea5379ac92d",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "chungbuk-eumseong",
+      "name": "음성군",
+      "source_url": "https://www.eumseong.go.kr/site/www/images/common/logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "dd2156ac9770284f1cfcd1c2a84cbcb8606e7e96de6e0bb1fb98a38b7311fbfc",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "chungbuk-goesan",
+      "name": "괴산군",
+      "source_url": "https://www.goesan.go.kr/site/www/images/layout_/logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "bc64047b846f9e40cf966ece24c129a5e4f7f35b0cf4f76acb82644ebc92138a",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "chungbuk-jeungpyeong",
+      "name": "증평군",
+      "source_url": "https://www.jp.go.kr/images/kor/main/2022/main_logo.gif",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "046baf564cfd8abff0c0a2577da611ffd7340ad9da611313f6b29cda8e1b8b6e",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "gangwon-hoengseong",
+      "name": "횡성군",
+      "source_url": "https://www.hsg.go.kr/site/public/images/common/www_logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "800beb488bf616d8590b19a477c045f69139de91335c31649512a90d02b657f8",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "gangwon-pyeongchang",
+      "name": "평창군",
+      "source_url": "https://www.pc.go.kr/page/portal2024/images/main/logo.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "532afd04ef09b2bd2eceac44a49261a7e9084f88d6f710a5f2ee8bede39e308e",
+      "retrieved_on": "2026-12-31"
+    },
+    {
+      "id": "gyeongnam-hapcheon",
+      "name": "합천군",
+      "source_url": "https://www.hc.go.kr/_res/portal/img/inc/logo@2x.png",
+      "source_note": "공식 홈페이지 헤더 CI",
+      "logo_sha256": "6eed2ac2ead315eee21a2b041addeec4aa002990794819efeda97c8240d00413",
+      "retrieved_on": "2026-12-31"
     }
   ]
 }
