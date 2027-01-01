@@ -1,17 +1,5 @@
 {
   "checked_on": "2026-12-31",
-  "note": "로고 대기 목록. 구현 시 제거됩니다.",
-  "items": [
-    {
-      "id": "ulsan-gangseo",
-      "name": "강서구",
-      "reason": "reuse_permission_unverified",
-      "candidates": [
-        "File:Flag of Gangseo, Ulsan.svg"
-      ],
-      "checked_on": "2026-12-31",
-      "official_source": "https://www.gangseo.ulsan.kr",
-      "note": "신설 자치구 — 로고 출처 확인 전 대기."
-    }
-  ]
+  "note": "모든 자치구·군 로고 구현 완료. 새 항목 추가 시 여기에 기록합니다.",
+  "items": []
 }

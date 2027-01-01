@@ -3,10 +3,10 @@
   "effective_on": "2026-07-01",
   "counts": {
     "metropolitan": 16,
-    "municipal": 228,
+    "municipal": 227,
     "city": 75,
     "county": 82,
-    "district": 71
+    "district": 70
   },
   "sources": [
     {
@@ -2097,15 +2097,6 @@
       "parent": "ulsan",
       "type": "군",
       "badge_status": "available"
-    },
-    {
-      "id": "ulsan-gangseo",
-      "name": "강서구",
-      "en_name": "Gangseo District",
-      "en_short": "GANGSEO",
-      "parent": "ulsan",
-      "type": "자치구",
-      "badge_status": "pending_logo"
     }
   ]
 }

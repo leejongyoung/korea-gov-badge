@@ -50,9 +50,13 @@ class CatalogTests(unittest.TestCase):
                       catalog_check.validate(self.catalog, self.agencies))
 
     def test_invalid_coverage_is_not_reported_as_implemented(self):
-        row = next(r for r in self.catalog['municipalities'] if r['badge_status'] == 'pending_logo')
-        row['badge_status'] = 'available'
-        self.assertTrue(any('stale badge status' in p for p in catalog_check.validate(self.catalog, self.agencies)))
+        # 미등록 자치구를 available로 표시하면 낡은 배지 상태로 잡혀야 한다
+        self.catalog['municipalities'].append({
+            'id': 'test-pending', 'name': '테스트', 'en_name': 'Test', 'en_short': 'TEST',
+            'parent': 'ulsan', 'type': '자치구', 'badge_status': 'available'
+        })
+        problems = catalog_check.validate(self.catalog, self.agencies)
+        self.assertTrue(any('stale badge status' in p for p in problems))
 
     def test_duplicate_or_wrong_parent_is_rejected(self):
         original = copy.deepcopy(self.catalog)

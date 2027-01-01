@@ -30,24 +30,29 @@ class PendingLogoCliTests(unittest.TestCase):
             )
 
     def test_duplicate_pending_id_fails_real_catalogue_cli(self):
-        result = self.check_mutation(lambda d: d['items'].append(dict(d['items'][0])))
+        entry = {'id': 'test-dup', 'name': '테스트', 'reason': 'reuse_permission_unverified', 'checked_on': '2026-12-31', 'official_source': 'https://test.go.kr', 'note': '테스트'}
+        result = self.check_mutation(lambda d: (d['items'].append(dict(entry)), d['items'].append(dict(entry))))
         self.assertNotEqual(result.returncode, 0, result.stdout)
         self.assertIn('duplicate pending logo id', result.stdout)
 
     def test_pending_coverage_matches_unimplemented_municipalities(self):
-        for mutate in (lambda d: d['items'].pop(),
-                       lambda d: d['items'][0].update(id='chungbuk-jincheon')):
+        entry = {'id': 'test-pending', 'name': '테스트', 'reason': 'reuse_permission_unverified', 'checked_on': '2026-12-31', 'official_source': 'https://test.go.kr', 'note': '테스트'}
+        for mutate in (lambda d: d['items'].append(dict(entry)),
+                       lambda d: d['items'].append(dict(entry, id='test-wrong'))):
             with self.subTest(mutate=mutate):
                 result = self.check_mutation(mutate)
                 self.assertNotEqual(result.returncode, 0, result.stdout)
                 self.assertIn('pending logo coverage differs', result.stdout)
 
     def test_reviewed_records_require_dated_source_and_explanation(self):
+        entry = {'id': 'test-review', 'name': '테스트', 'reason': 'reuse_permission_unverified', 'checked_on': '2026-12-31', 'official_source': 'https://test.go.kr', 'note': '테스트'}
         for field, value in (('checked_on', ''), ('checked_on', '2026-02-30'),
                              ('official_source', ''), ('official_source', 'not-a-url'),
                              ('note', '')):
-            def mutate(data):
-                data['items'][0][field] = value
+            def mutate(data, field=field, value=value):
+                e = dict(entry)
+                e[field] = value
+                data['items'].append(e)
             with self.subTest(field=field, value=value):
                 result = self.check_mutation(mutate)
                 self.assertNotEqual(result.returncode, 0, result.stdout)
